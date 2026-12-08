@@ -1,52 +1,61 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#145b3d">
-<title>Đồng Tháp Số | Khám phá miền sen hồng</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2055A5">
+<title>Đồng Tháp Số | Kết nối và lan tỏa giá trị địa phương</title>
 <meta name="description" content="Khám phá văn hóa, du lịch và đặc sản Đồng Tháp qua nền tảng số.">
 <style>
-:root{--g:#145b3d;--g2:#24784f;--mint:#eaf4ed;--gold:#e5b84c;--ink:#17382a;--muted:#66786e;--paper:#f7faf7;--line:#e0eae2;--white:#fff;--shadow:0 12px 32px #17382a12}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Arial,Helvetica,sans-serif}a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}
-.topbar{background:#0e472f;color:#e8f4eb;font-size:12px;padding:7px 5vw;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+:root{
+ --pink:#D95791;--pink-dark:#B83D76;--pink-soft:#FFF1F6;
+ --green:#398653;--green-dark:#23633D;--green-soft:#EFF7F0;
+ --blue:#2055A5;--blue-dark:#163F80;--blue-soft:#EEF4FF;
+ --ink:#1E2B3A;--muted:#687789;--paper:#FAFBFD;--line:#E5EAF1;
+ --white:#fff;--shadow:0 14px 38px rgba(28,54,91,.09);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 Inter,Arial,Helvetica,sans-serif}
+a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}
+.topbar{background:linear-gradient(90deg,var(--blue-dark),var(--green-dark));color:#fff;font-size:12px;padding:8px 5vw;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
 .nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;color:var(--g);font-size:19px;letter-spacing:.2px}
-.logo-mark{width:39px;height:39px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-size:23px}
-.navlinks{display:flex;align-items:center;gap:20px}.navlinks a{text-decoration:none;font-weight:700;font-size:13px;color:#355647}.navlinks a:hover{color:var(--g2)}
-.menu{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 11px}
-.hero{background:linear-gradient(110deg,#0e4d34eF,#176b45d9),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:76px 22px 82px}
-.wrap{max-width:1180px;margin:auto}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#ffffff20;border:1px solid #ffffff48;padding:7px 12px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.8px}
-.hero h1{font-size:clamp(34px,5.3vw,62px);line-height:1.06;max-width:720px;margin:19px 0 14px;letter-spacing:-1.5px}
-.hero p{font-size:17px;max-width:650px;color:#e5f1e8;margin:0 0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;background:var(--gold);color:#243b2c;padding:12px 17px;font-weight:800;text-decoration:none}
-.btn.green{background:var(--g);color:white}.btn.ghost{background:#ffffff18;color:white;border:1px solid #ffffff65}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;color:var(--blue);font-size:19px;letter-spacing:.3px}
+.logo-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,var(--pink-soft),var(--green-soft));display:grid;place-items:center;font-size:24px;box-shadow:inset 0 0 0 1px #e8dce4}
+.navlinks{display:flex;align-items:center;gap:22px}.navlinks a{text-decoration:none;font-weight:750;font-size:13px;color:#3c5067;transition:.2s}.navlinks a:hover{color:var(--pink)}
+.menu{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:8px 12px;color:var(--blue)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 15%,#ffffff2e 0 8%,transparent 8.5%),linear-gradient(115deg,#173F7F 0%,#2055A5 52%,#398653 100%);color:white;padding:82px 22px 92px}
+.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff24;border-radius:50%;right:-100px;bottom:-290px;box-shadow:0 0 0 38px #ffffff0b,0 0 0 78px #ffffff08}
+.wrap{max-width:1180px;margin:auto}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#ffffff1b;border:1px solid #ffffff55;padding:7px 13px;border-radius:99px;font-size:11px;font-weight:850;letter-spacing:1.2px}
+.hero h1{font-size:clamp(36px,5.4vw,64px);line-height:1.06;max-width:760px;margin:20px 0 16px;letter-spacing:-1.7px}
+.hero p{font-size:17px;max-width:660px;color:#eaf2ff;margin:0 0 27px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;background:var(--pink);color:white;padding:12px 18px;font-weight:850;text-decoration:none;box-shadow:0 7px 18px #102e5a24;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn.green{background:var(--green);color:white}.btn.ghost{background:#ffffff14;color:white;border:1px solid #ffffff70;box-shadow:none}
 .hero-actions{display:flex;gap:11px;flex-wrap:wrap}
-.quickstats{max-width:940px;margin:-28px auto 0;position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:20px}
-.quickstats div{text-align:center;border-right:1px solid var(--line)}.quickstats div:last-child{border:0}.quickstats strong{display:block;font-size:23px;color:var(--g)}.quickstats span{font-size:12px;color:var(--muted)}
-section{padding:56px 22px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}.kicker{color:var(--g2);font-weight:900;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
-h2{font-size:clamp(25px,3vw,36px);line-height:1.15;margin:6px 0 7px;letter-spacing:-.5px}.lead{margin:0;color:var(--muted);max-width:700px}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 24px}.toolbar input,.toolbar select,.admin-input{border:1px solid #d4e0d6;background:white;border-radius:10px;padding:11px 13px;color:var(--ink)}.toolbar input{flex:1;min-width:220px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chip{border:1px solid #d5e2d8;background:white;border-radius:99px;padding:8px 13px;color:#446252;font-size:12px;font-weight:800}.chip.active{background:var(--g);color:white;border-color:var(--g)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 5px 20px #153b2510;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.thumb{height:190px;background:linear-gradient(135deg,#dcece0,#a9cdb2);display:grid;place-items:center;position:relative;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;display:block}.thumb .fallback{font-size:54px}.category{position:absolute;left:13px;top:13px;background:#fffF;color:var(--g);font-size:11px;font-weight:900;padding:6px 10px;border-radius:99px}
-.cardbody{padding:17px}.cardbody h3{margin:5px 0 7px;font-size:18px}.cardbody p{margin:0;color:var(--muted);font-size:13px;min-height:42px}.cardfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:15px}.textbtn{border:0;background:transparent;color:var(--g);font-weight:900;padding:5px 0}
-.alt{background:#edf5ef}.feature-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}.featurebox{background:var(--g);color:white;padding:30px;border-radius:18px;min-height:270px}.featurebox h3{font-size:26px;line-height:1.2;margin:10px 0}.featurebox p{color:#dcece1}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.mini b{display:block;margin:7px 0}.mini span{font-size:13px;color:var(--muted)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{padding:20px;background:#fff;border:1px solid var(--line);border-radius:14px}.step em{font-style:normal;background:var(--mint);color:var(--g);width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-weight:900}
-.qr-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.qr-panel{background:white;border:1px solid var(--line);border-radius:16px;padding:22px}.qr-result{min-height:210px;border:1px dashed #c6d8ca;border-radius:13px;display:grid;place-items:center;margin-top:15px;padding:15px;text-align:center}.qr-result canvas,.qr-result img{max-width:100%;height:auto}
-.admin{background:#123f2e;color:white;border-radius:18px;padding:27px}.admin .muted{color:#c5d9cc}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.metric{background:#ffffff12;border:1px solid #ffffff20;border-radius:13px;padding:16px}.metric span{font-size:12px;color:#c5d9cc}.metric strong{display:block;font-size:26px;margin-top:4px}.admin button{margin:5px 6px 0 0}.admin .btn{background:var(--gold);color:#253a2d}.admin .btn.secondary{background:#ffffff18;color:white;border:1px solid #ffffff50}.admin-input{width:min(100%,560px)}
-.note{background:#fff8e6;border-left:4px solid var(--gold);padding:15px 17px;border-radius:9px;color:#5d4c22;font-size:13px}
-footer{background:#0d3828;color:#eaf3ec;padding:40px 22px 24px}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.footgrid p,.footgrid a{color:#c8d9ce;font-size:13px}.footgrid a{display:block;text-decoration:none;margin:7px 0}.copyright{border-top:1px solid #ffffff25;margin-top:25px;padding-top:17px;color:#b7cbbd;font-size:12px}
-.modal{display:none;position:fixed;inset:0;background:#081b12b8;z-index:50;padding:20px;overflow:auto}.modal.open{display:grid;place-items:center}.modalbox{background:white;max-width:760px;width:100%;border-radius:18px;overflow:hidden;max-height:92vh;overflow-y:auto}.modalhead{height:220px;background:var(--mint);display:grid;place-items:center;font-size:60px;position:relative}.modalhead img{width:100%;height:100%;object-fit:cover}.close{position:absolute;right:14px;top:14px;border:0;background:#fff;border-radius:50%;width:38px;height:38px;font-size:20px}.modalcontent{padding:24px}.modalcontent p{color:var(--muted)}.modal-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.quickstats{max-width:960px;margin:-30px auto 0;position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:21px}
+.quickstats div{text-align:center;border-right:1px solid var(--line)}.quickstats div:last-child{border:0}.quickstats strong{display:block;font-size:24px;color:var(--blue)}.quickstats span{font-size:12px;color:var(--muted);font-weight:650}
+section{padding:62px 22px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}.kicker{color:var(--pink-dark);font-weight:900;font-size:11px;letter-spacing:1.6px;text-transform:uppercase}
+h2{font-size:clamp(26px,3vw,37px);line-height:1.16;margin:6px 0 8px;letter-spacing:-.7px;color:var(--blue-dark)}.lead{margin:0;color:var(--muted);max-width:720px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 24px}.toolbar input,.toolbar select,.admin-input{border:1px solid #dce3ec;background:white;border-radius:12px;padding:12px 14px;color:var(--ink);outline:none;transition:.2s}.toolbar input:focus,.toolbar select:focus,.admin-input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2055a51a}.toolbar input{flex:1;min-width:220px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}.card{background:white;border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:0 5px 22px #18385b0b;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d5dfea}
+.thumb{height:190px;background:linear-gradient(135deg,#fce5ef,#e2f1e5 55%,#e1eaff);display:grid;place-items:center;position:relative;overflow:hidden}.thumb:after{content:"";position:absolute;width:150px;height:150px;border:1px solid #ffffffa8;border-radius:50%;box-shadow:0 0 0 20px #ffffff45}.thumb .fallback{font-size:58px;z-index:1;filter:drop-shadow(0 8px 8px #314a3920)}.thumb img{width:100%;height:100%;object-fit:cover;display:block}.category{position:absolute;left:14px;top:14px;background:#fff;color:var(--green-dark);font-size:11px;font-weight:900;padding:6px 11px;border-radius:99px;z-index:2;box-shadow:0 3px 12px #20334b14}
+.cardbody{padding:18px}.cardbody h3{margin:4px 0 7px;font-size:18px;color:var(--blue-dark)}.cardbody p{margin:0;color:var(--muted);font-size:13px;min-height:43px}.cardfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}.textbtn{border:0;background:var(--pink-soft);color:var(--pink-dark);font-weight:900;padding:8px 12px;border-radius:9px}
+.alt{background:linear-gradient(135deg,#F7F1F6,#F0F7F1 60%,#F1F5FD)}.feature-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}.featurebox{background:linear-gradient(140deg,var(--blue-dark),var(--green-dark));color:white;padding:34px;border-radius:22px;min-height:280px;box-shadow:var(--shadow)}.featurebox h3{font-size:27px;line-height:1.2;margin:13px 0}.featurebox p{color:#e0ebf5}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:13px}.mini{background:#fff;border:1px solid #e6e9ed;border-radius:17px;padding:19px;box-shadow:0 5px 18px #20334b08}.mini b{display:block;margin:7px 0;color:var(--blue-dark)}.mini span{font-size:13px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{padding:20px;background:#fff;border:1px solid var(--line);border-radius:16px}.step em{font-style:normal;background:var(--pink-soft);color:var(--pink-dark);width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font-weight:900}
+.qr-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.qr-panel{background:white;border:1px solid var(--line);border-radius:19px;padding:24px;box-shadow:var(--shadow)}.qr-result{min-height:210px;border:1px dashed #c7d7e9;border-radius:15px;display:grid;place-items:center;margin-top:15px;padding:15px;text-align:center;background:#fbfcff}.qr-result canvas,.qr-result img{max-width:100%;height:auto}
+.admin{background:linear-gradient(135deg,#163F80,#1e654b);color:white;border-radius:22px;padding:30px;box-shadow:var(--shadow)}.admin .muted{color:#d2e2f0}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:21px 0}.metric{background:#ffffff13;border:1px solid #ffffff27;border-radius:15px;padding:17px}.metric span{font-size:12px;color:#d2e2f0}.metric strong{display:block;font-size:27px;margin-top:4px}.admin button{margin:5px 6px 0 0}.admin .btn{background:var(--pink);color:white}.admin .btn.secondary{background:#ffffff16;color:white;border:1px solid #ffffff55;box-shadow:none}.admin-input{width:min(100%,560px)}
+.note{background:#fff8ed;border:1px solid #f2e4c9;border-left:4px solid #E6A94B;padding:16px 18px;border-radius:12px;color:#68532e;font-size:13px}
+footer{background:#142D4E;color:#eaf2fc;padding:42px 22px 24px}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.footgrid p,.footgrid a{color:#c7d5e5;font-size:13px}.footgrid a{display:block;text-decoration:none;margin:7px 0}.copyright{border-top:1px solid #ffffff25;margin-top:25px;padding-top:17px;color:#b7c9dc;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:#081b12b8;z-index:50;padding:20px;overflow:auto}.modal.open{display:grid;place-items:center}.modalbox{background:white;max-width:760px;width:100%;border-radius:20px;overflow:hidden;max-height:92vh;overflow-y:auto}.modalhead{height:220px;background:linear-gradient(135deg,#fce5ef,#e2f1e5);display:grid;place-items:center;font-size:60px;position:relative}.modalhead img{width:100%;height:100%;object-fit:cover}.close{position:absolute;right:14px;top:14px;border:0;background:#fff;border-radius:50%;width:38px;height:38px;font-size:20px}.modalcontent{padding:25px}.modalcontent p{color:var(--muted)}.modal-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.feature-grid,.qr-layout{grid-template-columns:1fr}.metric-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:620px){.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:16px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.show{display:flex}.menu{display:block}.hero{padding:55px 20px 65px}.quickstats{margin:-20px 15px 0;padding:14px}.quickstats strong{font-size:19px}.quickstats span{font-size:10px}section{padding:42px 18px}.grid,.steps{grid-template-columns:1fr}.thumb{height:210px}.footgrid{grid-template-columns:1fr}.section-head{display:block}.metric-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:16px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.show{display:flex}.menu{display:block}.hero{padding:58px 20px 68px}.hero h1{letter-spacing:-1px}.quickstats{margin:-20px 15px 0;padding:14px}.quickstats strong{font-size:20px}.quickstats span{font-size:10px}section{padding:44px 18px}.grid,.steps{grid-template-columns:1fr}.thumb{height:210px}.footgrid{grid-template-columns:1fr}.section-head{display:block}.metric-grid{grid-template-columns:1fr 1fr}.admin{padding:22px}}
 </style>
 </head>
-<body>
+<body id="top">
 <div class="topbar"><span>🌿 Không gian khám phá văn hóa, du lịch và đặc sản Đồng Tháp</span><span>Dự án nghiên cứu khoa học kỹ thuật THPT · 2026–2027</span></div>
 <header><nav class="nav">
-<a class="logo" href="#"><span class="logo-mark">🌸</span><span>ĐỒNG THÁP SỐ</span></a>
-<button class="menu" onclick="document.querySelector('.navlinks').classList.toggle('show')">☰</button>
+<a class="logo" href="#top"><span class="logo-mark">🌸</span><span>ĐỒNG THÁP SỐ</span></a>
+<button class="menu" aria-label="Mở menu" onclick="document.querySelector('.navlinks').classList.toggle('show')">☰</button>
 <div class="navlinks"><a href="#khampha">Khám phá</a><a href="#vanhoa">Văn hóa</a><a href="#dacsan">Đặc sản</a><a href="#qr">Mã QR</a><a href="#quantri">Thống kê</a></div>
 </nav></header>
 <main>
@@ -69,7 +78,7 @@ footer{background:#0d3828;color:#eaf3ec;padding:40px 22px 24px}.footgrid{display
 <section id="dacsan"><div class="wrap"><div class="kicker">Hương vị quê hương</div><h2>Đặc sản và sản vật địa phương</h2><p class="lead">Tìm hiểu câu chuyện sản phẩm, vùng nguyên liệu và thông tin cơ sở được xác minh.</p><div class="grid" id="specials"></div></div></section>
 <section id="qr" class="alt"><div class="wrap qr-layout"><div><div class="kicker">Kết nối chỉ bằng một lần quét</div><h2>Mã QR – mở lối khám phá</h2><p class="lead">Tạo mã QR cho website hoặc một trang nội dung cụ thể sau khi website được xuất bản lên Internet bằng địa chỉ HTTPS ổn định.</p><div class="note" style="margin-top:18px">Không in mã QR trỏ đến localhost, file trên máy hoặc đường dẫn tạm thời. Hãy kiểm tra QR bằng ít nhất hai điện thoại trước khi sử dụng.</div></div>
 <div class="qr-panel"><label for="qrurl"><b>Địa chỉ URL cần tạo mã QR</b></label><input id="qrurl" class="admin-input" style="margin-top:8px" placeholder="https://tenmien-cua-ban.vn"><div style="margin-top:12px"><button class="btn green" onclick="makeQR()">Tạo mã QR</button></div><div class="qr-result" id="qrresult">Mã QR sẽ hiển thị tại đây</div><small style="color:var(--muted)">Cần Internet để tải thư viện tạo QR.</small></div></div></section>
-<section id="quantri"><div class="wrap"><div class="admin"><div class="kicker" style="color:#bfe2ca">KHU VỰC QUẢN TRỊ THỬ NGHIỆM</div><h2 style="color:white">Thống kê tương tác nền tảng</h2><p class="muted">Bản demo có thể ghi nhận sự kiện trên trình duyệt hiện tại. Kết nối Apps Script để gửi sự kiện về Google Sheets và tổng hợp từ nhiều thiết bị.</p>
+<section id="quantri"><div class="wrap"><div class="admin"><div class="kicker" style="color:#ffd4e5">KHU VỰC QUẢN TRỊ THỬ NGHIỆM</div><h2 style="color:white">Thống kê tương tác nền tảng</h2><p class="muted">Bản demo có thể ghi nhận sự kiện trên trình duyệt hiện tại. Kết nối Apps Script để gửi sự kiện về Google Sheets và tổng hợp từ nhiều thiết bị.</p>
 <div class="metric-grid"><div class="metric"><span>Lượt mở trang (thiết bị này)</span><strong id="mViews">0</strong></div><div class="metric"><span>Lượt mở nội dung</span><strong id="mDetails">0</strong></div><div class="metric"><span>Lượt nhấn QR / tạo QR</span><strong id="mQR">0</strong></div><div class="metric"><span>Lượt chia sẻ</span><strong id="mShare">0</strong></div></div>
 <label for="endpoint" class="muted">URL Google Apps Script Web App (sau khi triển khai)</label><br><input id="endpoint" class="admin-input" placeholder="https://script.google.com/macros/s/.../exec"><button class="btn" onclick="saveEndpoint()">Lưu kết nối</button><p id="connection" class="muted">Chưa cấu hình máy chủ thống kê.</p>
 <div style="margin-top:12px"><button class="btn" onclick="exportEvents()">Xuất CSV cục bộ</button><button class="btn secondary" onclick="testConnection()">Kiểm tra kết nối</button><button class="btn secondary" onclick="clearLocal()">Xóa dữ liệu cục bộ</button></div>
@@ -77,13 +86,12 @@ footer{background:#0d3828;color:#eaf3ec;padding:40px 22px 24px}.footgrid{display
 </div></div></section>
 <section><div class="wrap note"><b>Thông tin học thuật và trách nhiệm dữ liệu:</b> Đây là sản phẩm mẫu phục vụ nghiên cứu học sinh. Mỗi bài giới thiệu cần ghi nguồn, ngày cập nhật và đơn vị xác minh. Ảnh phải có quyền sử dụng. Không đưa thông tin cá nhân của người tham gia khảo sát lên website. Việc thu thập dữ liệu cần có thông báo phù hợp và tuân thủ quy định của nhà trường.</div></section>
 </main>
-<footer><div class="wrap"><div class="footgrid"><div><a class="logo" href="#" style="color:white"><span class="logo-mark">🌸</span>ĐỒNG THÁP SỐ</a><p>Nền tảng thử nghiệm kết nối và lan tỏa giá trị văn hóa, du lịch và đặc sản địa phương thông qua công nghệ số.</p></div><div><b>Khám phá</b><a href="#khampha">Điểm đến</a><a href="#vanhoa">Văn hóa</a><a href="#dacsan">Đặc sản</a></div><div><b>Dự án</b><a href="#qr">Mã QR</a><a href="#quantri">Thống kê</a><a href="#top">Thông tin đề tài</a></div></div><div class="copyright">© 2026–2027 · Dự án nghiên cứu khoa học kỹ thuật cấp THPT · Phiên bản 2.0</div></div></footer>
+<footer><div class="wrap"><div class="footgrid"><div><a class="logo" href="#top" style="color:white"><span class="logo-mark">🌸</span>ĐỒNG THÁP SỐ</a><p>Nền tảng thử nghiệm kết nối và lan tỏa giá trị văn hóa, du lịch và đặc sản địa phương thông qua công nghệ số.</p></div><div><b>Khám phá</b><a href="#khampha">Điểm đến</a><a href="#vanhoa">Văn hóa</a><a href="#dacsan">Đặc sản</a></div><div><b>Dự án</b><a href="#qr">Mã QR</a><a href="#quantri">Thống kê</a><a href="#top">Thông tin đề tài</a></div></div><div class="copyright">© 2026–2027 · Dự án nghiên cứu khoa học kỹ thuật cấp THPT · Phiên bản giao diện mới</div></div></footer>
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modalbox"><div class="modalhead" id="modalImage"><button class="close" onclick="closeModal()">×</button><span>🌿</span></div><div class="modalcontent"><div class="kicker" id="modalCat"></div><h2 id="modalTitle"></h2><p id="modalDesc"></p><div class="modal-actions"><a id="mapLink" class="btn green" target="_blank" rel="noopener">Xem vị trí trên bản đồ ↗</a><button class="btn" onclick="shareCurrent()">Chia sẻ</button></div><small style="color:var(--muted);display:block;margin-top:15px">Thông tin chi tiết, địa chỉ và giờ hoạt động cần được xác minh từ đơn vị quản lý trước khi công bố.</small></div></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
-  // KẾT NỐI THỐNG KÊ ĐỒNG THÁP SỐ
-const ANALYTICS_ENDPOINT =
-'https://script.google.com/macros/s/AKfycbwwuxgxH8_xFBrih29I5E673Xm-hLFTQ0wY0WDBdc128bO_O5Otlzjw4MX3f_WbKZJXUA/exec';
+// GIỮ NGUYÊN KẾT NỐI THỐNG KÊ GOOGLE SHEETS
+const ANALYTICS_ENDPOINT='https://script.google.com/macros/s/AKfycbwwuxgxH8_xFBrih29I5E673Xm-hLFTQ0wY0WDBdc128bO_O5Otlzjw4MX3f_WbKZJXUA/exec';
 const places=[
 {id:'tram-chim',name:'Vườn quốc gia Tràm Chim',cat:'Du lịch',emoji:'🦩',desc:'Không gian đất ngập nước tiêu biểu, phù hợp tìm hiểu hệ sinh thái và bảo tồn thiên nhiên.',detail:'Bổ sung giới thiệu hệ sinh thái, hoạt động tham quan được phép, hướng dẫn ứng xử có trách nhiệm và nguồn từ đơn vị quản lý.',map:'Vườn quốc gia Tràm Chim Đồng Tháp'},
 {id:'lang-hoa-sa-dec',name:'Làng hoa Sa Đéc',cat:'Du lịch',emoji:'🌼',desc:'Không gian làng nghề gắn với nghề trồng hoa kiểng và đời sống người dân địa phương.',detail:'Bổ sung lịch mùa vụ, câu chuyện nhà vườn, hướng dẫn tham quan và thông tin do đơn vị/nhà vườn xác nhận.',map:'Làng hoa Sa Đéc Đồng Tháp'},
@@ -94,54 +102,22 @@ const places=[
 {id:'nem-lai-vung',name:'Nem Lai Vung',cat:'Đặc sản',emoji:'🍃',desc:'Đặc sản địa phương gắn với nghề chế biến và câu chuyện ẩm thực vùng đất sen hồng.',detail:'Bổ sung thông tin nguồn gốc, thành phần, cơ sở sản xuất và hướng dẫn bảo quản từ nguồn xác minh.',map:'Nem Lai Vung Đồng Tháp'},
 {id:'san-pham-sen',name:'Sản phẩm từ sen',cat:'Đặc sản',emoji:'🪷',desc:'Các sản phẩm ẩm thực và quà tặng khai thác giá trị của cây sen.',detail:'Bổ sung danh mục sản phẩm, cơ sở sản xuất, chứng nhận nếu có và nguồn thông tin kiểm chứng.',map:'Sản phẩm từ sen Đồng Tháp'}
 ];
-let current=null;
-const STORE='dts_v2_local';
+let current=null;const STORE='dts_v2_local';
 function stats(){return JSON.parse(localStorage.getItem(STORE)||'{"views":0,"details":0,"qr":0,"share":0,"events":[]}')}
 function updateStats(){let s=stats();mViews.textContent=s.views;mDetails.textContent=s.details;mQR.textContent=s.qr;mShare.textContent=s.share}
 function logEvent(type,extra={}){let s=stats();if(type==='page_view')s.views++;if(type==='detail_open')s.details++;if(type==='qr_create'||type==='qr_click')s.qr++;if(type==='share')s.share++;s.events.push({event:type,time:new Date().toISOString(),...extra});localStorage.setItem(STORE,JSON.stringify(s));updateStats();sendRemote(type,extra)}
 function renderCards(){let term=(document.getElementById('search')?.value||'').toLowerCase();let cat=document.getElementById('sort')?.value||'all';let filtered=places.filter(p=>(cat==='all'||p.cat===cat)&&(p.name+' '+p.desc+' '+p.cat).toLowerCase().includes(term));document.getElementById('cards').innerHTML=filtered.filter(p=>p.cat!=='Đặc sản').map(cardHTML).join('');document.getElementById('specials').innerHTML=filtered.filter(p=>p.cat==='Đặc sản').map(cardHTML).join('')||'<p class="lead">Không tìm thấy đặc sản phù hợp với từ khóa.</p>';if(!filtered.some(p=>p.cat!=='Đặc sản'))document.getElementById('cards').innerHTML='<p class="lead">Không tìm thấy nội dung phù hợp.</p>'}
-function cardHTML(p){return `<article class="card"><div class="thumb"><span class="fallback">${p.emoji}</span><span class="category">${p.cat}</span></div><div class="cardbody"><h3>${p.name}</h3><p>${p.desc}</p><div class="cardfoot"><small style="color:#718176">Đồng Tháp</small><button class="textbtn" onclick="openDetail('${p.id}')">Khám phá →</button></div></div></article>`}
+function cardHTML(p){return `<article class="card"><div class="thumb"><span class="fallback">${p.emoji}</span><span class="category">${p.cat}</span></div><div class="cardbody"><h3>${p.name}</h3><p>${p.desc}</p><div class="cardfoot"><small style="color:#718096">Đồng Tháp</small><button class="textbtn" onclick="openDetail('${p.id}')">Khám phá →</button></div></div></article>`}
 function openDetail(id){let p=places.find(x=>x.id===id);if(!p)return;current=p;logEvent('detail_open',{item_id:id,category:p.cat});modalCat.textContent=p.cat;modalTitle.textContent=p.name;modalDesc.textContent=p.desc+' '+p.detail;modalImage.querySelector('span').textContent=p.emoji;mapLink.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.map);modal.classList.add('open')}
 function closeModal(){modal.classList.remove('open')}
 function shareCurrent(){if(!current)return;let url=location.href.split('#')[0]+'#'+current.id;if(navigator.share){navigator.share({title:current.name,text:current.desc,url}).then(()=>logEvent('share',{item_id:current.id})).catch(()=>{})}else{navigator.clipboard?.writeText(url);logEvent('share',{item_id:current.id});alert('Đã sao chép đường dẫn (nếu trình duyệt cho phép).')}}
-function makeQR(){let url=qrurl.value.trim();if(!/^https?:\\/\\//i.test(url)){alert('Nhập URL bắt đầu bằng https:// sau khi website được xuất bản.');return}qrresult.innerHTML='';if(!window.QRCode){qrresult.textContent='Không tải được thư viện QR. Hãy kiểm tra Internet.';return}new QRCode(qrresult,{text:url,width:190,height:190});logEvent('qr_create',{target:url});}
+function makeQR(){let url=qrurl.value.trim();if(!/^https?:\/\//i.test(url)){alert('Nhập URL bắt đầu bằng https:// sau khi website được xuất bản.');return}qrresult.innerHTML='';if(!window.QRCode){qrresult.textContent='Không tải được thư viện QR. Hãy kiểm tra Internet.';return}new QRCode(qrresult,{text:url,width:190,height:190});logEvent('qr_create',{target:url})}
 function saveEndpoint(){localStorage.setItem('dts_endpoint',endpoint.value.trim());connection.textContent=endpoint.value.trim()?'Đã lưu địa chỉ. Hãy kiểm tra kết nối.':'Chưa cấu hình máy chủ thống kê.'}
-
-function sendRemote(type, extra = {}) {
-  const payload = {
-    event: type,
-    created_at: new Date().toISOString(),
-    page: location.pathname,
-    detail: extra
-  };
-
-  fetch(ANALYTICS_ENDPOINT, {
-    method: 'POST',
-    mode: 'no-cors',
-    headers: {
-      'Content-Type': 'text/plain;charset=utf-8'
-    },
-    body: JSON.stringify(payload),
-    keepalive: true
-  }).catch(error => {
-    console.error('Lỗi gửi thống kê:', error);
-  });
-}
-
-function testConnection() {
-  fetch(ANALYTICS_ENDPOINT + '?ping=1')
-    .then(response => response.text())
-    .then(text => {
-      connection.textContent = 'Máy chủ: ' + text;
-    })
-    .catch(error => {
-      connection.textContent =
-        'Không kiểm tra được máy chủ: ' + error;
-    });
-}
-function exportEvents(){let rows=[['event','time','item_id','category','target'],...stats().events.map(e=>[e.event,e.time,e.item_id||'',e.category||'',e.target||''])];let csv=rows.map(r=>r.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='dong-thap-so-thong-ke-cuc-bo.csv';a.click()}
+function sendRemote(type,extra={}){const payload={event:type,created_at:new Date().toISOString(),page:location.pathname,detail:extra};fetch(ANALYTICS_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload),keepalive:true}).catch(error=>console.error('Lỗi gửi thống kê:',error))}
+function testConnection(){fetch(ANALYTICS_ENDPOINT+'?ping=1').then(response=>response.text()).then(text=>{connection.textContent='Máy chủ: '+text}).catch(error=>{connection.textContent='Không kiểm tra được máy chủ: '+error})}
+function exportEvents(){let rows=[['event','time','item_id','category','target'],...stats().events.map(e=>[e.event,e.time,e.item_id||'',e.category||'',e.target||''])];let csv=rows.map(r=>r.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='dong-thap-so-thong-ke-cuc-bo.csv';a.click()}
 function clearLocal(){if(confirm('Xóa dữ liệu thống kê trên trình duyệt này?')){localStorage.removeItem(STORE);updateStats()}}
-endpoint.value = ANALYTICS_ENDPOINT;
-connection.textContent = 'Đã cấu hình máy chủ thống kê tập trung.';renderCards();logEvent('page_view');updateStats();
+endpoint.value=ANALYTICS_ENDPOINT;connection.textContent='Đã cấu hình máy chủ thống kê tập trung.';renderCards();logEvent('page_view');updateStats();
 </script>
-</body></html>
+</body>
+</html>
