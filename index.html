@@ -81,6 +81,9 @@ footer{background:#0d3828;color:#eaf3ec;padding:40px 22px 24px}.footgrid{display
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modalbox"><div class="modalhead" id="modalImage"><button class="close" onclick="closeModal()">×</button><span>🌿</span></div><div class="modalcontent"><div class="kicker" id="modalCat"></div><h2 id="modalTitle"></h2><p id="modalDesc"></p><div class="modal-actions"><a id="mapLink" class="btn green" target="_blank" rel="noopener">Xem vị trí trên bản đồ ↗</a><button class="btn" onclick="shareCurrent()">Chia sẻ</button></div><small style="color:var(--muted);display:block;margin-top:15px">Thông tin chi tiết, địa chỉ và giờ hoạt động cần được xác minh từ đơn vị quản lý trước khi công bố.</small></div></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
+  // KẾT NỐI THỐNG KÊ ĐỒNG THÁP SỐ
+const ANALYTICS_ENDPOINT =
+'https://script.google.com/macros/s/AKfycbw9IS5OJd8VEugTyoO6HZsTpr05zFf9lSlwhN1uwwmUB3ZI8SeTZ__Ngu6JC5NnK-Kt/exec';
 const places=[
 {id:'tram-chim',name:'Vườn quốc gia Tràm Chim',cat:'Du lịch',emoji:'🦩',desc:'Không gian đất ngập nước tiêu biểu, phù hợp tìm hiểu hệ sinh thái và bảo tồn thiên nhiên.',detail:'Bổ sung giới thiệu hệ sinh thái, hoạt động tham quan được phép, hướng dẫn ứng xử có trách nhiệm và nguồn từ đơn vị quản lý.',map:'Vườn quốc gia Tràm Chim Đồng Tháp'},
 {id:'lang-hoa-sa-dec',name:'Làng hoa Sa Đéc',cat:'Du lịch',emoji:'🌼',desc:'Không gian làng nghề gắn với nghề trồng hoa kiểng và đời sống người dân địa phương.',detail:'Bổ sung lịch mùa vụ, câu chuyện nhà vườn, hướng dẫn tham quan và thông tin do đơn vị/nhà vườn xác nhận.',map:'Làng hoa Sa Đéc Đồng Tháp'},
@@ -103,10 +106,42 @@ function closeModal(){modal.classList.remove('open')}
 function shareCurrent(){if(!current)return;let url=location.href.split('#')[0]+'#'+current.id;if(navigator.share){navigator.share({title:current.name,text:current.desc,url}).then(()=>logEvent('share',{item_id:current.id})).catch(()=>{})}else{navigator.clipboard?.writeText(url);logEvent('share',{item_id:current.id});alert('Đã sao chép đường dẫn (nếu trình duyệt cho phép).')}}
 function makeQR(){let url=qrurl.value.trim();if(!/^https?:\\/\\//i.test(url)){alert('Nhập URL bắt đầu bằng https:// sau khi website được xuất bản.');return}qrresult.innerHTML='';if(!window.QRCode){qrresult.textContent='Không tải được thư viện QR. Hãy kiểm tra Internet.';return}new QRCode(qrresult,{text:url,width:190,height:190});logEvent('qr_create',{target:url});}
 function saveEndpoint(){localStorage.setItem('dts_endpoint',endpoint.value.trim());connection.textContent=endpoint.value.trim()?'Đã lưu địa chỉ. Hãy kiểm tra kết nối.':'Chưa cấu hình máy chủ thống kê.'}
-function sendRemote(type,extra){let url=localStorage.getItem('dts_endpoint');if(!url)return;let payload={event:type,created_at:new Date().toISOString(),page:location.pathname,detail:extra};fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload),keepalive:true}).catch(()=>{})}
-function testConnection(){let url=localStorage.getItem('dts_endpoint');if(!url){connection.textContent='Chưa nhập URL Apps Script.';return}fetch(url+'?ping=1').then(r=>r.text()).then(t=>connection.textContent='Phản hồi máy chủ: '+t.slice(0,160)).catch(()=>connection.textContent='Không xác minh được phản hồi. Kiểm tra quyền triển khai và URL Web App.')}
+
+function sendRemote(type, extra = {}) {
+  const payload = {
+    event: type,
+    created_at: new Date().toISOString(),
+    page: location.pathname,
+    detail: extra
+  };
+
+  fetch(ANALYTICS_ENDPOINT, {
+    method: 'POST',
+    mode: 'no-cors',
+    headers: {
+      'Content-Type': 'text/plain;charset=utf-8'
+    },
+    body: JSON.stringify(payload),
+    keepalive: true
+  }).catch(error => {
+    console.error('Lỗi gửi thống kê:', error);
+  });
+}
+
+function testConnection() {
+  fetch(ANALYTICS_ENDPOINT + '?ping=1')
+    .then(response => response.text())
+    .then(text => {
+      connection.textContent = 'Máy chủ: ' + text;
+    })
+    .catch(error => {
+      connection.textContent =
+        'Không kiểm tra được máy chủ: ' + error;
+    });
+}
 function exportEvents(){let rows=[['event','time','item_id','category','target'],...stats().events.map(e=>[e.event,e.time,e.item_id||'',e.category||'',e.target||''])];let csv=rows.map(r=>r.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='dong-thap-so-thong-ke-cuc-bo.csv';a.click()}
 function clearLocal(){if(confirm('Xóa dữ liệu thống kê trên trình duyệt này?')){localStorage.removeItem(STORE);updateStats()}}
-endpoint.value=localStorage.getItem('dts_endpoint')||'';renderCards();logEvent('page_view');updateStats();
+endpoint.value = ANALYTICS_ENDPOINT;
+connection.textContent = 'Đã cấu hình máy chủ thống kê tập trung.';renderCards();logEvent('page_view');updateStats();
 </script>
 </body></html>
