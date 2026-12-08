@@ -1,0 +1,48 @@
+ĐỒNG THÁP SỐ – WEBSITE V2
+===========================
+
+TỆP TRONG GÓI
+- index.html: website demo, chạy độc lập trên trình duyệt.
+- Code.gs: mã Google Apps Script để nhận sự kiện và lưu Google Sheets.
+- HUONG_DAN_TRIEN_KHAI.txt: hướng dẫn chi tiết.
+
+CHẠY THỬ WEBSITE
+1. Giải nén ZIP.
+2. Mở index.html bằng Chrome/Edge.
+3. Kiểm tra các thẻ nội dung, tìm kiếm, cửa sổ chi tiết, bản đồ Google Maps.
+4. Thử tạo QR bằng một URL HTTPS công khai.
+
+TRIỂN KHAI THỐNG KÊ TẬP TRUNG
+1. Tạo một Google Sheet trống bằng tài khoản của nhóm/giáo viên.
+2. Trong Google Sheets chọn Extensions > Apps Script.
+3. Dán nội dung Code.gs, lưu dự án.
+4. Chọn hàm setup rồi Run; cấp quyền theo yêu cầu.
+5. Deploy > New deployment > chọn Web app.
+6. Execute as: Me. Quyền truy cập chọn theo chính sách tài khoản/nhà trường; nếu không thể đặt Anyone thì cần cấu hình phương án máy chủ khác.
+7. Deploy và sao chép URL kết thúc bằng /exec.
+8. Mở website, đến Thống kê, dán URL vào ô Google Apps Script Web App, nhấn Lưu kết nối.
+9. Nhấn Kiểm tra kết nối. Sau đó mở trang/chi tiết từ điện thoại khác để tạo dữ liệu thử.
+10. Mở Google Sheet, kiểm tra sheet Events có dòng mới.
+
+TẠO QR CHÍNH THỨC
+- Trước tiên đưa website lên hosting HTTPS ổn định (ví dụ GitHub Pages hoặc hosting do trường quản lý).
+- Dán URL công khai vào phần Mã QR và tạo mã.
+- Quét thử trên ít nhất hai thiết bị khác nhau bằng mạng di động.
+- Có thể tạo QR riêng cho trang nội dung bằng cách dùng URL kèm #id; phiên bản hiện tại hỗ trợ các ID: #tram-chim, #lang-hoa-sa-dec, #go-thap, #xeo-quyt, #van-mieu, #xoai-cao-lanh, #nem-lai-vung, #san-pham-sen. Lưu ý: hiện tại link hash chỉ là điểm neo; cần bổ sung xử lý tự mở trang chi tiết nếu muốn QR mở thẳng modal.
+
+GIỚI HẠN VÀ BẢO VỆ DỮ LIỆU
+- Bộ đếm trên trang là số liệu cục bộ của trình duyệt đang xem.
+- Apps Script nhận sự kiện tổng hợp để có thể thống kê nhiều thiết bị; đây là log sự kiện, không phải số người duy nhất. Một người có thể tạo nhiều sự kiện.
+- Cấu hình Web App công khai có thể nhận spam; chỉ dùng dữ liệu sự kiện tối thiểu, không nhận thông tin cá nhân. Nếu cần độ tin cậy cao hơn, bổ sung giới hạn tần suất, xác thực và rà soát quyền truy cập.
+- Apps Script có thể bị giới hạn quota hoặc chính sách miền Google Workspace.
+- Không thu thập họ tên, số điện thoại, địa chỉ, tài khoản mạng xã hội hoặc dữ liệu nhạy cảm qua website.
+- Nếu khảo sát người dưới 18 tuổi, tuân thủ quy trình đồng ý của nhà trường và phụ huynh/người giám hộ.
+- Không trình bày lượt mở trang là số người/du khách duy nhất.
+- Không tuyên bố website làm thay đổi hành vi nếu chưa có khảo sát/thực nghiệm phù hợp.
+
+NỘI DUNG
+Các mô tả điểm đến và đặc sản hiện là nội dung giới thiệu khái quát. Trước khi công bố:
+- xác minh tên gọi, mô tả, địa chỉ, giờ hoạt động, giá và thông tin liên hệ từ nguồn chính thức;
+- ghi tên nguồn và ngày truy cập/cập nhật trên từng trang;
+- chỉ dùng ảnh tự chụp hoặc ảnh có giấy phép/quyền sử dụng;
+- kiểm tra thông tin với đơn vị quản lý/địa phương.
