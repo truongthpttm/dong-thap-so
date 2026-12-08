@@ -50,6 +50,27 @@ footer{background:#142D4E;color:#eaf2fc;padding:42px 22px 24px}.footgrid{display
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.feature-grid,.qr-layout{grid-template-columns:1fr}.metric-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:16px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.show{display:flex}.menu{display:block}.hero{padding:58px 20px 68px}.hero h1{letter-spacing:-1px}.quickstats{margin:-20px 15px 0;padding:14px}.quickstats strong{font-size:20px}.quickstats span{font-size:10px}section{padding:44px 18px}.grid,.steps{grid-template-columns:1fr}.thumb{height:210px}.footgrid{grid-template-columns:1fr}.section-head{display:block}.metric-grid{grid-template-columns:1fr 1fr}.admin{padding:22px}}
 </style>
+ <!-- BẢN ĐỒ KHÁM PHÁ ĐỒNG THÁP -->
+<section id="bando" class="alt">
+  <div class="wrap">
+    <div class="kicker">Khám phá theo vị trí</div>
+    <h2>Bản đồ khám phá Đồng Tháp</h2>
+    <p class="lead">
+      Khám phá các địa điểm du lịch và văn hóa nổi bật.
+      Nhấn vào dấu vị trí để xem thông tin.
+    </p>
+    <div id="dongThapMap"
+         style="height:450px;border-radius:18px;
+         border:1px solid #ddd;z-index:1;margin-top:22px">
+    </div>
+    <p class="lead" style="font-size:12px;margin-top:10px">
+      Bản đồ sử dụng dữ liệu OpenStreetMap.
+    </p>
+  </div>
+</section>
+ <link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 </head>
 <body id="top">
 <div class="topbar"><span>🌿 Không gian khám phá văn hóa, du lịch và đặc sản Đồng Tháp</span><span>Dự án nghiên cứu khoa học kỹ thuật THPT · 2026–2027</span></div>
@@ -118,6 +139,49 @@ function testConnection(){fetch(ANALYTICS_ENDPOINT+'?ping=1').then(response=>res
 function exportEvents(){let rows=[['event','time','item_id','category','target'],...stats().events.map(e=>[e.event,e.time,e.item_id||'',e.category||'',e.target||''])];let csv=rows.map(r=>r.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='dong-thap-so-thong-ke-cuc-bo.csv';a.click()}
 function clearLocal(){if(confirm('Xóa dữ liệu thống kê trên trình duyệt này?')){localStorage.removeItem(STORE);updateStats()}}
 endpoint.value=ANALYTICS_ENDPOINT;connection.textContent='Đã cấu hình máy chủ thống kê tập trung.';renderCards();logEvent('page_view');updateStats();
+// BẢN ĐỒ ĐỒNG THÁP SỐ
+const dongThapPoints = [
+  {
+    name: 'Vườn quốc gia Tràm Chim',
+    lat: 10.7250, lng: 105.5170,
+    type: 'Du lịch'
+  },
+  {
+    name: 'Làng hoa Sa Đéc',
+    lat: 10.31277, lng: 105.750073,
+    type: 'Du lịch'
+  },
+  {
+    name: 'Khu di tích Gò Tháp',
+    lat: 10.5974, lng: 105.8249,
+    type: 'Văn hóa'
+  },
+  {
+    name: 'Văn Thánh Miếu Cao Lãnh',
+    lat: 10.4616, lng: 105.6350,
+    type: 'Văn hóa'
+  }
+];
+
+function initDongThapMap() {
+  const el = document.getElementById('dongThapMap');
+  if (!el || !window.L || el.dataset.ready) return;
+
+  const map = L.map(el).setView([10.52, 105.68], 9);
+  el.dataset.ready = '1';
+
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap contributors'
+  }).addTo(map);
+
+  dongThapPoints.forEach(p => {
+    L.marker([p.lat, p.lng])
+      .addTo(map)
+      .bindPopup('<b>' + p.name + '</b><br>' + p.type);
+  });
+}
+
+initDongThapMap();
 </script>
 </body>
 </html>
