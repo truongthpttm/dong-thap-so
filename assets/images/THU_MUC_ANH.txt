@@ -1,0 +1,1 @@
+Tải ảnh của bạn vào thư mục này, sau đó khai báo đường dẫn trong mảng places của index.html.

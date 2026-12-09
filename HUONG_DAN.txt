@@ -1,0 +1,34 @@
+ĐỒNG THÁP SỐ – BỘ WEBSITE CÓ THƯ VIỆN ẢNH/VIDEO
+
+CÁCH ĐƯA LÊN GITHUB
+1. Giải nén file ZIP.
+2. Mở repository: https://github.com/truongthpttm/dong-thap-so
+3. Vào Add file > Upload files.
+4. Kéo thả index.html và thư mục assets trong bộ này vào GitHub.
+5. Chọn Commit changes. Nếu GitHub hỏi ghi đè index.html, xác nhận thay thế.
+
+ĐÃ TÍCH HỢP
+- Giữ các mục khám phá, văn hóa, đặc sản, QR, thống kê và Apps Script endpoint.
+- Bản đồ Leaflet được đặt đúng trong phần thân trang (bản trước đặt nhầm trong HEAD).
+- Mỗi địa điểm có khung thư viện ảnh và video riêng.
+- Có nút chuyển ảnh/video khi mỗi địa điểm có từ 2 ảnh/video trở lên.
+
+CÁCH THÊM ẢNH CỦA BẠN
+- Tải ảnh vào assets/images/
+- Trong mảng places của index.html, tìm địa điểm tương ứng.
+- Thêm đường dẫn tương đối, ví dụ:
+  images:['assets/images/tram-chim-1.jpg','assets/images/tram-chim-2.jpg']
+- Ảnh phải có quyền sử dụng và ghi nguồn phù hợp.
+
+CÁCH THÊM VIDEO YOUTUBE
+- Lấy mã video sau v= trong đường dẫn YouTube.
+- Ví dụ: https://www.youtube.com/watch?v=AbCdEf12345
+  mã là AbCdEf12345
+- Điền: videos:['AbCdEf12345']
+- Có thể thêm nhiều mã: videos:['MA1','MA2']
+
+LƯU Ý
+- Không cần sửa Apps Script hay Google Sheet.
+- Endpoint thống kê đã được giữ nguyên trong index.html.
+- Kiểm tra website sau khi GitHub Pages cập nhật. Bản đồ và thư viện ngoài cần Internet.
+- Ảnh minh họa mẫu chưa được tự ý gắn để tránh dùng nhầm ảnh hoặc ảnh không rõ quyền; các khung ảnh sẽ hiện biểu tượng địa điểm cho tới khi bạn thêm ảnh.
