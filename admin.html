@@ -1,1 +1,25 @@
-<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quản trị | Đồng Tháp Số</title><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>:root{--g:#216b4b;--p:#d95791;--cream:#fbfaf5;--line:#e7ece6}*{box-sizing:border-box}body{margin:0;background:var(--cream);font-family:'Be Vietnam Pro',Arial,sans-serif;color:#20342d}.wrap{max-width:900px;margin:40px auto;padding:0 20px}.top{background:#174b37;color:white;padding:13px 20px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0}.btn{display:inline-block;background:var(--g);color:white;padding:11px 16px;border-radius:9px;text-decoration:none;font-weight:700;font-size:13px;margin:5px 7px 5px 0}.muted{color:#718178;font-size:13px;line-height:1.7}.warn{background:#fff6e6;border-left:4px solid #e6ad42;padding:14px;border-radius:8px;font-size:13px;line-height:1.7}.stat{font-size:26px;font-weight:800;color:var(--g)}</style></head><body><div class="top">✿ ĐỒNG THÁP SỐ · KHU VỰC QUẢN TRỊ</div><main class="wrap"><h1>Quản trị kho dữ liệu</h1><p class="muted">Trang quản trị tách riêng với giao diện dành cho khách truy cập.</p><section class="card"><h2>Trạng thái kết nối Catalog API</h2><div class="stat" id="status">Đang kiểm tra…</div><p class="muted" id="detail">Đang đọc dữ liệu từ Google Sheets.</p></section><section class="card"><h2>Quản lý nội dung</h2><p class="muted">Phiên bản hiện tại dùng API chỉ đọc để website lấy dữ liệu. Để thêm, sửa hoặc ẩn địa điểm, hãy cập nhật trực tiếp trong Google Sheets, tab <b>Catalog</b>. Không có biểu mẫu ghi dữ liệu công khai trên trang này nhằm tránh người lạ sửa kho dữ liệu.</p><a class="btn" href="https://docs.google.com/spreadsheets/d/1h5ypVwR8n8SilYAj8EnZMIufODcLS0IWucWHTSSrUGw/edit#gid=0" target="_blank" rel="noopener">Mở Google Sheets · Catalog ↗</a><a class="btn" href="https://github.com/truongthpttm/dong-thap-so" target="_blank" rel="noopener">Mở GitHub ↗</a><a class="btn" href="index.html">Xem trang người dùng ↗</a></section><section class="card"><h2>Quy trình cập nhật</h2><ol class="muted"><li>Mở bảng tính và chọn tab <b>Catalog</b>.</li><li>Thêm hoặc chỉnh sửa một dòng theo đúng các cột có sẵn.</li><li>Điền nguồn tham khảo và ngày cập nhật.</li><li>Chỉ chuyển trạng thái sang công bố sau khi đã kiểm chứng thông tin, địa chỉ, ảnh và tọa độ.</li><li>Tải lại trang chủ để kiểm tra dữ liệu mới.</li></ol><div class="warn"><b>Lưu ý:</b> Các dòng mẫu đang ở trạng thái “Cần kiểm chứng”. Không xem đây là dữ liệu đã được cơ quan chức năng xác nhận. Không nhập thông tin cá nhân nhạy cảm vào kho dữ liệu.</div></section></main><script>const API='https://script.google.com/macros/s/AKfycbzSbY60e6Md6zCQD-zuGNBn9RmGTlf0cD76EGg5KG0P0TxZ8bgA5aN47Rofy8IXsRXn/exec';window.adminCatalogCallback=p=>{if(p&&p.ok){document.getElementById('status').textContent='Đã kết nối';document.getElementById('detail').textContent='API trả về '+(p.count??(p.items||[]).length)+' mục dữ liệu. Hãy rà soát trạng thái từng mục trong bảng tính.'}else{document.getElementById('status').textContent='Chưa xác nhận';document.getElementById('detail').textContent='API phản hồi không đúng định dạng.'}};let s=document.createElement('script');s.src=API+'?callback=adminCatalogCallback';s.onerror=()=>{document.getElementById('status').textContent='Không kết nối';document.getElementById('detail').textContent='Kiểm tra URL triển khai và quyền truy cập Apps Script.'};document.head.appendChild(s);</script></body></html>
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng nhập quản trị - Đồng Tháp số</title>
+  <meta http-equiv="refresh"
+    content="0; url=https://script.google.com/macros/s/AKfycbyfZ72atr450yUbMw3gVdd98o9rCfpygaUCyUMGeUxJwLq6B0a9sHLH-mPXG1LiU3jQQA/exec">
+  <script>
+    window.location.replace(
+      "https://script.google.com/macros/s/AKfycbyfZ72atr450yUbMw3gVdd98o9rCfpygaUCyUMGeUxJwLq6B0a9sHLH-mPXG1LiU3jQQA/exec"
+    );
+  </script>
+</head>
+<body>
+  <p>Đang chuyển đến trang đăng nhập quản trị...</p>
+  <p>
+    Nếu không tự chuyển, 
+    <a href="https://script.google.com/macros/s/AKfycbyfZ72atr450yUbMw3gVdd98o9rCfpygaUCyUMGeUxJwLq6B0a9sHLH-mPXG1LiU3jQQA/exec">
+      nhấn vào đây
+    </a>.
+  </p>
+</body>
+</html>
