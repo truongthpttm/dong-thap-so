@@ -57,3 +57,9 @@ CAP NHAT V4.6 - DINH VI VI TRI HIEN TAI
 - Can mo website qua HTTPS (GitHub Pages dap ung) va bat Location/GPS tren thiet bi.
 - Neu tu choi quyen, khong co GPS hoac dinh vi that bai, nguoi dung van co the nhap dia danh thu cong.
 - Toa do chi duoc dung trong phien trang hien tai de tim dia diem gan do; khong gui vao ho so hay luu thanh dia chi ca nhan.
+
+
+CAP NHAT LOGO V4.7
+- Logo header va favicon da duoc thay bang logo moi do nhom cung cap.
+- File logo: assets/logo-dong-thap-so.png
+- Neu muon thay logo sau nay, giu nguyen ten file va upload de ghi de.
