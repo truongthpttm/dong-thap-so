@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087FA3"><meta name="description" content="Đồng Tháp Số – thư viện khám phá 20 điểm đến và 30 đặc sản trên địa bàn tỉnh Đồng Tháp mới."><title>Đồng Tháp Số | Bản đồ, thống kê và khám phá Đất Sen Hồng</title><link rel="icon" href="assets/logo-dong-thap-so.png"><style>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087FA3"><meta name="description" content="Đồng Tháp Số – thư viện khám phá 20 điểm đến và 30 đặc sản trên địa bàn tỉnh Đồng Tháp mới."><title>Đồng Tháp Số | Bản đồ, thống kê và khám phá Đất Sen Hồng</title><link rel="icon" href="assets/logo-dong-thap-so.png"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""><style>
 :root{--pink:#E83E91;--pink2:#fce8f2;--blue:#087FA3;--blue2:#e5f5f8;--gold:#F4C95D;--ink:#18364a;--muted:#627786;--paper:#fff;--line:#e6edf0;--shadow:0 12px 32px rgba(8,80,105,.10);--radius:22px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#f8fbfc;line-height:1.65}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;gap:15px}.brand{display:flex;align-items:center;gap:10px;min-width:245px}.brand img{width:55px;height:55px;object-fit:contain}.brand strong{font-size:23px;line-height:1.1;color:var(--pink)}.brand strong span{color:var(--blue)}.brand small{display:block;font-size:10px;color:var(--blue)}nav{display:flex;gap:5px;margin-left:auto}nav a{padding:9px 12px;border-radius:30px;font-size:13px;font-weight:750;color:#31566a}nav a:hover{background:var(--pink);color:#fff}.menu{display:none;border:0;border-radius:10px;background:var(--blue);color:white;padding:9px 12px}.hero{padding:20px 0}.hero-box{border-radius:25px;overflow:hidden;position:relative;min-height:310px;background:linear-gradient(110deg,#e8f7f8,#fde8f2);box-shadow:var(--shadow)}.hero-box img{width:100%;height:360px;object-fit:cover;display:block}.hero-copy{position:absolute;left:5%;bottom:7%;max-width:530px;background:#ffffffed;border-left:5px solid var(--pink);border-radius:16px;padding:18px 22px}.hero-copy h1{color:var(--blue);font-size:clamp(25px,4vw,40px);line-height:1.15;margin:0}.hero-copy p{margin:7px 0 0;color:#385c6c}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 25px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}.stat b{display:block;font-size:25px;color:var(--pink)}.stat span{font-size:12px;color:var(--muted)}section{padding:24px 0}.head{margin-bottom:17px}.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--pink);font-weight:800}.head h2{font-size:clamp(24px,3vw,32px);color:var(--blue);margin:3px 0}.head p{color:var(--muted);margin:0;max-width:750px}.filters{display:flex;gap:10px;flex-wrap:wrap;padding:14px;background:#fff;border:1px solid var(--line);border-radius:17px;margin:17px 0}.filters input{flex:1;min-width:220px}.filters input,.filters select{border:1px solid var(--line);border-radius:11px;padding:11px 13px;background:white;color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 6px 18px #0850690b;display:flex;flex-direction:column}.card-photo{height:190px;overflow:hidden;background:var(--blue2)}.card-photo img{width:100%;height:100%;object-fit:cover;transition:.3s}.card:hover img{transform:scale(1.04)}.card-body{padding:16px;display:flex;flex-direction:column;flex:1}.tag{display:inline-block;background:var(--pink2);color:#b82068;border-radius:30px;padding:3px 9px;font-size:11px;font-weight:800;align-self:flex-start}.card h3{color:var(--blue);font-size:18px;line-height:1.3;margin:9px 0 5px}.card p{font-size:13px;color:var(--muted);margin:0 0 12px}.meta{font-size:11px;color:#708492;margin-bottom:10px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.btn{border:0;border-radius:10px;padding:9px 12px;font-weight:800;font-size:12px;background:var(--pink);color:white}.btn.blue{background:var(--blue)}.btn.soft{background:var(--blue2);color:var(--blue)}.empty{display:none;text-align:center;color:var(--muted);padding:30px}.notice{background:#fff7df;border:1px solid #f3dda0;padding:13px 15px;border-radius:13px;color:#725b1c;font-size:13px;margin:16px 0}.products{background:linear-gradient(110deg,#fff0f7,#e9f8fb);padding:30px 0}.modal{display:none;position:fixed;inset:0;background:#082b3bd9;z-index:50;padding:16px;overflow:auto}.modal.open{display:block}.modal-inner{background:#fff;border-radius:22px;max-width:940px;margin:18px auto;padding:clamp(16px,3vw,30px);position:relative}.close{position:absolute;right:14px;top:12px;border:0;border-radius:50%;background:var(--pink2);color:var(--pink);width:38px;height:38px;font-size:22px}.detail-kicker{color:var(--pink);font-weight:800;font-size:12px;text-transform:uppercase}.modal h2{color:var(--blue);font-size:clamp(25px,4vw,36px);margin:4px 48px 7px 0;line-height:1.2}.detail-meta{color:var(--muted);font-size:13px}.detail-hero{width:100%;height:clamp(210px,38vw,380px);object-fit:cover;border-radius:16px;margin:15px 0}.detail-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:22px}.detail-layout h3{color:var(--blue);margin:16px 0 5px}.detail-layout p{margin:6px 0;color:#415f6e}.sidebox{background:#f3fafb;border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:10px 0}.gallery img{width:100%;height:125px;object-fit:cover;border-radius:10px}.video-box{background:#102e3a;color:#fff;border-radius:14px;padding:18px;margin:10px 0}.video-box p{color:#dcebf0}.detail-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.qr-area{text-align:center;margin:16px auto}.qr-area canvas,.qr-area img{margin:auto}.foot{background:#075f7b;color:#fff;padding:32px 0;margin-top:35px}.footgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:22px}.foot h3{color:#ffd5e8;margin:0 0 7px}.foot p,.foot a{font-size:13px;color:#e3f4f7}.foot a{display:block;margin:4px 0}.copy{border-top:1px solid #ffffff44;text-align:center;padding-top:12px;margin-top:18px;font-size:12px;color:#c9e7ee}@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.brand{min-width:0}.brand strong{font-size:20px}nav a{font-size:12px;padding:8px}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.wrap{width:calc(100% - 22px)}.nav{height:68px}.brand img{width:46px;height:46px}.brand strong{font-size:18px}.brand small{font-size:9px}.menu{display:block;margin-left:auto}nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;box-shadow:0 12px 20px #0002;padding:10px;flex-direction:column}nav.open{display:flex}nav a{font-size:14px}.hero-box{min-height:250px}.hero-box img{height:250px}.hero-copy{position:static;border-radius:0;border-left:0;border-top:4px solid var(--pink);max-width:none;padding:13px}.grid{grid-template-columns:1fr}.card-photo{height:200px}.filters input,.filters select{width:100%;min-width:0}.detail-layout{grid-template-columns:1fr}.gallery img{height:95px}.footgrid{grid-template-columns:1fr}.modal{padding:7px}.modal-inner{margin:5px auto}.stats{gap:8px}.stat{padding:10px}}
 
 /* Bản đồ số và thống kê được khôi phục trong bản V4.2 */
@@ -13,15 +13,16 @@
 .stat-breakdown{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.bar-row{margin:12px 0}.bar-label{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}.bar-track{height:10px;background:#edf2f4;border-radius:20px;overflow:hidden}.bar-fill{height:100%;background:linear-gradient(90deg,var(--pink),var(--blue));border-radius:20px}
 @media(max-width:760px){.map-layout{grid-template-columns:1fr}.map-frame{height:320px}.stats-dashboard{grid-template-columns:repeat(2,1fr)}.stat-breakdown{grid-template-columns:1fr}}
 
+.smart-map-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:16px}.leaflet-map{height:520px;width:100%;border-radius:18px;border:1px solid var(--line);z-index:1}.nearby-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow)}.nearby-panel h3{color:var(--blue);margin:0 0 8px}.nearby-controls{display:grid;grid-template-columns:1fr 130px;gap:8px}.nearby-results{display:grid;gap:9px;max-height:330px;overflow:auto;margin-top:12px}.nearby-item{padding:11px;border:1px solid var(--line);border-radius:12px;background:#f8fbfc}.nearby-item b{color:var(--blue)}.nearby-item small{display:block;color:var(--muted);margin:3px 0}.filter-note{font-size:11px;color:var(--muted);width:100%}.qr-tools{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:8px}.qr-tools a{font-size:12px}@media(max-width:760px){.smart-map-layout{grid-template-columns:1fr}.leaflet-map{height:380px}.nearby-controls{grid-template-columns:1fr}}
 </style></head><body><header><div class="wrap nav"><a class="brand" href="#top"><img src="assets/logo-dong-thap-so.png" alt="Logo Đồng Tháp Số"><span><strong>Đồng Tháp <span>Số</span></strong><small>Kết nối và lan tỏa giá trị địa phương</small></span></a><button class="menu" id="menu">☰ Menu</button><nav id="nav"><a href="#top">Trang chủ</a><a href="#places">20 điểm đến</a><a href="#products">Đặc sản</a><a href="#digital-map">Bản đồ số</a><a href="#statistics">Thống kê</a><a href="#about">Giới thiệu</a></nav></div></header>
 <main id="top"><div class="wrap hero"><div class="hero-box"><img src="assets/banner-trang-chu.png" alt="Đồng Tháp Số - miền đất sen hồng"><div class="hero-copy"><h1>Khám phá Đồng Tháp – Miền đất Sen Hồng</h1><p>Hành trình kết nối di sản, thiên nhiên, làng nghề, ẩm thực và sản vật của tỉnh Đồng Tháp mới.</p></div></div><div class="stats"><div class="stat"><b>20</b><span>Điểm đến và di sản</span></div><div class="stat"><b>30</b><span>Sản phẩm, đặc sản</span></div><div class="stat"><b>2</b><span>Không gian địa bàn cũ</span></div><div class="stat"><b>01</b><span>Thư viện khám phá số</span></div></div></div>
-<section id="places"><div class="wrap"><div class="head"><div class="eyebrow">Thư viện khám phá</div><h2>20 điểm đến – 20 câu chuyện</h2><p>Mỗi hồ sơ có bài viết giới thiệu, trải nghiệm gợi ý, hình ảnh minh họa, video tham khảo và đường dẫn bản đồ. Chọn “Đọc bài viết” để mở trang chi tiết.</p></div><div class="filters"><input id="q" placeholder="Tìm tên địa điểm, nội dung, khu vực…"><select id="cat"><option value="">Tất cả loại hình</option></select><select id="area"><option value="">Toàn tỉnh Đồng Tháp mới</option><option>Đồng Tháp cũ</option><option>Tiền Giang cũ</option></select></div><div class="grid" id="placeGrid"></div><div class="empty" id="empty">Không tìm thấy nội dung phù hợp.</div><div class="notice">Lưu ý tư liệu: ảnh đang là ảnh minh họa tham khảo từ Unsplash, không khẳng định là ảnh chụp tại đúng địa điểm. Video mở kết quả tìm kiếm YouTube theo tên điểm đến. Nhóm có thể thay bằng ảnh/video tự quay hoặc tư liệu được phép sử dụng.</div></div></section>
-<section class="products" id="products"><div class="wrap"><div class="head"><div class="eyebrow">Ẩm thực và sản vật</div><h2>30 sản phẩm đặc sản ban đầu</h2><p>Danh mục khởi tạo theo nhật ký nghiên cứu. Hồ sơ cơ sở sản xuất, nhãn hiệu, OCOP, giá bán và thông tin liên hệ sẽ được cập nhật sau khi xác minh.</p></div><div class="filters"><input id="pq" placeholder="Tìm đặc sản, món ăn, địa phương…"><select id="pcat"><option value="">Tất cả nhóm sản phẩm</option></select></div><div class="grid" id="productGrid"></div></div></section>
-<section class="map-section" id="digital-map"><div class="wrap"><div class="head"><div class="eyebrow">Tra cứu không gian</div><h2>Bản đồ số Đồng Tháp</h2><p>Tra cứu vị trí các điểm đến và vùng gắn với sản phẩm đặc sản. Chọn một mục để xem bản đồ; vị trí cửa hàng/cơ sở sản xuất cụ thể chỉ hiển thị khi được nhóm xác minh và cập nhật.</p></div><div class="map-layout"><iframe class="map-frame" id="mainMap" title="Bản đồ tra cứu Đồng Tháp" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Đồng%20Tháp,%20Việt%20Nam&output=embed"></iframe><div class="map-panel"><h3>Chọn địa điểm cần tra cứu</h3><p>Danh sách kết hợp 20 điểm đến và 30 hồ sơ đặc sản.</p><input class="map-select" id="mapSearch" type="search" placeholder="Tìm tên địa điểm hoặc sản phẩm…"><select class="map-select" id="mapTarget"><option value="">Chọn điểm đến / sản phẩm</option></select><a class="btn blue" id="openMap" href="https://www.google.com/maps/search/?api=1&query=Đồng+Tháp" target="_blank" rel="noopener">Mở Google Maps ↗</a><div class="map-links" id="mapQuickLinks"></div></div></div><div class="notice">Lưu ý: bản đồ hiện dùng kết quả tìm kiếm Google Maps theo tên và địa bàn, không khẳng định tọa độ/cửa hàng chính xác. Nhóm sẽ cập nhật tọa độ và địa chỉ xác minh sau khảo sát thực tế.</div></div></section>
+<section id="places"><div class="wrap"><div class="head"><div class="eyebrow">Thư viện khám phá</div><h2>20 điểm đến – 20 câu chuyện</h2><p>Mỗi hồ sơ có bài viết giới thiệu, trải nghiệm gợi ý, hình ảnh minh họa, video tham khảo và đường dẫn bản đồ. Chọn “Đọc bài viết” để mở trang chi tiết.</p></div><div class="filters"><input id="q" placeholder="Tìm tên địa điểm, nội dung, khu vực…"><select id="cat"><option value="">Tất cả loại hình</option></select><select id="area"><option value="">Tất cả địa bàn cũ/mới</option><option>Đồng Tháp cũ</option><option>Tiền Giang cũ</option></select><select id="placeFilter"><option value="">Tất cả huyện/thành phố/khu vực</option></select><div class="filter-note">Địa bàn hiển thị theo tên khu vực đang có trong hồ sơ; cần rà soát, chuẩn hóa theo đơn vị hành chính hiện hành sau sáp nhập.</div></div><div class="grid" id="placeGrid"></div><div class="empty" id="empty">Không tìm thấy nội dung phù hợp.</div><div class="notice">Lưu ý tư liệu: ảnh đang là ảnh minh họa tham khảo từ Unsplash, không khẳng định là ảnh chụp tại đúng địa điểm. Video mở kết quả tìm kiếm YouTube theo tên điểm đến. Nhóm có thể thay bằng ảnh/video tự quay hoặc tư liệu được phép sử dụng.</div></div></section>
+<section class="products" id="products"><div class="wrap"><div class="head"><div class="eyebrow">Ẩm thực và sản vật</div><h2>30 sản phẩm đặc sản ban đầu</h2><p>Danh mục khởi tạo theo nhật ký nghiên cứu. Hồ sơ cơ sở sản xuất, nhãn hiệu, OCOP, giá bán và thông tin liên hệ sẽ được cập nhật sau khi xác minh.</p></div><div class="filters"><input id="pq" placeholder="Tìm đặc sản, món ăn, địa phương…"><select id="pcat"><option value="">Tất cả nhóm sản phẩm</option></select><select id="parea"><option value="">Tất cả khu vực</option><option>Đồng Tháp cũ</option><option>Tiền Giang cũ</option><option>Chưa xác định</option></select><select id="pplace"><option value="">Tất cả huyện/thành phố/khu vực</option></select><div class="filter-note">Bộ lọc sản phẩm dựa trên địa bàn tham chiếu được ghi trong từng hồ sơ, không tự suy diễn địa chỉ cơ sở sản xuất.</div></div><div class="grid" id="productGrid"></div></div></section>
+<section class="map-section" id="digital-map"><div class="wrap"><div class="head"><div class="eyebrow">Bản đồ tương tác và kết nối dịch vụ</div><h2>Bản đồ số Đồng Tháp – Du lịch kết nối đặc sản</h2><p>Chọn một điểm đến hoặc sản phẩm để định vị trên bản đồ. Hệ thống có thể tìm quán ăn, quán cà phê và điểm bán thực phẩm lân cận theo bán kính; kết quả phụ thuộc dữ liệu bản đồ cộng đồng và cần xác minh trước khi sử dụng.</p></div><div class="smart-map-layout"><div id="interactiveMap" class="leaflet-map" role="application" aria-label="Bản đồ tương tác các điểm du lịch và dịch vụ lân cận"></div><div class="nearby-panel"><h3>Khám phá và kết nối gần đây</h3><label for="mapTarget">Điểm du lịch / sản phẩm đang xem</label><select class="map-select" id="mapTarget"><option value="">Chọn một hồ sơ</option></select><div class="nearby-controls"><div><label for="nearbyRadius">Bán kính tìm kiếm</label><select class="map-select" id="nearbyRadius"><option value="2000">2 km</option><option value="5000" selected>5 km</option><option value="10000">10 km</option><option value="20000">20 km</option></select></div><div style="align-self:end"><button class="btn blue" id="findNearby" type="button" style="width:100%">Tìm gần đây</button></div></div><div id="mapStatus" class="notice" role="status">Chọn điểm đến để bắt đầu. Vị trí sản phẩm có thể chỉ là khu vực tham chiếu.</div><div id="nearbyResults" class="nearby-results"><p class="meta">Danh sách quán ăn và cơ sở thực phẩm sẽ hiển thị tại đây.</p></div><div class="detail-actions"><a class="btn soft" id="openMap" href="https://www.google.com/maps/search/?api=1&query=Đồng+Tháp" target="_blank" rel="noopener">Mở Google Maps</a></div></div></div><div class="notice">Cơ chế: định vị địa danh bằng OpenStreetMap Nominatim, sau đó truy vấn các tiện ích ăn uống/thực phẩm từ OpenStreetMap Overpass và sắp xếp theo khoảng cách đường chim bay. Đây là dữ liệu cộng đồng, không phải danh sách cơ sở đã được dự án thẩm định; có thể thiếu hoặc sai, và dịch vụ công cộng có giới hạn truy cập. Không có tọa độ chính xác trong hồ sơ thì kết quả chỉ mang tính tham khảo.</div></div></section>
 <section class="stats-section" id="statistics"><div class="wrap"><div class="head"><div class="eyebrow">Tổng quan dữ liệu</div><h2>Thống kê Đồng Tháp Số</h2><p>Các chỉ số được tính trực tiếp từ dữ liệu 20 điểm đến và 30 hồ sơ đặc sản đang có trên website.</p></div><div class="stats-dashboard"><div class="stat-panel"><b id="statPlaces">20</b><span>Điểm đến – di sản</span><small>Hồ sơ giới thiệu, trải nghiệm và bản đồ tham khảo.</small></div><div class="stat-panel"><b id="statProducts">30</b><span>Sản phẩm – đặc sản</span><small>Hồ sơ sản vật và ẩm thực địa phương.</small></div><div class="stat-panel"><b id="statAreas">2</b><span>Không gian địa bàn</span><small>Đồng Tháp cũ và Tiền Giang cũ.</small></div><div class="stat-panel"><b id="statCategories">0</b><span>Nhóm nội dung</span><small>Phân loại điểm đến và sản phẩm.</small></div></div><div class="stat-breakdown"><div class="stat-panel"><h3>Phân bố điểm đến</h3><div id="placeStats"></div></div><div class="stat-panel"><h3>Phân bố hồ sơ đặc sản</h3><div id="productStats"></div></div></div></div></section>
 <section id="about"><div class="wrap"><div class="head"><div class="eyebrow">Về dự án</div><h2>Đồng Tháp Số – Kết nối và lan tỏa giá trị địa phương</h2><p>Nền tảng tích hợp thông tin du lịch, văn hóa và đặc sản; hỗ trợ người dùng khám phá điểm đến, tìm hiểu câu chuyện địa phương và kết nối với sản vật vùng miền.</p></div><div class="notice"><b>Thông tin học thuật:</b> Dự án thuộc lĩnh vực Khoa học hành vi. Nhóm thực hiện: Nguyễn Huỳnh Gia Nghị (12A2), Nguyễn Bảo Ninh (11A7). Giáo viên hướng dẫn: Trương Mi Kim và Nguyễn Thị Ngọc Thuận.</div></div></section></main>
 <footer class="foot"><div class="wrap"><div class="footgrid"><div><h3>ĐỒNG THÁP SỐ</h3><p>Kết nối và lan tỏa giá trị văn hóa, du lịch, đặc sản địa phương trên địa bàn tỉnh Đồng Tháp mới.</p></div><div><h3>Khám phá</h3><a href="#places">20 điểm đến</a><a href="#products">30 đặc sản</a><a href="#digital-map">Bản đồ số</a><a href="#statistics">Thống kê</a></div><div><h3>Tư liệu</h3><a href="https://dongthap.gov.vn/" target="_blank" rel="noopener">Cổng thông tin tỉnh Đồng Tháp</a><a href="https://dulich.dongthap.gov.vn/" target="_blank" rel="noopener">Thông tin du lịch tỉnh (nếu khả dụng)</a></div></div><div class="copy">© Đồng Tháp Số · Nội dung đang trong giai đoạn biên tập và xác minh tư liệu.</div></div></footer>
-<div class="modal" id="modal" aria-modal="true" role="dialog"><div class="modal-inner"><button class="close" id="close" aria-label="Đóng">×</button><div id="detail"></div></div></div><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script>
+<div class="modal" id="modal" aria-modal="true" role="dialog"><div class="modal-inner"><button class="close" id="close" aria-label="Đóng">×</button><div id="detail"></div></div></div><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script>
 const DATA={
   "places": [
     {
@@ -387,7 +388,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP002",
@@ -410,7 +412,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP003",
@@ -433,7 +436,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP004",
@@ -456,7 +460,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP005",
@@ -479,7 +484,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP006",
@@ -502,7 +508,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP007",
@@ -525,7 +532,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP008",
@@ -548,7 +556,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP009",
@@ -571,7 +580,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP010",
@@ -594,7 +604,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP011",
@@ -617,7 +628,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP012",
@@ -640,7 +652,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP013",
@@ -663,7 +676,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP014",
@@ -686,7 +700,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP015",
@@ -709,7 +724,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP016",
@@ -732,7 +748,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP017",
@@ -755,7 +772,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Chưa xác định"
     },
     {
       "id": "SP018",
@@ -778,7 +796,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP019",
@@ -801,7 +820,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Chưa xác định"
     },
     {
       "id": "SP020",
@@ -824,7 +844,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Tiền Giang cũ"
     },
     {
       "id": "SP021",
@@ -847,7 +868,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Tiền Giang cũ"
     },
     {
       "id": "SP022",
@@ -870,7 +892,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Tiền Giang cũ"
     },
     {
       "id": "SP023",
@@ -893,7 +916,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Tiền Giang cũ"
     },
     {
       "id": "SP024",
@@ -916,7 +940,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Chưa xác định"
     },
     {
       "id": "SP025",
@@ -939,7 +964,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP026",
@@ -962,7 +988,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Chưa xác định"
     },
     {
       "id": "SP027",
@@ -985,7 +1012,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Đồng Tháp cũ"
     },
     {
       "id": "SP028",
@@ -1008,7 +1036,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Tiền Giang cũ"
     },
     {
       "id": "SP029",
@@ -1031,7 +1060,8 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Tiền Giang cũ"
     },
     {
       "id": "SP030",
@@ -1054,24 +1084,32 @@ const DATA={
       "sourceLinks": [
         "https://tapchicongthuong.vn/magazine/emagazine--dong-thap--ket-noi-giao-thuong-dua-nong-san-vuon-xa-267409.htm",
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
-      ]
+      ],
+      "area": "Tiền Giang cũ"
     }
   ]
 };
 const $=id=>document.getElementById(id);let active=null;
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function initFilters(){[...new Set(DATA.places.map(x=>x.category))].forEach(v=>$('cat').add(new Option(v,v)));[...new Set(DATA.products.map(x=>x.category))].forEach(v=>$('pcat').add(new Option(v,v)))}
+function fillSelect(id,values,placeholder){const el=$(id);[...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'vi')).forEach(v=>el.add(new Option(v,v)));}
+function initFilters(){fillSelect('cat',DATA.places.map(x=>x.category));fillSelect('pcat',DATA.products.map(x=>x.category));fillSelect('placeFilter',DATA.places.map(x=>x.place),'');fillSelect('pplace',DATA.products.map(x=>x.place),'')}
 function placeCard(p){return `<article class="card"><div class="card-photo"><img loading="lazy" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"></div><div class="card-body"><span class="tag">${esc(p.category)}</span><h3>${esc(p.name)}</h3><div class="meta">${esc(p.place)} · ${esc(p.area)}</div><p>${esc(p.summary)}</p><div class="actions"><button class="btn" onclick="openPlace('${p.id}')">Đọc bài viết</button><a class="btn soft" href="${p.map}" target="_blank" rel="noopener">Bản đồ</a></div></div></article>`}
-function renderPlaces(){let q=$('q').value.toLowerCase(),c=$('cat').value,a=$('area').value;let list=DATA.places.filter(p=>(!q||(p.name+p.summary+p.story+p.place).toLowerCase().includes(q))&&(!c||p.category===c)&&(!a||p.area===a));$('placeGrid').innerHTML=list.map(placeCard).join('');$('empty').style.display=list.length?'none':'block'}
+function renderPlaces(){let q=$('q').value.toLowerCase(),c=$('cat').value,a=$('area').value,d=$('placeFilter').value;let list=DATA.places.filter(p=>(!q||(p.name+p.summary+p.story+p.place).toLowerCase().includes(q))&&(!c||p.category===c)&&(!a||p.area===a)&&(!d||p.place===d));$('placeGrid').innerHTML=list.map(placeCard).join('');$('empty').style.display=list.length?'none':'block'}
 function productCard(p){return `<article class="card"><div class="card-photo"><img loading="lazy" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"></div><div class="card-body"><span class="tag">${esc(p.category)}</span><h3>${esc(p.name)}</h3><div class="meta">${esc(p.place)}</div><p>${esc(p.description)}</p><div class="actions"><button class="btn" onclick="openProduct('${p.id}')">Xem hồ sơ chi tiết</button><a class="btn soft" href="${p.map}" target="_blank" rel="noopener">Bản đồ vùng</a></div></div></article>`}
-function renderProducts(){let q=$('pq').value.toLowerCase(),c=$('pcat').value;let list=DATA.products.filter(p=>(!q||(p.name+p.description+p.place).toLowerCase().includes(q))&&(!c||p.category===c));$('productGrid').innerHTML=list.map(productCard).join('')}
-function initDigitalMap(){const sel=$('mapTarget'),items=[...DATA.places.map(p=>({id:p.id,name:p.name,place:p.place,area:p.area,map:p.map,type:'Điểm đến'})),...DATA.products.map(p=>({id:p.id,name:p.name,place:p.place||'',area:p.area||'',map:p.map,type:'Đặc sản'}))];items.forEach(x=>sel.add(new Option(`${x.type} · ${x.name}${x.place?' – '+x.place:''}`,x.id)));function choose(id){const x=items.find(v=>v.id===id);if(!x)return;const q=encodeURIComponent(`${x.name} ${x.place||''} Đồng Tháp Việt Nam`);$('mainMap').src=`https://www.google.com/maps?q=${q}&output=embed`;$('openMap').href=x.map||`https://www.google.com/maps/search/?api=1&query=${q}`;}sel.addEventListener('change',()=>choose(sel.value));$('mapSearch').addEventListener('input',()=>{const q=$('mapSearch').value.toLowerCase().trim();$('mapQuickLinks').innerHTML=items.filter(x=>(x.name+' '+x.place+' '+x.area).toLowerCase().includes(q)).slice(0,12).map(x=>`<a class="map-link" href="${x.map}" target="_blank" rel="noopener"><span>${esc(x.name)}<small style="display:block;color:#789">${esc(x.type)} · ${esc(x.place||x.area||'')}</small></span><b>↗</b></a>`).join('');});$('mapSearch').dispatchEvent(new Event('input'));}
+function renderProducts(){let q=$('pq').value.toLowerCase(),c=$('pcat').value,a=$('parea').value,d=$('pplace').value;let list=DATA.products.filter(p=>(!q||(p.name+p.description+p.place).toLowerCase().includes(q))&&(!c||p.category===c)&&(!a||p.area===a)&&(!d||p.place===d));$('productGrid').innerHTML=list.map(productCard).join('')}
+let digitalMap=null,mainMarker=null,nearMarkers=[];let mapItems=[];
+function initDigitalMap(){const sel=$('mapTarget');mapItems=[...DATA.places.map(p=>({id:p.id,name:p.name,place:p.place,area:p.area,map:p.map,type:'Điểm đến',exact:false})),...DATA.products.map(p=>({id:p.id,name:p.name,place:p.place||'',area:p.area||'',map:p.map,type:'Đặc sản',exact:false}))];mapItems.forEach(x=>sel.add(new Option(`${x.type} · ${x.name}${x.place?' – '+x.place:''}`,x.id)));if(window.L){digitalMap=L.map('interactiveMap').setView([10.45,105.65],8);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(digitalMap);setTimeout(()=>digitalMap.invalidateSize(),250);}sel.addEventListener('change',()=>selectMapItem(sel.value));$('findNearby').addEventListener('click',findNearbyServices);}
+async function geocodeItem(item){const query=`${item.name}, ${item.place||''}, ${item.area||''}, Đồng Tháp, Việt Nam`;const url='https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q='+encodeURIComponent(query);const r=await fetch(url,{headers:{'Accept-Language':'vi'}});if(!r.ok)throw new Error('Không truy cập được dịch vụ định vị');const a=await r.json();if(!a.length)throw new Error('Chưa tìm thấy tọa độ phù hợp');return {lat:+a[0].lat,lon:+a[0].lon,label:a[0].display_name};}
+let selectedMapItem=null,selectedCoords=null;
+async function selectMapItem(id){const item=mapItems.find(x=>x.id===id);if(!item)return;selectedMapItem=item;selectedCoords=null;$('nearbyResults').innerHTML='';$('mapStatus').textContent='Đang xác định vị trí địa danh…';$('openMap').href=item.map||`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.name+' '+item.place)}`;try{const pos=await geocodeItem(item);selectedCoords=pos;if(digitalMap){if(mainMarker)digitalMap.removeLayer(mainMarker);nearMarkers.forEach(m=>digitalMap.removeLayer(m));nearMarkers=[];mainMarker=L.marker([pos.lat,pos.lon]).addTo(digitalMap).bindPopup(`<b>${esc(item.name)}</b><br>${esc(item.type)} · vị trí tham chiếu`).openPopup();digitalMap.setView([pos.lat,pos.lon],14);} $('mapStatus').textContent=`Đã định vị tham chiếu: ${item.name}. Chọn bán kính và bấm “Tìm gần đây”.`; }catch(e){$('mapStatus').textContent='Chưa định vị tự động được địa danh. Bạn vẫn có thể mở Google Maps; hãy kiểm tra kết quả trước khi dùng.';}}
+function haversine(lat1,lon1,lat2,lon2){const R=6371000,toRad=x=>x*Math.PI/180,dLat=toRad(lat2-lat1),dLon=toRad(lon2-lon1),a=Math.sin(dLat/2)**2+Math.cos(toRad(lat1))*Math.cos(toRad(lat2))*Math.sin(dLon/2)**2;return 2*R*Math.atan2(Math.sqrt(a),Math.sqrt(1-a));}
+async function findNearbyServices(){if(!selectedMapItem){$('mapStatus').textContent='Vui lòng chọn điểm đến hoặc sản phẩm trước.';return;}if(!selectedCoords){$('mapStatus').textContent='Chưa có tọa độ để tính bán kính. Hãy mở Google Maps hoặc chọn địa danh khác.';return;}const radius=+$('nearbyRadius').value;$('mapStatus').textContent='Đang tìm quán ăn và cơ sở thực phẩm trong bán kính đã chọn…';$('nearbyResults').innerHTML='';const q=`[out:json][timeout:25];(node(around:${radius},${selectedCoords.lat},${selectedCoords.lon})[amenity~"^(restaurant|cafe|fast_food|food_court|ice_cream)$"];way(around:${radius},${selectedCoords.lat},${selectedCoords.lon})[amenity~"^(restaurant|cafe|fast_food|food_court|ice_cream)$"];node(around:${radius},${selectedCoords.lat},${selectedCoords.lon})[shop~"^(food|bakery|confectionery|deli|supermarket)$"];way(around:${radius},${selectedCoords.lat},${selectedCoords.lon})[shop~"^(food|bakery|confectionery|deli|supermarket)$"];);out center tags;`;try{const resp=await fetch('https://overpass-api.de/api/interpreter',{method:'POST',body:q,headers:{'Content-Type':'text/plain;charset=UTF-8'}});if(!resp.ok)throw new Error('Dịch vụ bản đồ đang bận hoặc giới hạn truy cập');const data=await resp.json();const results=(data.elements||[]).map(e=>{const lat=e.lat??e.center?.lat,lon=e.lon??e.center?.lon;if(!lat||!lon)return null;const t=e.tags||{},name=t.name||t['name:vi']||t.brand||'Cơ sở chưa có tên trên bản đồ';return {name,lat,lon,distance:haversine(selectedCoords.lat,selectedCoords.lon,lat,lon),kind:t.amenity||t.shop||'Cơ sở thực phẩm',address:[t['addr:street'],t['addr:suburb'],t['addr:city']].filter(Boolean).join(', '),url:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name+' '+lat+','+lon)}`};}).filter(Boolean).sort((a,b)=>a.distance-b.distance);const unique=[...new Map(results.map(x=>[x.name+'|'+x.lat.toFixed(4)+'|'+x.lon.toFixed(4),x])).values()].slice(0,20);if(digitalMap){nearMarkers.forEach(m=>digitalMap.removeLayer(m));nearMarkers=[];unique.forEach(x=>nearMarkers.push(L.marker([x.lat,x.lon]).addTo(digitalMap).bindPopup(`<b>${esc(x.name)}</b><br>${(x.distance/1000).toFixed(1)} km`)));}if(!unique.length){$('nearbyResults').innerHTML='<p>Chưa có cơ sở được lập dữ liệu OpenStreetMap trong bán kính này. Thử tăng bán kính hoặc mở Google Maps.</p>';}else{$('nearbyResults').innerHTML=unique.map(x=>`<div class="nearby-item"><b>${esc(x.name)}</b><small>${esc(x.kind)} · ${(x.distance/1000).toFixed(2)} km${x.address?' · '+esc(x.address):''}</small><a class="btn soft" href="${x.url}" target="_blank" rel="noopener">Xem trên Google Maps ↗</a></div>`).join('');}$('mapStatus').textContent=`Tìm thấy ${unique.length} địa điểm được ghi nhận trong OpenStreetMap trong bán kính ${(radius/1000)} km. Khoảng cách là đường chim bay; hãy xác minh tình trạng hoạt động và thông tin trước khi đến.`;}catch(e){$('mapStatus').textContent='Không lấy được dữ liệu dịch vụ lân cận lúc này. Có thể dịch vụ miễn phí đang giới hạn truy cập; hãy thử lại sau hoặc mở Google Maps.';const fallbackUrl='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('quán ăn gần '+selectedMapItem.name+' '+selectedMapItem.place);$('nearbyResults').innerHTML=`<a class="btn blue" target="_blank" rel="noopener" href="${fallbackUrl}">Tìm quán ăn trên Google Maps ↗</a>`;}}
 function renderStatistics(){const places=DATA.places,products=DATA.products;const areas=[...new Set(places.map(x=>x.area).filter(Boolean))];$('statPlaces').textContent=places.length;$('statProducts').textContent=products.length;$('statAreas').textContent=areas.length;$('statCategories').textContent=new Set([...places.map(x=>x.category),...products.map(x=>x.category)]).size;function bars(data,target){const counts={};data.forEach(x=>{const k=x.area||x.place||'Chưa phân vùng';counts[k]=(counts[k]||0)+1});const max=Math.max(1,...Object.values(counts));$(target).innerHTML=Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="bar-row"><div class="bar-label"><span>${esc(k)}</span><b>${v}</b></div><div class="bar-track"><div class="bar-fill" style="width:${v/max*100}%"></div></div></div>`).join('');}bars(places,'placeStats');bars(products,'productStats');}
-function openPlace(id){active=DATA.places.find(p=>p.id===id);if(!active)return;let p=active;let query=encodeURIComponent(p.videoQuery);let imgs=[p.photo,'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=75','https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=75'];$('detail').innerHTML=`<div class="detail-kicker">${esc(p.category)} · Hồ sơ ${esc(p.id)}</div><h2>${esc(p.name)}</h2><div class="detail-meta">${esc(p.place)} · Địa bàn ${esc(p.area)}</div><img class="detail-hero" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"><div class="notice">Ảnh minh họa tham khảo từ Internet. Nhóm có thể thay ảnh thật bằng cách chép ảnh vào thư mục <b>assets/diem-den/</b> và sửa đường dẫn trong <b>data/dong-thap-so-data.json</b>.</div><div class="detail-layout"><div><h3>Giới thiệu tổng quan</h3><p>${esc(p.summary)}</p><h3>Câu chuyện và giá trị địa phương</h3><p>${esc(p.story)}</p><h3>Trải nghiệm gợi ý</h3><p>${esc(p.activities)}</p><h3>Thời điểm và lưu ý tham quan</h3><p>${esc(p.best)}</p><h3>Ẩm thực và đặc sản gợi ý</h3><p>${esc(p.food)}</p><h3>Thư viện hình ảnh</h3><div class="gallery">${imgs.map((u,i)=>`<img loading="lazy" src="${u}" alt="Ảnh minh họa ${i+1} ${esc(p.name)}">`).join('')}</div><div class="notice">Bộ ảnh trên hiện là hình tham khảo theo chủ đề, chưa phải bộ ảnh xác minh tại điểm đến.</div><h3>Video minh họa</h3><div class="video-box"><b>Video về ${esc(p.name)}</b><p>Mở danh sách video trên YouTube để chọn phóng sự, video giới thiệu hoặc trải nghiệm phù hợp. Nhóm có thể thay liên kết này bằng video tự quay hoặc video chính thức đã xin phép.</p><a class="btn" href="https://www.youtube.com/results?search_query=${query}" target="_blank" rel="noopener">▶ Xem video trên YouTube</a></div></div><aside><div class="sidebox"><h3>Thông tin tham quan</h3><p><b>Khu vực:</b> ${esc(p.place)}</p><p><b>Phạm vi:</b> ${esc(p.area)}</p><p><b>Thời điểm:</b> ${esc(p.best)}</p><p><b>Tình trạng:</b> ${esc(p.status)}</p><div class="detail-actions"><a class="btn blue" href="${p.map}" target="_blank" rel="noopener">Mở Google Maps</a><button class="btn soft" onclick="makeQR('${p.id}')">Tạo QR trang này</button></div><div id="qr-${p.id}" class="qr-area"></div></div><div class="sidebox"><h3>Nguồn tham khảo</h3><p>Ưu tiên đối chiếu với cổng thông tin tỉnh, đơn vị quản lý điểm đến và cơ quan văn hóa – du lịch.</p><a class="btn soft" href="https://dongthap.gov.vn/" target="_blank" rel="noopener">Cổng thông tin Đồng Tháp</a><p class="meta">Nguồn ảnh hiện tại: Unsplash (ảnh minh họa, cần thay hoặc kiểm tra quyền sử dụng trước khi công bố).</p></div></aside></div>`;$('modal').classList.add('open');document.body.style.overflow='hidden'}
-function openProduct(id){active=DATA.products.find(p=>p.id===id);if(!active)return;let p=active;let query=encodeURIComponent(p.videoQuery);let imgs=[p.photo,'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=75','https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=75'];$('detail').innerHTML=`<div class="detail-kicker">${esc(p.category)} · Hồ sơ sản phẩm ${esc(p.id)}</div><h2>${esc(p.name)}</h2><div class="detail-meta">Vùng gắn với sản phẩm: ${esc(p.place)} · Tỉnh Đồng Tháp mới</div><img class="detail-hero" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"><div class="notice">Ảnh hiện tại là ảnh minh họa tham khảo, chưa xác nhận là ảnh đúng sản phẩm/cơ sở. Nhóm dự án cần thay bằng ảnh tự chụp hoặc ảnh được cho phép sử dụng.</div><div class="detail-layout"><div><h3>Giới thiệu sản phẩm</h3><p>${esc(p.summary)}</p><h3>Nguồn gốc và câu chuyện địa phương</h3><p>${esc(p.story)}</p><h3>Nguyên liệu và quy trình chế biến / sản xuất</h3><p>${esc(p.production)}</p><h3>Trải nghiệm, thưởng thức và lựa chọn sản phẩm</h3><p>${esc(p.experience)}</p><h3>Sản phẩm liên quan</h3><p>${esc(p.relatedProducts)}</p><h3>Thư viện hình ảnh</h3><div class="gallery">${imgs.map((u,i)=>`<img loading="lazy" src="${u}" alt="Ảnh minh họa ${i+1} ${esc(p.name)}">`).join('')}</div><div class="notice">Bộ ảnh trên chỉ là ảnh minh họa theo chủ đề, cần thay bằng tư liệu đúng sản phẩm trước khi nghiệm thu/công bố.</div><h3>Video minh họa</h3><div class="video-box"><b>Video về ${esc(p.name)}</b><p>Liên kết tìm kiếm để nhóm chọn video đúng sản phẩm, đúng vùng và có quyền sử dụng. Ưu tiên video tự quay hoặc từ đơn vị chính thức.</p><a class="btn" href="https://www.youtube.com/results?search_query=${query}" target="_blank" rel="noopener">▶ Tìm video trên YouTube</a></div></div><aside><div class="sidebox"><h3>Địa điểm và vùng sản phẩm</h3><p><b>Địa bàn tham chiếu:</b> ${esc(p.place)}</p><p>${esc(p.locationDetail)}</p><p><b>Mùa vụ / thời điểm:</b> ${esc(p.season)}</p><p><b>Tình trạng dữ liệu:</b> ${esc(p.status)}</p><div class="detail-actions"><a class="btn blue" href="${p.map}" target="_blank" rel="noopener">Mở bản đồ vùng</a><button class="btn soft" onclick="makeProductQR('${p.id}')">Tạo QR hồ sơ</button></div><div id="qr-${p.id}" class="qr-area"></div></div><div class="sidebox"><h3>Nguồn tham khảo và xác minh</h3><p>${esc(p.sourceNote)}</p><p>Đối chiếu danh mục sản phẩm địa phương và tư liệu xúc tiến thương mại; nguồn này không thay thế hồ sơ xác nhận của từng cơ sở.</p><a class="btn soft" href="${p.sourceLinks[0]}" target="_blank" rel="noopener">Tạp chí Công Thương</a> <a class="btn soft" href="${p.sourceLinks[1]}" target="_blank" rel="noopener">Thông tin OCOP</a><p class="meta">Chưa tự điền tên cơ sở, số điện thoại, giá bán, chứng nhận OCOP hoặc địa chỉ cửa hàng khi chưa có bằng chứng xác thực.</p></div></aside></div>`;$('modal').classList.add('open');document.body.style.overflow='hidden'}
-function makeProductQR(id){let p=DATA.products.find(x=>x.id===id),box=$('qr-'+id);box.innerHTML='';let url=location.href.split('#')[0]+'#'+id;if(window.QRCode)new QRCode(box,{text:url,width:150,height:150});else box.textContent='Không tải được thư viện QR.'}
-function makeQR(id){let p=DATA.places.find(x=>x.id===id)||DATA.products.find(x=>x.id===id),box=$('qr-'+id);box.innerHTML='';let url=location.href.split('#')[0]+'#'+id; if(window.QRCode)new QRCode(box,{text:url,width:150,height:150});else box.textContent='Không tải được thư viện QR.'}
+function openPlace(id){active=DATA.places.find(p=>p.id===id);if(!active)return;let p=active;let query=encodeURIComponent(p.videoQuery);let imgs=[p.photo,'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=75','https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=75'];$('detail').innerHTML=`<div class="detail-kicker">${esc(p.category)} · Hồ sơ ${esc(p.id)}</div><h2>${esc(p.name)}</h2><div class="detail-meta">${esc(p.place)} · Địa bàn ${esc(p.area)}</div><img class="detail-hero" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"><div class="notice">Ảnh minh họa tham khảo từ Internet. Nhóm có thể thay ảnh thật bằng cách chép ảnh vào thư mục <b>assets/diem-den/</b> và sửa đường dẫn trong <b>data/dong-thap-so-data.json</b>.</div><div class="detail-layout"><div><h3>Giới thiệu tổng quan</h3><p>${esc(p.summary)}</p><h3>Câu chuyện và giá trị địa phương</h3><p>${esc(p.story)}</p><h3>Trải nghiệm gợi ý</h3><p>${esc(p.activities)}</p><h3>Thời điểm và lưu ý tham quan</h3><p>${esc(p.best)}</p><h3>Ẩm thực và đặc sản gợi ý</h3><p>${esc(p.food)}</p><h3>Thư viện hình ảnh</h3><div class="gallery">${imgs.map((u,i)=>`<img loading="lazy" src="${u}" alt="Ảnh minh họa ${i+1} ${esc(p.name)}">`).join('')}</div><div class="notice">Bộ ảnh trên hiện là hình tham khảo theo chủ đề, chưa phải bộ ảnh xác minh tại điểm đến.</div><h3>Video minh họa</h3><div class="video-box"><b>Video về ${esc(p.name)}</b><p>Mở danh sách video trên YouTube để chọn phóng sự, video giới thiệu hoặc trải nghiệm phù hợp. Nhóm có thể thay liên kết này bằng video tự quay hoặc video chính thức đã xin phép.</p><a class="btn" href="https://www.youtube.com/results?search_query=${query}" target="_blank" rel="noopener">▶ Xem video trên YouTube</a></div></div><aside><div class="sidebox"><h3>Thông tin tham quan</h3><p><b>Khu vực:</b> ${esc(p.place)}</p><p><b>Phạm vi:</b> ${esc(p.area)}</p><p><b>Thời điểm:</b> ${esc(p.best)}</p><p><b>Tình trạng:</b> ${esc(p.status)}</p><div class="detail-actions"><a class="btn blue" href="${p.map}" target="_blank" rel="noopener">Mở Google Maps</a><button class="btn soft" onclick="makeQR('${p.id}')">Tạo QR trang này</button></div><div id="qr-${p.id}" class="qr-area"></div></div><div class="sidebox"><h3>Nguồn tham khảo</h3><p>Ưu tiên đối chiếu với cổng thông tin tỉnh, đơn vị quản lý điểm đến và cơ quan văn hóa – du lịch.</p><a class="btn soft" href="https://dongthap.gov.vn/" target="_blank" rel="noopener">Cổng thông tin Đồng Tháp</a><p class="meta">Nguồn ảnh hiện tại: Unsplash (ảnh minh họa, cần thay hoặc kiểm tra quyền sử dụng trước khi công bố).</p></div></aside></div>`;$('modal').classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>renderQR(p.id),100)}
+function openProduct(id){active=DATA.products.find(p=>p.id===id);if(!active)return;let p=active;let query=encodeURIComponent(p.videoQuery);let imgs=[p.photo,'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=75','https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=75'];$('detail').innerHTML=`<div class="detail-kicker">${esc(p.category)} · Hồ sơ sản phẩm ${esc(p.id)}</div><h2>${esc(p.name)}</h2><div class="detail-meta">Vùng gắn với sản phẩm: ${esc(p.place)} · Tỉnh Đồng Tháp mới</div><img class="detail-hero" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"><div class="notice">Ảnh hiện tại là ảnh minh họa tham khảo, chưa xác nhận là ảnh đúng sản phẩm/cơ sở. Nhóm dự án cần thay bằng ảnh tự chụp hoặc ảnh được cho phép sử dụng.</div><div class="detail-layout"><div><h3>Giới thiệu sản phẩm</h3><p>${esc(p.summary)}</p><h3>Nguồn gốc và câu chuyện địa phương</h3><p>${esc(p.story)}</p><h3>Nguyên liệu và quy trình chế biến / sản xuất</h3><p>${esc(p.production)}</p><h3>Trải nghiệm, thưởng thức và lựa chọn sản phẩm</h3><p>${esc(p.experience)}</p><h3>Sản phẩm liên quan</h3><p>${esc(p.relatedProducts)}</p><h3>Thư viện hình ảnh</h3><div class="gallery">${imgs.map((u,i)=>`<img loading="lazy" src="${u}" alt="Ảnh minh họa ${i+1} ${esc(p.name)}">`).join('')}</div><div class="notice">Bộ ảnh trên chỉ là ảnh minh họa theo chủ đề, cần thay bằng tư liệu đúng sản phẩm trước khi nghiệm thu/công bố.</div><h3>Video minh họa</h3><div class="video-box"><b>Video về ${esc(p.name)}</b><p>Liên kết tìm kiếm để nhóm chọn video đúng sản phẩm, đúng vùng và có quyền sử dụng. Ưu tiên video tự quay hoặc từ đơn vị chính thức.</p><a class="btn" href="https://www.youtube.com/results?search_query=${query}" target="_blank" rel="noopener">▶ Tìm video trên YouTube</a></div></div><aside><div class="sidebox"><h3>Địa điểm và vùng sản phẩm</h3><p><b>Địa bàn tham chiếu:</b> ${esc(p.place)}</p><p>${esc(p.locationDetail)}</p><p><b>Mùa vụ / thời điểm:</b> ${esc(p.season)}</p><p><b>Tình trạng dữ liệu:</b> ${esc(p.status)}</p><div class="detail-actions"><a class="btn blue" href="${p.map}" target="_blank" rel="noopener">Mở bản đồ vùng</a><button class="btn soft" onclick="makeProductQR('${p.id}')">Tạo QR hồ sơ</button></div><div id="qr-${p.id}" class="qr-area"></div></div><div class="sidebox"><h3>Nguồn tham khảo và xác minh</h3><p>${esc(p.sourceNote)}</p><p>Đối chiếu danh mục sản phẩm địa phương và tư liệu xúc tiến thương mại; nguồn này không thay thế hồ sơ xác nhận của từng cơ sở.</p><a class="btn soft" href="${p.sourceLinks[0]}" target="_blank" rel="noopener">Tạp chí Công Thương</a> <a class="btn soft" href="${p.sourceLinks[1]}" target="_blank" rel="noopener">Thông tin OCOP</a><p class="meta">Chưa tự điền tên cơ sở, số điện thoại, giá bán, chứng nhận OCOP hoặc địa chỉ cửa hàng khi chưa có bằng chứng xác thực.</p></div></aside></div>`;$('modal').classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>renderQR(p.id),100)}
+function renderQR(id){const box=$('qr-'+id);if(!box)return;box.innerHTML='';const url=location.href.split('#')[0]+'#'+id;if(window.QRCode){new QRCode(box,{text:url,width:150,height:150,correctLevel:QRCode.CorrectLevel.M});setTimeout(()=>{const canvas=box.querySelector('canvas'),img=box.querySelector('img');const data=canvas?canvas.toDataURL('image/png'):(img?img.src:'');if(data)box.insertAdjacentHTML('beforeend',`<div class="qr-tools"><a class="btn soft" download="QR-${id}.png" href="${data}">Tải mã QR PNG</a><a class="btn soft" target="_blank" rel="noopener" href="${url}">Mở hồ sơ</a></div>`);},150);}else box.textContent='Không tải được thư viện QR.';}
+function makeProductQR(id){renderQR(id)}function makeQR(id){renderQR(id)}
 function closeModal(){$('modal').classList.remove('open');document.body.style.overflow=''}
-$('menu').onclick=()=>$('nav').classList.toggle('open');$('close').onclick=closeModal;$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});['q','cat','area'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',renderPlaces));['pq','pcat'].forEach(id=>$(id).addEventListener(id==='pq'?'input':'change',renderProducts));
+$('menu').onclick=()=>$('nav').classList.toggle('open');$('close').onclick=closeModal;$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});['q','cat','area','placeFilter'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',renderPlaces));['pq','pcat','parea','pplace'].forEach(id=>$(id).addEventListener(id==='pq'?'input':'change',renderProducts));
 initFilters();renderPlaces();renderProducts();initDigitalMap();renderStatistics();if(location.hash){let id=location.hash.slice(1);if(DATA.places.some(p=>p.id===id))setTimeout(()=>openPlace(id),300);else if(DATA.products.some(p=>p.id===id))setTimeout(()=>openProduct(id),300)}
 </script></body></html>

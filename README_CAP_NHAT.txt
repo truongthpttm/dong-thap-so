@@ -32,3 +32,13 @@ PHIEN BAN V4.2 - KHOI PHUC BAN DO SO VA THONG KE
 - Ban do co khung Google Maps, o tim kiem va danh sach 20 diem den + 30 san pham.
 - Them muc Thong ke: tong so diem den, san pham, khong gian dia ban, nhom noi dung va bieu do phan bo.
 - Cac vi tri tren ban do la ket qua tim kiem theo ten/dia ban; chua thay the toa do va dia chi co so da xac minh.
+
+
+PHIEN BAN V4.3 - BAN DO TUONG TAC, GOI Y DICH VU GAN DIEM DEN, BO LOC VA QR
+- Ban do dung Leaflet/OpenStreetMap; khi chon mot ho so, website thu dinh vi ten dia danh bang Nominatim.
+- Nut Tim gan day truy van Overpass de tim nha hang, quan ca phe, do an nhanh va mot so loai cua hang thuc pham trong ban kinh 2/5/10/20 km; sap xep theo khoang cach duong chim bay.
+- Du lieu quan an/co so la du lieu cong dong OpenStreetMap, khong phai danh sach da du an xac minh; co the thieu, sai hoac dich vu cong cong tam thoi gioi han. Can goi xac minh truoc khi dua vao danh sach chinh thuc.
+- Bo loc diem den: loai hinh, dia ban Dong Thap cu/Tien Giang cu, va dia danh/huyen-thanh pho duoc ghi trong ho so. Bo loc san pham: nhom san pham, dia ban va dia danh tham chieu. Ten dia ban can duoc nhom chuan hoa theo don vi hanh chinh hien hanh.
+- QR tu dong tao khi mo ho so diem den/san pham; co nut tai PNG. QR dan den URL trang chi tiet voi ma #DTxxx / #SPxxx. Can publish website tren GitHub Pages truoc khi in QR.
+- Khong co Google Places API key; khong tu dong lay duoc danh sach cua hang chinh thuc co danh gia/so dien thoai. Muon co danh sach chinh xac, nhom can xac minh va them du lieu co so vao danh muc rieng.
+- Ban do va tim gan day can ket noi internet va cho phep tai thu vien Leaflet, OpenStreetMap.
