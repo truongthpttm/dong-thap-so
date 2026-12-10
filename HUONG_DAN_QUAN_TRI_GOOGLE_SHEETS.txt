@@ -1,0 +1,48 @@
+ĐỒNG THÁP SỐ – GÓI QUẢN TRỊ GOOGLE SHEETS + APPS SCRIPT
+
+GÓI NÀY GỒM
+- index.html: website V5.1, giữ dữ liệu dự phòng và có sẵn bộ nạp dữ liệu trực tuyến (cần dán URL Apps Script).
+- assets/, data/: giữ nguyên thư viện ảnh và dữ liệu V5.1.
+- apps-script/Code.gs: backend CRUD, phân quyền.
+- apps-script/SeedData.gs: nạp 20 địa điểm + 30 sản phẩm ban đầu.
+- apps-script/Admin.html: giao diện quản trị.
+
+A. TẠO GOOGLE SHEET
+1. Tạo Google Sheets mới, đặt tên: DONG THAP SO - HE THONG DU LIEU.
+2. Vào Extensions > Apps Script.
+3. Trong dự án Apps Script, thay nội dung Code.gs bằng file apps-script/Code.gs.
+4. Nhấn dấu + > Script, đặt tên SeedData, dán file apps-script/SeedData.gs.
+5. Nhấn dấu + > HTML, đặt tên chính xác Admin, dán apps-script/Admin.html.
+6. Lưu dự án. Chọn hàm setup rồi Run, cấp quyền. Hàm setup tạo 3 tab Catalog, Users, Events và nhập 20 + 30 hồ sơ. Tài khoản chạy setup được thêm vai trò ADMIN nếu Google trả về email.
+
+B. CẤP QUYỀN NHIỀU GIÁO VIÊN
+1. Trong Google Sheet, mở Share và chia sẻ file cho từng giáo viên với quyền Editor. Đây là lớp quyền Google Drive bắt buộc vì web app chạy theo tài khoản người truy cập.
+2. Quay lại web app, tài khoản ADMIN mở tab Tài khoản giáo viên, thêm đúng email Google và chọn ADMIN / EDITOR / VIEWER.
+3. ADMIN: quản lý giáo viên, thêm/sửa/ẩn/xóa hồ sơ. EDITOR: thêm/sửa/ẩn hồ sơ. VIEWER: chỉ xem.
+4. Giáo viên truy cập URL /exec bằng đúng tài khoản Google đã được cấp. Nếu báo không xác định email, kiểm tra loại tài khoản và cách triển khai.
+
+C. TRIỂN KHAI WEB APP
+1. Apps Script > Deploy > New deployment > Select type: Web app.
+2. Execute as: User accessing the web app.
+3. Who has access: chọn nhóm người dùng phù hợp mà tài khoản Google Workspace cho phép; nếu dùng Gmail cá nhân, chọn tùy chọn yêu cầu người có tài khoản Google đăng nhập (nếu giao diện cung cấp).
+4. Deploy, hoàn tất quyền OAuth, sao chép URL kết thúc bằng /exec.
+5. Mở URL /exec để kiểm tra giao diện quản trị.
+6. Mở URL /exec?public=1&callback=cbTest để kiểm tra dữ liệu JSONP (nội dung trả về bắt đầu bằng cbTest({"ok":true...).
+
+D. KẾT NỐI WEBSITE
+1. Trong index.html, tìm dòng DONG_THAP_SO_API='PASTE_APPS_SCRIPT_WEB_APP_EXEC_URL_HERE'.
+2. Thay phần PASTE... bằng URL /exec vừa triển khai, giữ nguyên dấu nháy.
+3. Tải index.html đã sửa lên GitHub repository, ghi đè file cũ. Các file assets/ và data/ không cần tải lại nếu không thay đổi.
+4. Mở website, Ctrl+F5. Website vẫn dùng dữ liệu V5.1 nếu API chưa kết nối; khi API hoạt động sẽ lấy dữ liệu Catalog từ Sheets.
+
+E. CẤU TRÚC GOOGLE SHEETS
+- Catalog: một dòng / hồ sơ, data_json giữ đầy đủ trường linh hoạt; published quyết định hồ sơ có hiển thị công khai không.
+- Users: email, role, active, created_at, created_by.
+- Events: nhật ký thao tác quản trị.
+
+LƯU Ý AN TOÀN VÀ KIỂM THỬ
+- Chưa thể xác nhận quyền đăng nhập nhiều giáo viên cho tới khi deploy thử bằng ít nhất hai tài khoản thật và kiểm tra Session.getActiveUser().
+- Nếu Apps Script không trả email người truy cập, không bật ghi dữ liệu công khai; cần điều chỉnh phương án xác thực theo loại tài khoản Google Workspace đang dùng.
+- Tải ảnh lên Google Drive hoặc dịch vụ lưu trữ ảnh rồi dán URL công khai vào trường photo; không lưu ảnh nhị phân trực tiếp trong ô Sheets.
+- Xóa là xóa vĩnh viễn dòng Catalog; chỉ ADMIN được xóa. Dùng nút Ẩn khỏi website nếu chỉ muốn tạm ẩn.
+- Dữ liệu ảnh minh họa V5.1 vẫn cần xác minh quyền sử dụng và tính đúng địa danh.
