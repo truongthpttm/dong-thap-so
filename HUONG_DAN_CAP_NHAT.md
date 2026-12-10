@@ -30,3 +30,11 @@
 
 ## Apps Script
 File `Code.gs` có hàm tự tạo tab `Events` nếu chưa có, khắc phục lỗi thiếu tab. Hãy triển khai và kiểm thử riêng trước khi kết nối vào website. Gói hiện tại chưa tự động gửi thống kê từ giao diện để tránh báo cáo sai khi endpoint chưa được xác minh.
+
+## Thay ảnh minh họa bằng ảnh do nhóm tải lên
+1. Tải ảnh vào thư mục `assets` (ví dụ: `tram-chim.jpg`).
+2. Trong `index.html`, tìm mảng `places` hoặc `foods`.
+3. Thay `image:commonsImage("...")` bằng `image:"assets/tram-chim.jpg"`.
+4. Với ảnh ở trang Văn hóa, thay URL trong thẻ `<img src="...">` bằng đường dẫn `assets/ten-anh.jpg`.
+5. Commit thay đổi lên GitHub Pages.
+6. Xem `NGUON_ANH_VA_GHI_CONG.txt` để biết nguồn ảnh hiện tại.
