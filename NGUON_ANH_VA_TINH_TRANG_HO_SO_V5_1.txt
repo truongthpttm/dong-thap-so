@@ -1,0 +1,107 @@
+THƯ VIỆN HÌNH ẢNH ĐỒNG THÁP SỐ V5.1
+
+Nguyên tắc: chỉ ảnh có nguồn khớp tên địa danh/sản phẩm mới được gắn làm ảnh tham khảo. Các hồ sơ còn lại dùng ảnh tạm có tên hồ sơ, không giả làm ảnh thực tế. Kiểm tra quyền sử dụng/ghi công với chủ sở hữu trước khi phát hành công khai.
+
+ĐỊA DANH
+DT001 | Vườn quốc gia Tràm Chim | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://dulich.petrotimes.vn/he-sinh-thai-doc-dao-cua-vuon-quoc-gia-tram-chim-627299.html (PetroTimes – Hệ sinh thái độc đáo của Vườn quốc gia Tràm Chim)
+DT002 | Khu di tích Xẻo Quít | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/DT002-khu-di-tich-xeo-quit.svg
+DT003 | Làng hoa Sa Đéc | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/DT003-lang-hoa-sa-ec.svg
+DT004 | Đồng Sen Tháp Mười | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://baovephapluat.vn/the-thao-giai-tri/thuong-hieu-du-lich/ve-dong-thap-dam-chim-trong-khong-gian-bat-ngat-huong-sen-141769.html (Báo Bảo vệ pháp luật – Không gian sen Tháp Mười)
+DT005 | Khu di tích Gò Tháp | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/DT005-khu-di-tich-go-thap.svg
+DT006 | Khu di tích Nguyễn Sinh Sắc | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/DT006-khu-di-tich-nguyen-sinh-sac.svg
+DT007 | Khu du lịch sinh thái Gáo Giồng | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/DT007-khu-du-lich-sinh-thai-gao-giong.svg
+DT008 | Khu du lịch Văn hóa Phương Nam | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/DT008-khu-du-lich-van-hoa-phuong-nam.svg
+DT009 | Nhà cổ Huỳnh Thủy Lê | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/DT009-nha-co-huynh-thuy-le.svg
+DT010 | Chùa Kiến An Cung | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://dongthaptourism.com.vn/directory/chua-kien-an-cung/ (Cổng du lịch Đồng Tháp – Chùa Kiến An Cung)
+TG001 | Chùa Vĩnh Tràng | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://dulichbinhminh.com/chua-vinh-trang-my-tho (Du lịch Bình Minh – Chùa Vĩnh Tràng)
+TG002 | Cù lao Thới Sơn | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://www.yong.vn/cu-lao-thoi-son-tvpl (Yong.vn – Cù lao Thới Sơn)
+TG003 | Trại rắn Đồng Tâm | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/TG003-trai-ran-ong-tam.svg
+TG004 | Biển Tân Thành | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://www.homepaylater.vn/blog/kham-pha-khu-du-lich-bien-tan-thanh/ (Home PayLater – Biển Tân Thành)
+TG005 | Di tích Rạch Gầm – Xoài Mút | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/TG005-di-tich-rach-gam-xoai-mut.svg
+TG006 | Di tích Chiến thắng Ấp Bắc | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/TG006-di-tich-chien-thang-ap-bac.svg
+TG007 | Làng cổ Đông Hòa Hiệp | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/TG007-lang-co-ong-hoa-hiep.svg
+TG008 | Khu vực chợ nổi Cái Bè | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/TG008-khu-vuc-cho-noi-cai-be.svg
+TG009 | Đền thờ Trương Định | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/TG009-en-tho-truong-inh.svg
+TG010 | Thiền viện Trúc Lâm Chánh Giác | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/TG010-thien-vien-truc-lam-chanh-giac.svg
+
+ĐẶC SẢN
+SP001 | Hủ tiếu Sa Đéc | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://mekongsen.vn/976dH91bCd1872F (Mekong Sen – Hủ tiếu Sa Đéc)
+SP002 | Nem Lai Vung | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://vietnamnet.vn/en/dong-thap-s-nem-lai-vung-a-colorful-flavorful-delicacy-of-vietnam-2339266.html (VietnamNet – Nem Lai Vung)
+SP003 | Xoài Cao Lãnh | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP003-xoai-cao-lanh.svg
+SP004 | Trà sen | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP004-tra-sen.svg
+SP005 | Tâm sen | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP005-tam-sen.svg
+SP006 | Hạt sen sấy | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP006-hat-sen-say.svg
+SP007 | Sữa sen | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP007-sua-sen.svg
+SP008 | Mứt sen | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP008-mut-sen.svg
+SP009 | Bánh phồng tôm Sa Giang | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://vietreader.com/travel/food/87461-5-types-of-dong-thap-vietnam-specialties-are-always-popular-with-tourists-delicious-rustic-but-full-of-character.html (Vietreader – Bánh phồng tôm Sa Giang)
+SP010 | Bột gạo Sa Đéc | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP010-bot-gao-sa-ec.svg
+SP011 | Bánh tráng Sa Đéc | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP011-banh-trang-sa-ec.svg
+SP012 | Quýt hồng Lai Vung | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://trucvufarm.com.vn/san-pham/cay-giong-quyt-hong-lai-vung/ (Trúc Vũ Farm – Vườn quýt hồng Lai Vung)
+SP013 | Khô cá lóc Đồng Tháp | Ảnh đúng địa danh/sản phẩm theo nguồn tham khảo; cần kiểm tra quyền sử dụng trước khi công bố.
+  Nguồn ảnh: https://dantocmiennui.baotintuc.vn/nhon-nhip-lang-nghe-kho-ca-loc-phuc-vu-tet-o-dong-thap-post357266.html (Báo ảnh Dân tộc và Miền núi – Làng nghề khô cá lóc)
+SP014 | Khô cá tra | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP014-kho-ca-tra.svg
+SP015 | Mắm cá linh | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP015-mam-ca-linh.svg
+SP016 | Mắm cá lóc | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP016-mam-ca-loc.svg
+SP017 | Bánh xèo miền Tây | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP017-banh-xeo-mien-tay.svg
+SP018 | Cá lóc nướng trui | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP018-ca-loc-nuong-trui.svg
+SP019 | Lẩu mắm | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP019-lau-mam.svg
+SP020 | Bánh giá Gò Công | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP020-banh-gia-go-cong.svg
+SP021 | Mắm tôm chà Gò Công | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP021-mam-tom-cha-go-cong.svg
+SP022 | Sơ ri Gò Công | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP022-so-ri-go-cong.svg
+SP023 | Bánh bèo chợ Hàng Bông Mỹ Tho | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP023-banh-beo-cho-hang-bong-my-tho.svg
+SP024 | Kẹo dừa | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP024-keo-dua.svg
+SP025 | Mật ong hoa nhãn | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP025-mat-ong-hoa-nhan.svg
+SP026 | Rượu trái cây địa phương | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP026-ruou-trai-cay-ia-phuong.svg
+SP027 | Bánh in | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP027-banh-in.svg
+SP028 | Bánh ít lá gai | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP028-banh-it-la-gai.svg
+SP029 | Mãng cầu Tân Phước | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP029-mang-cau-tan-phuoc.svg
+SP030 | Thanh long Chợ Gạo | Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm.
+  Tệp ảnh tạm: assets/anh-ho-so/SP030-thanh-long-cho-gao.svg
