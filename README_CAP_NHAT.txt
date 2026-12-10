@@ -25,3 +25,10 @@ DONG THAP SO - GOI CAP NHAT V4.1
 - Tai len index.html, thu muc assets, thu muc data va README_CAP_NHAT.txt vao thu muc goc repository.
 - Khong xoa cac tep Apps Script, Google Sheets, backend hoac tep quan tri khac dang co.
 - Commit changes va doi GitHub Pages cap nhat.
+
+
+PHIEN BAN V4.2 - KHOI PHUC BAN DO SO VA THONG KE
+- Them muc Ban do so tren thanh dieu huong.
+- Ban do co khung Google Maps, o tim kiem va danh sach 20 diem den + 30 san pham.
+- Them muc Thong ke: tong so diem den, san pham, khong gian dia ban, nhom noi dung va bieu do phan bo.
+- Cac vi tri tren ban do la ket qua tim kiem theo ten/dia ban; chua thay the toa do va dia chi co so da xac minh.
