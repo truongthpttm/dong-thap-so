@@ -42,3 +42,18 @@ PHIEN BAN V4.3 - BAN DO TUONG TAC, GOI Y DICH VU GAN DIEM DEN, BO LOC VA QR
 - QR tu dong tao khi mo ho so diem den/san pham; co nut tai PNG. QR dan den URL trang chi tiet voi ma #DTxxx / #SPxxx. Can publish website tren GitHub Pages truoc khi in QR.
 - Khong co Google Places API key; khong tu dong lay duoc danh sach cua hang chinh thuc co danh gia/so dien thoai. Muon co danh sach chinh xac, nhom can xac minh va them du lieu co so vao danh muc rieng.
 - Ban do va tim gan day can ket noi internet va cho phep tai thu vien Leaflet, OpenStreetMap.
+
+
+CAP NHAT V4.5 - TIM KIEM DIA DIEM TU NHAP
+- Ban do so khong con bat buoc chon mot san pham/diem den co san.
+- Nguoi dung tu nhap dia diem/khu vuc lam moc va tu nhap loai dia diem muon tim.
+- Ho tro tu khoa pho bien: quan ca phe, quan nuoc/tra sua, nha hang/quan an, khach san/nha nghi, cua hang dac san, diem tham quan/di tich; tu khoa khac se thu tim theo ten tren OpenStreetMap va co lien ket tim tiep tren Google Maps.
+- Chon ban kinh 2/5/10/20 km; ket qua duoc sap xep theo khoang cach duong chim bay.
+- Du lieu phu thuoc OpenStreetMap va Nominatim, co the thieu; can kiem tra truoc khi su dung.
+
+CAP NHAT V4.6 - DINH VI VI TRI HIEN TAI
+- Khu vuc tim kiem co the nhap ten dia danh thu cong hoac bam nut "Dung vi tri hien tai cua toi".
+- Trinh duyet se hien hop thoai xin quyen truy cap vi tri; chi lay toa do sau khi nguoi dung dong y.
+- Can mo website qua HTTPS (GitHub Pages dap ung) va bat Location/GPS tren thiet bi.
+- Neu tu choi quyen, khong co GPS hoac dinh vi that bai, nguoi dung van co the nhap dia danh thu cong.
+- Toa do chi duoc dung trong phien trang hien tai de tim dia diem gan do; khong gui vao ho so hay luu thanh dia chi ca nhan.
