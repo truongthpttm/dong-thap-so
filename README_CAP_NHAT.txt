@@ -1,32 +1,27 @@
-ĐỒNG THÁP SỐ – BẢN MỞ RỘNG 20 ĐIỂM ĐẾN + 30 ĐẶC SẢN
+DONG THAP SO - GOI CAP NHAT V4.1
 
-CÀI ĐẶT GITHUB PAGES
-1. Giải nén ZIP. Mở thư mục dong-thap-so-v4.
-2. Sao lưu index.html đang có trong repository GitHub.
-3. Upload index.html mới và toàn bộ thư mục assets, data lên thư mục gốc repository.
-4. Không xóa các file backend/Google Apps Script/Google Sheets hiện có.
-5. Commit changes, chờ GitHub Pages cập nhật rồi mở website.
+1. NOI DUNG BO SUNG
+- 20 ho so diem den duoc giu nguyen.
+- 30 san pham dac san da duoc bo sung ho so rieng: gioi thieu, cau chuyen/vung gan voi san pham, nguyen lieu va quy trinh o muc tong quan, goi y trai nghiem/thuong thuc, mua vu, san pham lien quan, video tham khao, ban do vung va QR ho so.
+- Moi san pham co nut Xem ho so chi tiet va Ban do vung.
+- QR san pham mo truc tiep ho so san pham tren website.
+- Du lieu san pham nam trong data/dong-thap-so-data.json va cung duoc nhung trong index.html de GitHub Pages chay tinh.
 
-NỘI DUNG
-- 20 hồ sơ điểm đến có bài giới thiệu, câu chuyện, trải nghiệm, lưu ý, đặc sản gợi ý, bản đồ và nút video YouTube.
-- 30 sản phẩm/đặc sản ban đầu.
-- Tìm kiếm, lọc khu vực, lọc loại hình, trang chi tiết, tạo QR theo URL trang.
-- Giao diện responsive, tông hồng sen và xanh sông nước.
+2. LUU Y VE DO CHINH XAC
+- Dia diem trong ho so san pham hien la vung/dia ban gan voi san pham, KHONG phai dia chi cua hang hay co so san xuat da xac minh. Nut Ban do vung mo ket qua tim kiem khu vuc tren Google Maps.
+- Cac muc nhu keo dua, ruou trai cay, banh in, banh it la gai, sua sen, mat ong hoa nhan va mot so mon an dang o muc can khao sat them ve nguon goc/chu the tai Dong Thap moi.
+- Khong tu dien ten co so, so dien thoai, gia ban, chung nhan OCOP hoac toa do cua hang khi chua co tai lieu xac nhan.
+- Noi dung la ban bien tap nghien cuu ban dau, can phong van nha vuon/co so, doi chieu nhan san pham va co quan chuyen mon truoc khi cong bo chinh thuc.
+- Anh trong website van la anh minh hoa tham khao, khong dam bao la anh dung san pham. Can thay bang anh tu chup/anh duoc phep su dung.
+- Video la lien ket tim kiem YouTube theo ten san pham va dia ban, chua phai video da duoc kiem duyet.
 
-LƯU Ý TƯ LIỆU
-Ảnh hiện dùng là ảnh minh họa tham khảo từ Unsplash, không khẳng định là ảnh chụp tại đúng địa điểm. Video hiện là liên kết tìm kiếm YouTube theo tên điểm đến, chưa nhúng một video cụ thể để tránh gắn nhầm video hoặc vi phạm quyền sử dụng. Nội dung biên tập cần được đối chiếu với đơn vị quản lý trước khi công bố. Địa chỉ hành chính sau sáp nhập, tọa độ, giờ mở cửa, phí tham quan, liên hệ, tình trạng hoạt động và chứng nhận OCOP chưa được tự suy đoán.
+3. CAP NHAT DU LIEU
+- Sua data/dong-thap-so-data.json thi can dong bo cung du lieu vao DATA trong index.html; hien website chay tu du lieu nhung trong index.html, chua tu dong nap file JSON.
+- Moi san pham co cac truong: summary, story, production, experience, locationDetail, season, relatedProducts, sourceNote, map, videoQuery, sourceLinks.
+- Khi co co so xac minh, bo sung them ten chu the, dia chi, toa do, website/so lien he, ma so vung trong va chung nhan (neu co), kem nguon tai lieu.
 
-CÁCH THAY ẢNH SAU NÀY
-- Tạo thư mục assets/diem-den/ trong repository.
-- Đặt ảnh theo mã: DT001.jpg, DT002.jpg ... DT020.jpg.
-- Mở index.html hoặc data/dong-thap-so-data.json, tìm mã DT001 và thay giá trị photo bằng: assets/diem-den/DT001.jpg.
-- Tên file không dấu, không khoảng trắng. Nên dùng JPG/WebP, chiều ngang khoảng 1200 px, dung lượng 200–500 KB.
-- Ảnh phải do nhóm tự chụp, được cấp phép, hoặc có giấy phép cho phép tái sử dụng; ghi nguồn ảnh trong nội dung nếu cần.
-
-CÁCH THAY VIDEO SAU NÀY
-- Mỗi điểm có trường videoQuery trong dữ liệu.
-- Nếu có video YouTube được phép nhúng, bổ sung videoId và thay nút tìm kiếm bằng iframe: https://www.youtube-nocookie.com/embed/VIDEO_ID.
-- Không tải lại hoặc đăng lại video của người khác nếu chưa có quyền. Có thể dùng liên kết tới video gốc.
-
-CHỈNH DỮ LIỆU
-File data/dong-thap-so-data.json là bản dữ liệu riêng để tham khảo/chỉnh sửa. Trong bản hiện tại, dữ liệu trang được nhúng trực tiếp trong index.html để GitHub Pages chạy ngay, không cần API hoặc Google Sheets. Khi thay ảnh/video, chỉnh mảng DATA trong index.html (tìm const DATA=) hoặc yêu cầu ChatGPT đồng bộ JSON vào HTML.
+4. DANG LEN GITHUB PAGES
+- Sao luu index.html hien tai tren GitHub truoc khi ghi de.
+- Tai len index.html, thu muc assets, thu muc data va README_CAP_NHAT.txt vao thu muc goc repository.
+- Khong xoa cac tep Apps Script, Google Sheets, backend hoac tep quan tri khac dang co.
+- Commit changes va doi GitHub Pages cap nhat.
