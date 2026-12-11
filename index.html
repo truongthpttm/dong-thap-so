@@ -138,4 +138,45 @@ $('ambassadorForm')?.addEventListener('submit',e=>{e.preventDefault();saveCommun
 $('feedbackForm')?.addEventListener('submit',e=>{e.preventDefault();saveCommunity({kind:'Đánh giá',group:$('fbGroup').value,task:$('fbTask').value,rating:Number($('fbRate').value),comment:$('fbComment').value.trim()});$('fbStatus').textContent='Đã ghi nhận đánh giá thử nghiệm trên trình duyệt này. Nhóm có thể xuất CSV để tổng hợp minh chứng.';$('feedbackForm').reset();});
 $('exportCommunity')?.addEventListener('click',()=>{const all=readCommunity();if(!all.length){alert('Chưa có dữ liệu để xuất.');return;}const cols=['kind','createdAt','name','role','topic','story','contact','group','task','rating','comment','status'];const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const csv='\ufeff'+[cols.join(','),...all.map(x=>cols.map(k=>q(x[k])).join(','))].join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8;'}));const a=document.createElement('a');a.href=url;a.download='Dong_Thap_So_phan_hoi_thu_nghiem.csv';a.click();URL.revokeObjectURL(url);});$('clearCommunity')?.addEventListener('click',()=>{if(confirm('Xóa toàn bộ dữ liệu thử nghiệm đang lưu trên trình duyệt này?')){localStorage.removeItem(COMMUNITY_KEY);renderCommunityCount();$('ambStatus').textContent='Đã xóa dữ liệu cục bộ.';$('fbStatus').textContent='Đã xóa dữ liệu cục bộ.';}});renderStoryCards();renderCommunityCount();renderVr360Gallery();
 loadDongThapSoLiveData();if(location.hash){let id=location.hash.slice(1);if(DATA.places.some(p=>p.id===id))setTimeout(()=>openPlace(id),300);else if(DATA.products.some(p=>p.id===id))setTimeout(()=>openProduct(id),300)}
-</script></body></html>
+</script>
+
+<footer id="dts-visit-footer" style="
+  text-align:center;
+  padding:24px 12px;
+  margin-top:30px;
+  color:#087fa3;
+  border-top:1px solid #dce9ed;
+">
+  <div style="font-weight:700;font-size:16px">
+    ĐỒNG THÁP SỐ
+  </div>
+  <div style="margin-top:8px">
+    <span>🌐 Tổng lượt truy cập:</span>
+    <strong id="dtsTotalVisits">Đang kết nối...</strong>
+  </div>
+</footer>
+
+<script>
+(function () {
+  const api = 'https://script.google.com/macros/s/AKfycby8nVD_LVOHWOb7WCXN9fj1pSSetdtq33E5WOR1SnjHANPOfPywnm_UkRN43eN-C7AG/exec';
+
+  window.dtsVisitCallback = function (result) {
+    const el = document.getElementById('dtsTotalVisits');
+    if (result && result.ok) {
+      el.textContent = Number(result.totalVisits).toLocaleString('vi-VN');
+    } else {
+      el.textContent = 'Chưa kết nối';
+    }
+  };
+
+  const script = document.createElement('script');
+  script.src = api + '?counter=1&callback=dtsVisitCallback&t=' + Date.now();
+  script.onerror = function () {
+    document.getElementById('dtsTotalVisits').textContent = 'Chưa kết nối';
+  };
+  document.head.appendChild(script);
+})();
+</script>
+</body>
+
+</body></html>
