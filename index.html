@@ -1,5 +1,6 @@
 <!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087FA3"><meta name="description" content="Đồng Tháp Số – thư viện khám phá 20 điểm đến và 30 đặc sản trên địa bàn tỉnh Đồng Tháp mới."><title>Đồng Tháp Số | Bản đồ, thống kê và khám phá Đất Sen Hồng</title><link rel="icon" href="assets/logo-dong-thap-so.png"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""><style>
-:root{--pink:#E83E91;--pink2:#fce8f2;--blue:#087FA3;--blue2:#e5f5f8;--gold:#F4C95D;--ink:#18364a;--muted:#627786;--paper:#fff;--line:#e6edf0;--shadow:0 12px 32px rgba(8,80,105,.10);--radius:22px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#f8fbfc;line-height:1.65}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;gap:15px}.brand{display:flex;align-items:center;gap:10px;min-width:245px}.brand img{width:55px;height:55px;object-fit:contain}.brand strong{font-size:23px;line-height:1.1;color:var(--pink)}.brand strong span{color:var(--blue)}.brand small{display:block;font-size:10px;color:var(--blue)}nav{display:flex;gap:5px;margin-left:auto}nav a{padding:9px 12px;border-radius:30px;font-size:13px;font-weight:750;color:#31566a}nav a:hover{background:var(--pink);color:#fff}.menu{display:none;border:0;border-radius:10px;background:var(--blue);color:white;padding:9px 12px}.hero{padding:20px 0}.hero-box{border-radius:25px;overflow:hidden;position:relative;min-height:310px;background:linear-gradient(110deg,#e8f7f8,#fde8f2);box-shadow:var(--shadow)}.hero-box img{width:100%;height:auto;aspect-ratio:1.875/1;object-fit:cover;display:block}.hero-copy{position:absolute;left:5%;bottom:7%;max-width:530px;background:#ffffffed;border-left:5px solid var(--pink);border-radius:16px;padding:18px 22px}.hero-copy h1{color:var(--blue);font-size:clamp(25px,4vw,40px);line-height:1.15;margin:0}.hero-copy p{margin:7px 0 0;color:#385c6c}.hero-intro{margin:14px auto 4px;text-align:center;max-width:900px;padding:8px 18px 2px}.hero-intro h1{color:#16834a;font-size:clamp(24px,3.6vw,36px);line-height:1.2;margin:0 0 5px}.hero-intro p{margin:0;color:#42685a;font-size:15px}.hero-intro strong{color:#16834a}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 25px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}.stat b{display:block;font-size:25px;color:var(--pink)}.stat span{font-size:12px;color:var(--muted)}section{padding:24px 0}.head{margin-bottom:17px}.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--pink);font-weight:800}.head h2{font-size:clamp(24px,3vw,32px);color:var(--blue);margin:3px 0}.head p{color:var(--muted);margin:0;max-width:750px}.filters{display:flex;gap:10px;flex-wrap:wrap;padding:14px;background:#fff;border:1px solid var(--line);border-radius:17px;margin:17px 0}.filters input{flex:1;min-width:220px}.filters input,.filters select{border:1px solid var(--line);border-radius:11px;padding:11px 13px;background:white;color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 6px 18px #0850690b;display:flex;flex-direction:column}.card-photo{height:190px;overflow:hidden;background:var(--blue2)}.card-photo img{width:100%;height:100%;object-fit:cover;transition:.3s}.card:hover img{transform:scale(1.04)}.card-body{padding:16px;display:flex;flex-direction:column;flex:1}.tag{display:inline-block;background:var(--pink2);color:#b82068;border-radius:30px;padding:3px 9px;font-size:11px;font-weight:800;align-self:flex-start}.card h3{color:var(--blue);font-size:18px;line-height:1.3;margin:9px 0 5px}.card p{font-size:13px;color:var(--muted);margin:0 0 12px}.meta{font-size:11px;color:#708492;margin-bottom:10px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.btn{border:0;border-radius:10px;padding:9px 12px;font-weight:800;font-size:12px;background:var(--pink);color:white}.btn.blue{background:var(--blue)}.btn.soft{background:var(--blue2);color:var(--blue)}.empty{display:none;text-align:center;color:var(--muted);padding:30px}.notice{background:#fff7df;border:1px solid #f3dda0;padding:13px 15px;border-radius:13px;color:#725b1c;font-size:13px;margin:16px 0}.products{background:linear-gradient(110deg,#fff0f7,#e9f8fb);padding:30px 0}.modal{display:none;position:fixed;inset:0;background:#082b3bd9;z-index:50;padding:16px;overflow:auto}.modal.open{display:block}.modal-inner{background:#fff;border-radius:22px;max-width:940px;margin:18px auto;padding:clamp(16px,3vw,30px);position:relative}.close{position:absolute;right:14px;top:12px;border:0;border-radius:50%;background:var(--pink2);color:var(--pink);width:38px;height:38px;font-size:22px}.detail-kicker{color:var(--pink);font-weight:800;font-size:12px;text-transform:uppercase}.modal h2{color:var(--blue);font-size:clamp(25px,4vw,36px);margin:4px 48px 7px 0;line-height:1.2}.detail-meta{color:var(--muted);font-size:13px}.detail-hero{width:100%;height:clamp(210px,38vw,380px);object-fit:cover;border-radius:16px;margin:15px 0}.detail-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:22px}.detail-layout h3{color:var(--blue);margin:16px 0 5px}.detail-layout p{margin:6px 0;color:#415f6e}.sidebox{background:#f3fafb;border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:10px 0}.gallery img{width:100%;height:125px;object-fit:cover;border-radius:10px}.video-box{background:#102e3a;color:#fff;border-radius:14px;padding:18px;margin:10px 0}.video-box p{color:#dcebf0}.detail-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.qr-area{text-align:center;margin:16px auto}.qr-area canvas,.qr-area img{margin:auto}.foot{background:#075f7b;color:#fff;padding:32px 0;margin-top:35px}.footgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:22px}.foot h3{color:#ffd5e8;margin:0 0 7px}.foot p,.foot a{font-size:13px;color:#e3f4f7}.foot a{display:block;margin:4px 0}.copy{border-top:1px solid #ffffff44;text-align:center;padding-top:12px;margin-top:18px;font-size:12px;color:#c9e7ee}@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.brand{min-width:0}.brand strong{font-size:20px}nav a{font-size:12px;padding:8px}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.wrap{width:calc(100% - 22px)}.nav{height:68px}.brand img{width:46px;height:46px}.brand strong{font-size:18px}.brand small{font-size:9px}.menu{display:block;margin-left:auto}nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;box-shadow:0 12px 20px #0002;padding:10px;flex-direction:column}nav.open{display:flex}nav a{font-size:14px}.hero-box{min-height:250px}.hero-box img{height:auto;aspect-ratio:1.55/1}.hero-copy{position:static;border-radius:0;border-left:0;border-top:4px solid var(--pink);max-width:none;padding:13px}.grid{grid-template-columns:1fr}.card-photo{height:200px}.filters input,.filters select{width:100%;min-width:0}.detail-layout{grid-template-columns:1fr}.gallery img{height:95px}.footgrid{grid-template-columns:1fr}.modal{padding:7px}.modal-inner{margin:5px auto}.stats{gap:8px}.stat{padding:10px}}
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@600;700;800&display=swap');
+:root{--pink:#E83E91;--pink2:#fce8f2;--blue:#087FA3;--blue2:#e5f5f8;--gold:#F4C95D;--ink:#18364a;--muted:#627786;--paper:#fff;--line:#e6edf0;--shadow:0 12px 32px rgba(8,80,105,.10);--radius:22px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#f8fbfc;line-height:1.65}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:78px;display:flex;align-items:center;gap:15px}.brand{display:flex;align-items:center;gap:10px;min-width:245px}.brand img{width:55px;height:55px;object-fit:contain}.brand strong{font-size:23px;line-height:1.1;color:var(--pink)}.brand strong span{color:var(--blue)}.brand small{display:block;font-size:10px;color:var(--blue)}nav{display:flex;gap:5px;margin-left:auto}nav a{padding:9px 12px;border-radius:30px;font-size:13px;font-weight:750;color:#31566a}nav a:hover{background:var(--pink);color:#fff}.menu{display:none;border:0;border-radius:10px;background:var(--blue);color:white;padding:9px 12px}.hero{padding:20px 0}.hero-box{border-radius:25px;overflow:hidden;position:relative;min-height:310px;background:linear-gradient(110deg,#e8f7f8,#fde8f2);box-shadow:var(--shadow)}.hero-box img{width:100%;height:auto;aspect-ratio:1.875/1;object-fit:cover;display:block}.hero-copy{position:absolute;left:5%;bottom:7%;max-width:530px;background:#ffffffed;border-left:5px solid var(--pink);border-radius:16px;padding:18px 22px}.hero-copy h1{color:var(--blue);font-size:clamp(25px,4vw,40px);line-height:1.15;margin:0}.hero-copy p{margin:7px 0 0;color:#385c6c}.hero-intro{margin:14px auto 4px;text-align:center;max-width:900px;padding:8px 18px 2px}.hero-intro h1{color:#e83e96;font-family:"Merienda","Segoe Print","Comic Sans MS",cursive;font-weight:800;font-size:clamp(25px,3.8vw,39px);line-height:1.3;letter-spacing:.2px;margin:0 0 8px;text-shadow:0 2px 0 rgba(232,62,150,.10),0 5px 16px rgba(232,62,150,.14)}.hero-intro p{margin:0;color:#42685a;font-size:15px}.hero-intro strong{color:#16834a}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 25px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}.stat b{display:block;font-size:25px;color:var(--pink)}.stat span{font-size:12px;color:var(--muted)}section{padding:24px 0}.head{margin-bottom:17px}.eyebrow{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--pink);font-weight:800}.head h2{font-size:clamp(24px,3vw,32px);color:var(--blue);margin:3px 0}.head p{color:var(--muted);margin:0;max-width:750px}.filters{display:flex;gap:10px;flex-wrap:wrap;padding:14px;background:#fff;border:1px solid var(--line);border-radius:17px;margin:17px 0}.filters input{flex:1;min-width:220px}.filters input,.filters select{border:1px solid var(--line);border-radius:11px;padding:11px 13px;background:white;color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 6px 18px #0850690b;display:flex;flex-direction:column}.card-photo{height:190px;overflow:hidden;background:var(--blue2)}.card-photo img{width:100%;height:100%;object-fit:cover;transition:.3s}.card:hover img{transform:scale(1.04)}.card-body{padding:16px;display:flex;flex-direction:column;flex:1}.tag{display:inline-block;background:var(--pink2);color:#b82068;border-radius:30px;padding:3px 9px;font-size:11px;font-weight:800;align-self:flex-start}.card h3{color:var(--blue);font-size:18px;line-height:1.3;margin:9px 0 5px}.card p{font-size:13px;color:var(--muted);margin:0 0 12px}.meta{font-size:11px;color:#708492;margin-bottom:10px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.btn{border:0;border-radius:10px;padding:9px 12px;font-weight:800;font-size:12px;background:var(--pink);color:white}.btn.blue{background:var(--blue)}.btn.soft{background:var(--blue2);color:var(--blue)}.empty{display:none;text-align:center;color:var(--muted);padding:30px}.notice{background:#fff7df;border:1px solid #f3dda0;padding:13px 15px;border-radius:13px;color:#725b1c;font-size:13px;margin:16px 0}.products{background:linear-gradient(110deg,#fff0f7,#e9f8fb);padding:30px 0}.modal{display:none;position:fixed;inset:0;background:#082b3bd9;z-index:50;padding:16px;overflow:auto}.modal.open{display:block}.modal-inner{background:#fff;border-radius:22px;max-width:940px;margin:18px auto;padding:clamp(16px,3vw,30px);position:relative}.close{position:absolute;right:14px;top:12px;border:0;border-radius:50%;background:var(--pink2);color:var(--pink);width:38px;height:38px;font-size:22px}.detail-kicker{color:var(--pink);font-weight:800;font-size:12px;text-transform:uppercase}.modal h2{color:var(--blue);font-size:clamp(25px,4vw,36px);margin:4px 48px 7px 0;line-height:1.2}.detail-meta{color:var(--muted);font-size:13px}.detail-hero{width:100%;height:clamp(210px,38vw,380px);object-fit:cover;border-radius:16px;margin:15px 0}.detail-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:22px}.detail-layout h3{color:var(--blue);margin:16px 0 5px}.detail-layout p{margin:6px 0;color:#415f6e}.sidebox{background:#f3fafb;border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:10px 0}.gallery img{width:100%;height:125px;object-fit:cover;border-radius:10px}.video-box{background:#102e3a;color:#fff;border-radius:14px;padding:18px;margin:10px 0}.video-box p{color:#dcebf0}.detail-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.qr-area{text-align:center;margin:16px auto}.qr-area canvas,.qr-area img{margin:auto}.foot{background:#075f7b;color:#fff;padding:32px 0;margin-top:35px}.footgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:22px}.foot h3{color:#ffd5e8;margin:0 0 7px}.foot p,.foot a{font-size:13px;color:#e3f4f7}.foot a{display:block;margin:4px 0}.copy{border-top:1px solid #ffffff44;text-align:center;padding-top:12px;margin-top:18px;font-size:12px;color:#c9e7ee}@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.brand{min-width:0}.brand strong{font-size:20px}nav a{font-size:12px;padding:8px}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.wrap{width:calc(100% - 22px)}.nav{height:68px}.brand img{width:46px;height:46px}.brand strong{font-size:18px}.brand small{font-size:9px}.menu{display:block;margin-left:auto}nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;box-shadow:0 12px 20px #0002;padding:10px;flex-direction:column}nav.open{display:flex}nav a{font-size:14px}.hero-box{min-height:250px}.hero-box img{height:auto;aspect-ratio:1.55/1}.hero-copy{position:static;border-radius:0;border-left:0;border-top:4px solid var(--pink);max-width:none;padding:13px}.grid{grid-template-columns:1fr}.card-photo{height:200px}.filters input,.filters select{width:100%;min-width:0}.detail-layout{grid-template-columns:1fr}.gallery img{height:95px}.footgrid{grid-template-columns:1fr}.modal{padding:7px}.modal-inner{margin:5px auto}.stats{gap:8px}.stat{padding:10px}}
 
 /* Bản đồ số và thống kê được khôi phục trong bản V4.2 */
 .map-section{padding:34px 0;background:linear-gradient(120deg,#e8f7f8,#fff0f7)}
@@ -72,14 +73,14 @@ const DATA={
       "activities": "Tham quan khu di tích; đi xuồng ba lá; nghe thuyết minh; tìm hiểu lịch sử địa phương và chụp ảnh rừng tràm.",
       "best": "Nên đi buổi sáng hoặc chiều mát; xác nhận giờ mở cửa và dịch vụ trước khi đến.",
       "food": "Ẩm thực đồng quê, cá lóc nướng và các món ăn địa phương.",
-      "photo": "assets/anh-ho-so/DT002-khu-di-tich-xeo-quit.svg",
+      "photo": "https://loremflickr.com/900/650/xeo-quit,melaleuca-forest,boat,vietnam?lock=822",
       "videoQuery": "Khu di tích Xẻo Quít Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+di+tích+Xẻo+Quít",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT003",
@@ -92,14 +93,14 @@ const DATA={
       "activities": "Tham quan vườn hoa; chụp ảnh; tìm hiểu nghề trồng hoa; mua cây giống và sản phẩm hoa kiểng tại cơ sở phù hợp.",
       "best": "Mùa cận Tết thường sôi động; nên hỏi chủ vườn về thời điểm hoa nở và quy định tham quan.",
       "food": "Các món ăn Sa Đéc, hủ tiếu và sản phẩm chế biến từ sen.",
-      "photo": "assets/anh-ho-so/DT003-lang-hoa-sa-ec.svg",
+      "photo": "https://loremflickr.com/900/650/flower-village,flowers,garden,vietnam?lock=827",
       "videoQuery": "Làng hoa Sa Đéc Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Làng+hoa+Sa+Đéc",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT004",
@@ -132,14 +133,14 @@ const DATA={
       "activities": "Tham quan các điểm di tích; tìm hiểu tư liệu khảo cổ và lịch sử; tìm hiểu lễ hội truyền thống; chụp ảnh cảnh quan.",
       "best": "Nếu muốn tham dự lễ hội, cần kiểm tra lịch tổ chức chính thức từng năm.",
       "food": "Đặc sản Tháp Mười và món ăn đồng quê.",
-      "photo": "assets/anh-ho-so/DT005-khu-di-tich-go-thap.svg",
+      "photo": "https://loremflickr.com/900/650/archaeological-site,temple,vietnam?lock=837",
       "videoQuery": "Khu di tích Gò Tháp Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+di+tích+Gò+Tháp",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT006",
@@ -152,14 +153,14 @@ const DATA={
       "activities": "Tham quan khu mộ; xem trưng bày; nghe thuyết minh; tìm hiểu di sản lịch sử và văn hóa.",
       "best": "Có thể tham quan quanh năm; nên xác nhận giờ phục vụ và quy định tại khu di tích.",
       "food": "Ẩm thực Cao Lãnh và các sản phẩm đặc trưng Đồng Tháp.",
-      "photo": "assets/anh-ho-so/DT006-khu-di-tich-nguyen-sinh-sac.svg",
+      "photo": "https://loremflickr.com/900/650/traditional-vietnamese-memorial,temple,garden?lock=842",
       "videoQuery": "Khu di tích Nguyễn Sinh Sắc Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+di+tích+Nguyễn+Sinh+Sắc",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT007",
@@ -172,14 +173,14 @@ const DATA={
       "activities": "Đi xuồng; quan sát chim; lên đài quan sát; thưởng thức món ăn đồng quê; chụp ảnh thiên nhiên.",
       "best": "Nên chọn thời tiết thuận lợi và liên hệ trước để cập nhật hoạt động, dịch vụ.",
       "food": "Cá đồng, rau đồng và món ăn dân dã.",
-      "photo": "assets/anh-ho-so/DT007-khu-du-lich-sinh-thai-gao-giong.svg",
+      "photo": "https://loremflickr.com/900/650/wetland,melaleuca-forest,birds,boat,vietnam?lock=847",
       "videoQuery": "Khu du lịch sinh thái Gáo Giồng Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+du+lịch+sinh+thái+Gáo+Giồng",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT008",
@@ -192,14 +193,14 @@ const DATA={
       "activities": "Tham quan kiến trúc; tìm hiểu không gian trưng bày; chụp ảnh; tham gia hoạt động văn hóa khi có tổ chức.",
       "best": "Kiểm tra lịch hoạt động và các khu vực mở cửa trước khi đi.",
       "food": "Ẩm thực và đặc sản địa phương khu vực Lấp Vò – Cao Lãnh.",
-      "photo": "assets/anh-ho-so/DT008-khu-du-lich-van-hoa-phuong-nam.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-cultural-park,traditional-house?lock=852",
       "videoQuery": "Khu du lịch Văn hóa Phương Nam Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+du+lịch+Văn+hóa+Phương+Nam",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT009",
@@ -212,14 +213,14 @@ const DATA={
       "activities": "Tham quan kiến trúc; tìm hiểu câu chuyện ngôi nhà; chụp ảnh chi tiết nội thất và mặt tiền theo quy định.",
       "best": "Nên kiểm tra giờ đón khách và quy định chụp ảnh trước chuyến đi.",
       "food": "Hủ tiếu Sa Đéc và các món ăn đặc trưng địa phương.",
-      "photo": "assets/anh-ho-so/DT009-nha-co-huynh-thuy-le.svg",
+      "photo": "https://loremflickr.com/900/650/french-colonial-house,vietnam,architecture?lock=857",
       "videoQuery": "Nhà cổ Huỳnh Thủy Lê Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Nhà+cổ+Huỳnh+Thủy+Lê",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT010",
@@ -292,14 +293,14 @@ const DATA={
       "activities": "Tham quan khu trưng bày; tìm hiểu kiến thức động vật; nghe hướng dẫn; tuân thủ tuyệt đối quy định an toàn.",
       "best": "Kiểm tra tình trạng mở cửa, khu vực tham quan và quy định hiện hành trước khi đến.",
       "food": "Đặc sản và ẩm thực khu vực Mỹ Tho – Châu Thành.",
-      "photo": "assets/anh-ho-so/TG003-trai-ran-ong-tam.svg",
+      "photo": "https://loremflickr.com/900/650/snake-farm,vietnam?lock=817",
       "videoQuery": "Trại rắn Đồng Tâm Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Trại+rắn+Đồng+Tâm",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG004",
@@ -332,14 +333,14 @@ const DATA={
       "activities": "Tham quan khu tưởng niệm; xem tư liệu; tìm hiểu chiến thắng và nhân vật lịch sử; hoạt động học tập trải nghiệm.",
       "best": "Kiểm tra thời gian phục vụ và các khu vực trưng bày trước khi đến.",
       "food": "Đặc sản và ẩm thực vùng Châu Thành – Mỹ Tho.",
-      "photo": "assets/anh-ho-so/TG005-di-tich-rach-gam-xoai-mut.svg",
+      "photo": "https://loremflickr.com/900/650/mekong-river,river-landscape,vietnam?lock=827",
       "videoQuery": "Di tích Rạch Gầm – Xoài Mút Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Di+tích+Rạch+Gầm+–+Xoài+Mút",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG006",
@@ -352,14 +353,14 @@ const DATA={
       "activities": "Tham quan khu tưởng niệm; tìm hiểu tư liệu; tổ chức hoạt động học tập lịch sử và giáo dục truyền thống.",
       "best": "Nên liên hệ đơn vị quản lý để biết tình trạng mở cửa và hoạt động thuyết minh.",
       "food": "Ẩm thực và sản vật địa phương khu vực Cai Lậy.",
-      "photo": "assets/anh-ho-so/TG006-di-tich-chien-thang-ap-bac.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-historical-memorial?lock=832",
       "videoQuery": "Di tích Chiến thắng Ấp Bắc Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Di+tích+Chiến+thắng+Ấp+Bắc",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG007",
@@ -372,14 +373,14 @@ const DATA={
       "activities": "Tham quan nhà cổ theo lịch hẹn; tìm hiểu kiến trúc; trải nghiệm vườn cây và văn hóa cộng đồng.",
       "best": "Nên liên hệ trước với điểm đón khách hoặc đơn vị lữ hành.",
       "food": "Trái cây Cái Bè, bánh dân gian và đặc sản địa phương.",
-      "photo": "assets/anh-ho-so/TG007-lang-co-ong-hoa-hiep.svg",
+      "photo": "https://loremflickr.com/900/650/ancient-village,traditional-house,vietnam?lock=837",
       "videoQuery": "Làng cổ Đông Hòa Hiệp Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Làng+cổ+Đông+Hòa+Hiệp",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG008",
@@ -392,14 +393,14 @@ const DATA={
       "activities": "Tìm hiểu văn hóa thương hồ; quan sát cảnh quan sông; trải nghiệm thuyền nếu có dịch vụ hoạt động và bảo đảm an toàn.",
       "best": "Cần xác minh tình trạng hoạt động hiện nay; không mặc định chợ còn họp nhộn nhịp như tư liệu cũ.",
       "food": "Trái cây, bánh dân gian và đặc sản Cái Bè.",
-      "photo": "assets/anh-ho-so/TG008-khu-vuc-cho-noi-cai-be.svg",
+      "photo": "https://loremflickr.com/900/650/mekong-floating-market,boats,vietnam?lock=842",
       "videoQuery": "Khu vực chợ nổi Cái Bè Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+vực+chợ+nổi+Cái+Bè",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG009",
@@ -412,14 +413,14 @@ const DATA={
       "activities": "Tham quan đền; tìm hiểu thân thế và sự nghiệp; tham gia hoạt động tưởng niệm khi được tổ chức.",
       "best": "Kiểm tra lịch lễ hội và quy định tham quan tại địa phương.",
       "food": "Đặc sản Gò Công và các món ăn vùng ven biển.",
-      "photo": "assets/anh-ho-so/TG009-en-tho-truong-inh.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-historical-temple?lock=847",
       "videoQuery": "Đền thờ Trương Định Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Đền+thờ+Trương+Định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG010",
@@ -432,14 +433,14 @@ const DATA={
       "activities": "Tham quan khuôn viên; tìm hiểu kiến trúc; tìm hiểu sinh hoạt Phật giáo; giữ gìn sự trang nghiêm.",
       "best": "Kiểm tra lịch đón khách và khu vực được phép tham quan.",
       "food": "Ẩm thực chay và sản vật địa phương khu vực Tân Phước.",
-      "photo": "assets/anh-ho-so/TG010-thien-vien-truc-lam-chanh-giac.svg",
+      "photo": "https://loremflickr.com/900/650/buddhist-temple,vietnam,garden?lock=806",
       "videoQuery": "Thiền viện Trúc Lâm Chánh Giác Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Thiền+viện+Trúc+Lâm+Chánh+Giác",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     }
   ],
   "products": [
@@ -503,7 +504,7 @@ const DATA={
       "category": "Nông sản",
       "place": "Cao Lãnh",
       "description": "Xoài Cao Lãnh là tên gọi gắn với vùng trồng xoài nổi tiếng của Đồng Tháp, trong đó có các giống như xoài Cát Chu và những dòng xoài thương phẩm khác.",
-      "photo": "assets/anh-ho-so/SP003-xoai-cao-lanh.svg",
+      "photo": "https://loremflickr.com/900/650/mango,fruit,orchard,vietnam?lock=834",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Xoài Cao Lãnh là tên gọi gắn với vùng trồng xoài nổi tiếng của Đồng Tháp, trong đó có các giống như xoài Cát Chu và những dòng xoài thương phẩm khác.",
       "story": "Vùng Cao Lãnh phát triển nghề trồng xoài, liên kết nhà vườn, hợp tác xã và hoạt động quảng bá nông sản. Cần ghi rõ giống xoài khi giới thiệu từng lô hàng.",
@@ -520,9 +521,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP004",
@@ -530,7 +531,7 @@ const DATA={
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Trà sen là nhóm thức uống được chế biến từ các bộ phận của cây sen như lá, hoa hoặc tim sen. Tên gọi “trà sen” cần đi kèm thành phần cụ thể để người dùng biết chính xác sản phẩm.",
-      "photo": "assets/anh-ho-so/SP004-tra-sen.svg",
+      "photo": "https://loremflickr.com/900/650/lotus-tea,tea-cup,lotus?lock=839",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Trà sen là nhóm thức uống được chế biến từ các bộ phận của cây sen như lá, hoa hoặc tim sen. Tên gọi “trà sen” cần đi kèm thành phần cụ thể để người dùng biết chính xác sản phẩm.",
       "story": "Sen là ngành hàng đặc trưng của Đồng Tháp, đặc biệt tại vùng Tháp Mười. Các sản phẩm trà sen được phát triển theo hướng quà tặng và chế biến nông sản.",
@@ -547,9 +548,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP005",
@@ -557,7 +558,7 @@ const DATA={
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Tâm sen là phần mầm xanh nằm bên trong hạt sen, được dùng làm nguyên liệu pha trà trong một số sản phẩm truyền thống. Vị trà thường có nét đắng đặc trưng.",
-      "photo": "assets/anh-ho-so/SP005-tam-sen.svg",
+      "photo": "https://loremflickr.com/900/650/lotus-seeds,food?lock=844",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Tâm sen là phần mầm xanh nằm bên trong hạt sen, được dùng làm nguyên liệu pha trà trong một số sản phẩm truyền thống. Vị trà thường có nét đắng đặc trưng.",
       "story": "Sản phẩm gắn với vùng trồng sen và hoạt động sơ chế hạt sen tại Đồng Tháp. Cần phân biệt tâm sen nguyên liệu với trà tim sen đã chế biến, đóng gói.",
@@ -574,9 +575,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP006",
@@ -584,7 +585,7 @@ const DATA={
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Hạt sen sấy là sản phẩm chế biến từ hạt sen đã sơ chế, sấy khô hoặc sấy giòn để dùng như món ăn nhẹ hay quà biếu.",
-      "photo": "assets/anh-ho-so/SP006-hat-sen-say.svg",
+      "photo": "https://loremflickr.com/900/650/dried-lotus-seeds,snack?lock=849",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Hạt sen sấy là sản phẩm chế biến từ hạt sen đã sơ chế, sấy khô hoặc sấy giòn để dùng như món ăn nhẹ hay quà biếu.",
       "story": "Đồng Tháp có vùng nguyên liệu sen và các cơ sở chế biến sản phẩm sen. Một số tư liệu OCOP và xúc tiến thương mại đã nêu sản phẩm hạt sen sấy của doanh nghiệp địa phương.",
@@ -601,9 +602,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP007",
@@ -611,7 +612,7 @@ const DATA={
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Sữa sen là thức uống chế biến từ hạt sen hoặc nguyên liệu sen kết hợp nước và các thành phần khác. Công thức có thể khác nhau giữa sản phẩm đóng chai và đồ uống pha tại chỗ.",
-      "photo": "assets/anh-ho-so/SP007-sua-sen.svg",
+      "photo": "https://loremflickr.com/900/650/lotus-milk,drink?lock=854",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Sữa sen là thức uống chế biến từ hạt sen hoặc nguyên liệu sen kết hợp nước và các thành phần khác. Công thức có thể khác nhau giữa sản phẩm đóng chai và đồ uống pha tại chỗ.",
       "story": "Sản phẩm khai thác giá trị cây sen – ngành hàng đặc trưng của Đồng Tháp. Cần xác định rõ đây là sản phẩm thương mại của cơ sở nào hay món uống phục vụ tại điểm du lịch.",
@@ -628,9 +629,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP008",
@@ -638,7 +639,7 @@ const DATA={
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Mứt sen là món chế biến từ hạt sen, thường được nấu với đường để tạo vị ngọt và độ bùi. Đây là một dạng sản phẩm quà tặng có thể phát triển từ vùng nguyên liệu sen.",
-      "photo": "assets/anh-ho-so/SP008-mut-sen.svg",
+      "photo": "https://loremflickr.com/900/650/lotus-seed-dessert,sweet?lock=859",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mứt sen là món chế biến từ hạt sen, thường được nấu với đường để tạo vị ngọt và độ bùi. Đây là một dạng sản phẩm quà tặng có thể phát triển từ vùng nguyên liệu sen.",
       "story": "Mứt sen khai thác nguyên liệu sen của Đồng Tháp; công thức có thể là mứt hạt sen nguyên vị hoặc phối hợp nguyên liệu khác.",
@@ -655,9 +656,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP009",
@@ -692,7 +693,7 @@ const DATA={
       "category": "Nông sản chế biến",
       "place": "Sa Đéc",
       "description": "Bột gạo Sa Đéc là nguyên liệu chế biến truyền thống gắn với làng nghề làm bột tại Sa Đéc. Bột được dùng làm hủ tiếu, bánh và nhiều món ăn miền Tây.",
-      "photo": "assets/anh-ho-so/SP010-bot-gao-sa-ec.svg",
+      "photo": "https://loremflickr.com/900/650/rice-flour,rice-noodles,vietnam?lock=823",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bột gạo Sa Đéc là nguyên liệu chế biến truyền thống gắn với làng nghề làm bột tại Sa Đéc. Bột được dùng làm hủ tiếu, bánh và nhiều món ăn miền Tây.",
       "story": "Nghề làm bột là một phần dấu ấn thủ công – ẩm thực của Sa Đéc. Sự kết nối giữa vùng nguyên liệu gạo, cơ sở xay bột và các sản phẩm hủ tiếu tạo nên giá trị làng nghề.",
@@ -709,9 +710,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP011",
@@ -719,7 +720,7 @@ const DATA={
       "category": "Đặc sản",
       "place": "Sa Đéc",
       "description": "Bánh tráng Sa Đéc là sản phẩm chế biến từ bột gạo, thuộc nhóm bánh truyền thống có thể dùng cuốn hoặc chế biến món ăn. Cần xác định rõ loại bánh tráng và cơ sở làm bánh.",
-      "photo": "assets/anh-ho-so/SP011-banh-trang-sa-ec.svg",
+      "photo": "https://loremflickr.com/900/650/rice-paper,vietnamese-food?lock=828",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh tráng Sa Đéc là sản phẩm chế biến từ bột gạo, thuộc nhóm bánh truyền thống có thể dùng cuốn hoặc chế biến món ăn. Cần xác định rõ loại bánh tráng và cơ sở làm bánh.",
       "story": "Sản phẩm được xếp vào nhóm đặc sản gắn với nghề chế biến gạo tại Sa Đéc trong danh mục khởi tạo; mức độ phổ biến và chủ thể sản xuất cần khảo sát thêm.",
@@ -736,9 +737,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP012",
@@ -800,7 +801,7 @@ const DATA={
       "category": "Thực phẩm chế biến",
       "place": "Đồng Tháp",
       "description": "Khô cá tra là cá tra được sơ chế, tẩm ướp rồi phơi hoặc sấy thành sản phẩm khô. Đây là hướng chế biến giá trị gia tăng từ ngành cá tra của Đồng Tháp.",
-      "photo": "assets/anh-ho-so/SP014-kho-ca-tra.svg",
+      "photo": "https://loremflickr.com/900/650/dried-fish,vietnamese-food?lock=843",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Khô cá tra là cá tra được sơ chế, tẩm ướp rồi phơi hoặc sấy thành sản phẩm khô. Đây là hướng chế biến giá trị gia tăng từ ngành cá tra của Đồng Tháp.",
       "story": "Đồng Tháp là địa bàn có ngành nuôi và chế biến cá tra phát triển. Tuy nhiên, từng sản phẩm khô cá tra cần xác định rõ cơ sở sản xuất và nguồn nguyên liệu.",
@@ -817,9 +818,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP015",
@@ -827,7 +828,7 @@ const DATA={
       "category": "Đặc sản",
       "place": "Đồng Tháp Mười",
       "description": "Mắm cá linh là loại mắm làm từ cá linh lên men với muối, thường được dùng làm gia vị hoặc nguyên liệu cho các món lẩu, kho và chưng.",
-      "photo": "assets/anh-ho-so/SP015-mam-ca-linh.svg",
+      "photo": "https://loremflickr.com/900/650/fermented-fish,vietnamese-food?lock=848",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mắm cá linh là loại mắm làm từ cá linh lên men với muối, thường được dùng làm gia vị hoặc nguyên liệu cho các món lẩu, kho và chưng.",
       "story": "Cá linh gắn với hệ sinh thái sông nước và mùa nước nổi vùng Đồng Tháp Mười. Nghề làm mắm là cách bảo quản, chế biến thủy sản truyền thống của cư dân miền Tây.",
@@ -844,9 +845,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP016",
@@ -854,7 +855,7 @@ const DATA={
       "category": "Đặc sản",
       "place": "Đồng Tháp",
       "description": "Mắm cá lóc là sản phẩm cá lóc được ướp muối và lên men, dùng làm nguyên liệu chế biến các món ăn đậm vị miền Tây.",
-      "photo": "assets/anh-ho-so/SP016-mam-ca-loc.svg",
+      "photo": "https://loremflickr.com/900/650/fermented-fish,vietnamese-food?lock=853",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mắm cá lóc là sản phẩm cá lóc được ướp muối và lên men, dùng làm nguyên liệu chế biến các món ăn đậm vị miền Tây.",
       "story": "Mắm cá lóc thuộc nhóm thực phẩm truyền thống ở vùng sông nước. Cần xác định vùng sản xuất và công thức riêng của từng cơ sở trước khi gắn với một địa danh cụ thể.",
@@ -871,9 +872,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP017",
@@ -881,7 +882,7 @@ const DATA={
       "category": "Ẩm thực",
       "place": "Toàn tỉnh",
       "description": "Bánh xèo miền Tây là món bánh làm từ bột gạo pha loãng, đổ trên chảo nóng, thêm nhân tôm, thịt hoặc giá, ăn kèm rau và nước chấm.",
-      "photo": "assets/anh-ho-so/SP017-banh-xeo-mien-tay.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-sizzling-pancake,banh-xeo?lock=858",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh xèo miền Tây là món bánh làm từ bột gạo pha loãng, đổ trên chảo nóng, thêm nhân tôm, thịt hoặc giá, ăn kèm rau và nước chấm.",
       "story": "Bánh xèo phổ biến ở nhiều tỉnh Nam Bộ, không phải sản phẩm độc quyền của Đồng Tháp. Hồ sơ này giới thiệu như món ẩm thực trải nghiệm tại địa phương.",
@@ -898,9 +899,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Chưa xác định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP018",
@@ -908,7 +909,7 @@ const DATA={
       "category": "Ẩm thực",
       "place": "Đồng Tháp Mười",
       "description": "Cá lóc nướng trui là món ăn dân dã miền Tây, cá được nướng nguyên con theo cách truyền thống, thường ăn kèm rau, bánh tráng và nước chấm.",
-      "photo": "assets/anh-ho-so/SP018-ca-loc-nuong-trui.svg",
+      "photo": "https://loremflickr.com/900/650/grilled-snakehead-fish,vietnamese-food?lock=863",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Cá lóc nướng trui là món ăn dân dã miền Tây, cá được nướng nguyên con theo cách truyền thống, thường ăn kèm rau, bánh tráng và nước chấm.",
       "story": "Món ăn gắn với văn hóa ẩm thực đồng quê vùng Đồng Tháp Mười, nơi có hệ sinh thái sông, kênh và đồng ruộng.",
@@ -925,9 +926,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP019",
@@ -935,7 +936,7 @@ const DATA={
       "category": "Ẩm thực",
       "place": "Toàn tỉnh",
       "description": "Lẩu mắm là món lẩu đậm đà sử dụng mắm cá làm nền nước dùng, kết hợp cá, tôm, thịt và nhiều loại rau đồng.",
-      "photo": "assets/anh-ho-so/SP019-lau-mam.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-fermented-fish-hotpot?lock=868",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Lẩu mắm là món lẩu đậm đà sử dụng mắm cá làm nền nước dùng, kết hợp cá, tôm, thịt và nhiều loại rau đồng.",
       "story": "Lẩu mắm phổ biến ở miền Tây Nam Bộ, trong đó nguyên liệu mắm cá linh/cá sặc và rau theo mùa gắn với văn hóa sông nước Đồng Tháp.",
@@ -952,9 +953,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Chưa xác định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP020",
@@ -962,7 +963,7 @@ const DATA={
       "category": "Bánh dân gian",
       "place": "Gò Công",
       "description": "Bánh giá Gò Công là món bánh chiên truyền thống của vùng Gò Công, thường có lớp bột giòn, nhân tôm và giá, dùng nóng với rau và nước chấm.",
-      "photo": "assets/anh-ho-so/SP020-banh-gia-go-cong.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-shrimp-cake,food?lock=827",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh giá Gò Công là món bánh chiên truyền thống của vùng Gò Công, thường có lớp bột giòn, nhân tôm và giá, dùng nóng với rau và nước chấm.",
       "story": "Bánh giá là món ăn gắn với ẩm thực Gò Công, Tiền Giang cũ, nay thuộc tỉnh Đồng Tháp mới. Món bánh thường được nhắc đến như một dấu ấn ẩm thực địa phương.",
@@ -979,9 +980,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP021",
@@ -989,7 +990,7 @@ const DATA={
       "category": "Đặc sản",
       "place": "Gò Công",
       "description": "Mắm tôm chà Gò Công là loại mắm làm từ tôm, có cách chế biến và hương vị riêng của vùng Gò Công. Sản phẩm thường dùng làm nước chấm hoặc ăn kèm thịt luộc, rau.",
-      "photo": "assets/anh-ho-so/SP021-mam-tom-cha-go-cong.svg",
+      "photo": "https://loremflickr.com/900/650/fermented-shrimp-paste,vietnamese-food?lock=832",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mắm tôm chà Gò Công là loại mắm làm từ tôm, có cách chế biến và hương vị riêng của vùng Gò Công. Sản phẩm thường dùng làm nước chấm hoặc ăn kèm thịt luộc, rau.",
       "story": "Mắm tôm chà có lịch sử lâu đời tại Gò Công và từng được giới thiệu trong tư liệu xúc tiến thương mại địa phương. Mỗi cơ sở có bí quyết riêng.",
@@ -1006,9 +1007,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP022",
@@ -1016,7 +1017,7 @@ const DATA={
       "category": "Trái cây",
       "place": "Gò Công",
       "description": "Sơ ri Gò Công là loại trái cây có vị chua ngọt, thường được ăn tươi hoặc chế biến thành nước giải khát, mứt và sản phẩm khác.",
-      "photo": "assets/anh-ho-so/SP022-so-ri-go-cong.svg",
+      "photo": "https://loremflickr.com/900/650/rose-apple,fruit?lock=837",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Sơ ri Gò Công là loại trái cây có vị chua ngọt, thường được ăn tươi hoặc chế biến thành nước giải khát, mứt và sản phẩm khác.",
       "story": "Gò Công có vùng trồng sơ ri gắn với điều kiện thổ nhưỡng và sinh kế nhà vườn. Cần xác định giống, vùng trồng và chủ thể cung ứng khi giới thiệu từng sản phẩm.",
@@ -1033,9 +1034,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP023",
@@ -1043,7 +1044,7 @@ const DATA={
       "category": "Ẩm thực",
       "place": "Mỹ Tho",
       "description": "Bánh bèo chợ Hàng Bông Mỹ Tho là món ăn đường phố được gắn với khu vực chợ Hàng Bông, thành phố Mỹ Tho. Cần phân biệt món bánh bèo địa phương với những biến thể ở nơi khác.",
-      "photo": "assets/anh-ho-so/SP023-banh-beo-cho-hang-bong-my-tho.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-steamed-rice-cake?lock=842",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh bèo chợ Hàng Bông Mỹ Tho là món ăn đường phố được gắn với khu vực chợ Hàng Bông, thành phố Mỹ Tho. Cần phân biệt món bánh bèo địa phương với những biến thể ở nơi khác.",
       "story": "Món ăn phản ánh sinh hoạt ẩm thực đô thị Mỹ Tho. Hồ sơ này giới thiệu theo địa danh chợ; chưa xác nhận một quầy hàng cụ thể còn hoạt động.",
@@ -1060,9 +1061,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP024",
@@ -1070,7 +1071,7 @@ const DATA={
       "category": "Đặc sản",
       "place": "Khu vực sông Tiền",
       "description": "Kẹo dừa là sản phẩm bánh kẹo truyền thống từ nước cốt dừa, đường và các nguyên liệu phối hợp. Khu vực sông Tiền có hoạt động sản xuất và giao thương sản phẩm dừa, nhưng cần xác định đúng địa bàn/cơ sở của sản phẩm được giới thiệu.",
-      "photo": "assets/anh-ho-so/SP024-keo-dua.svg",
+      "photo": "https://loremflickr.com/900/650/coconut-candy,vietnam?lock=847",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Kẹo dừa là sản phẩm bánh kẹo truyền thống từ nước cốt dừa, đường và các nguyên liệu phối hợp. Khu vực sông Tiền có hoạt động sản xuất và giao thương sản phẩm dừa, nhưng cần xác định đúng địa bàn/cơ sở của sản phẩm được giới thiệu.",
       "story": "Kẹo dừa thường gắn với các vùng trồng dừa ở Đồng bằng sông Cửu Long, đặc biệt nổi tiếng ở Bến Tre. Vì vậy không nên mặc định đây là đặc sản riêng của Đồng Tháp; hồ sơ này cần rà soát lại phạm vi địa lý.",
@@ -1087,9 +1088,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Chưa xác định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP025",
@@ -1097,7 +1098,7 @@ const DATA={
       "category": "Nông sản chế biến",
       "place": "Đồng Tháp",
       "description": "Mật ong hoa nhãn là mật ong thu được khi ong khai thác mật từ hoa nhãn. Hương vị, màu sắc và chất lượng phụ thuộc mùa hoa, vùng nuôi ong và phương pháp thu hoạch.",
-      "photo": "assets/anh-ho-so/SP025-mat-ong-hoa-nhan.svg",
+      "photo": "https://loremflickr.com/900/650/honey,beehive,flowers?lock=852",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mật ong hoa nhãn là mật ong thu được khi ong khai thác mật từ hoa nhãn. Hương vị, màu sắc và chất lượng phụ thuộc mùa hoa, vùng nuôi ong và phương pháp thu hoạch.",
       "story": "Đồng Tháp có các vùng cây ăn trái, trong đó có nhãn; sản phẩm mật ong cần gắn với vườn nhãn và người nuôi ong có thông tin xác thực.",
@@ -1114,9 +1115,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP026",
@@ -1124,7 +1125,7 @@ const DATA={
       "category": "Đặc sản",
       "place": "Toàn tỉnh",
       "description": "Rượu trái cây địa phương là tên nhóm sản phẩm, không phải một nhãn hàng hay đặc sản đã được xác nhận. Có thể gồm rượu ngâm hoặc lên men từ trái cây, nhưng nguyên liệu và quy trình rất khác nhau.",
-      "photo": "assets/anh-ho-so/SP026-ruou-trai-cay-ia-phuong.svg",
+      "photo": "https://loremflickr.com/900/650/tropical-fruit-drink,vietnam?lock=857",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Rượu trái cây địa phương là tên nhóm sản phẩm, không phải một nhãn hàng hay đặc sản đã được xác nhận. Có thể gồm rượu ngâm hoặc lên men từ trái cây, nhưng nguyên liệu và quy trình rất khác nhau.",
       "story": "Đồng Tháp có nhiều loại trái cây đặc sản; tuy nhiên việc chế biến thành rượu phải gắn với cơ sở đủ điều kiện và sản phẩm có nhãn hợp pháp.",
@@ -1141,9 +1142,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Chưa xác định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP027",
@@ -1151,7 +1152,7 @@ const DATA={
       "category": "Bánh dân gian",
       "place": "Đồng Tháp",
       "description": "Bánh in là loại bánh truyền thống làm từ bột và đường, thường được ép khuôn thành hình hoa văn. Công thức, nhân và tên gọi có thể khác nhau theo vùng.",
-      "photo": "assets/anh-ho-so/SP027-banh-in.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-rice-cake,sweet?lock=862",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh in là loại bánh truyền thống làm từ bột và đường, thường được ép khuôn thành hình hoa văn. Công thức, nhân và tên gọi có thể khác nhau theo vùng.",
       "story": "Bánh in xuất hiện trong văn hóa bánh dân gian miền Trung và Nam Bộ; cần xác minh biến thể cụ thể nào gắn với Đồng Tháp và cơ sở làm bánh tại địa phương.",
@@ -1168,9 +1169,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP028",
@@ -1178,7 +1179,7 @@ const DATA={
       "category": "Bánh dân gian",
       "place": "Tiền Giang cũ",
       "description": "Bánh ít lá gai là bánh truyền thống có lớp vỏ từ bột nếp trộn lá gai, thường có nhân đậu xanh hoặc dừa tùy vùng. Đây là món bánh phổ biến ở nhiều địa phương miền Trung và Nam Bộ.",
-      "photo": "assets/anh-ho-so/SP028-banh-it-la-gai.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-leaf-cake,food?lock=867",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh ít lá gai là bánh truyền thống có lớp vỏ từ bột nếp trộn lá gai, thường có nhân đậu xanh hoặc dừa tùy vùng. Đây là món bánh phổ biến ở nhiều địa phương miền Trung và Nam Bộ.",
       "story": "Danh mục ban đầu gắn sản phẩm với Tiền Giang cũ nhưng cần xác minh rõ làng nghề/cơ sở cụ thể; không nên khẳng định đây là đặc sản riêng của toàn tỉnh.",
@@ -1195,9 +1196,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP029",
@@ -1205,7 +1206,7 @@ const DATA={
       "category": "Trái cây",
       "place": "Tân Phước",
       "description": "Mãng cầu Tân Phước là tên sản phẩm trái cây được đưa vào danh mục khảo sát tại khu vực Tân Phước. Cần xác minh chính xác giống mãng cầu, vùng trồng và tên thương mại trước khi giới thiệu rộng rãi.",
-      "photo": "assets/anh-ho-so/SP029-mang-cau-tan-phuoc.svg",
+      "photo": "https://loremflickr.com/900/650/soursop,fruit?lock=872",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mãng cầu Tân Phước là tên sản phẩm trái cây được đưa vào danh mục khảo sát tại khu vực Tân Phước. Cần xác minh chính xác giống mãng cầu, vùng trồng và tên thương mại trước khi giới thiệu rộng rãi.",
       "story": "Tân Phước thuộc vùng Tiền Giang cũ, nay trong tỉnh Đồng Tháp mới. Tư liệu sản phẩm địa phương có nhắc đến các sản phẩm chế biến từ mãng cầu xiêm ở Đồng Tháp, nhưng không mặc nhiên chứng minh xuất xứ Tân Phước.",
@@ -1222,9 +1223,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP030",
@@ -1232,7 +1233,7 @@ const DATA={
       "category": "Trái cây",
       "place": "Chợ Gạo",
       "description": "Thanh long Chợ Gạo là sản phẩm trái cây gắn với vùng trồng thanh long Chợ Gạo, Tiền Giang cũ. Vùng này phát triển thanh long ruột trắng và ruột đỏ, phục vụ thị trường trong nước và xuất khẩu.",
-      "photo": "assets/anh-ho-so/SP030-thanh-long-cho-gao.svg",
+      "photo": "https://loremflickr.com/900/650/dragon-fruit,fruit?lock=831",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Thanh long Chợ Gạo là sản phẩm trái cây gắn với vùng trồng thanh long Chợ Gạo, Tiền Giang cũ. Vùng này phát triển thanh long ruột trắng và ruột đỏ, phục vụ thị trường trong nước và xuất khẩu.",
       "story": "Chợ Gạo là vùng chuyên canh thanh long có tiếng của Tiền Giang cũ, nay thuộc tỉnh Đồng Tháp mới. Sản phẩm cần gắn với vùng trồng, hợp tác xã hoặc cơ sở đóng gói có thể truy xuất.",
@@ -1249,9 +1250,9 @@ const DATA={
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     }
   ]
 };
@@ -1262,9 +1263,9 @@ function renderSeasonResults(){const q=($('seasonQuery')?.value||'').trim().toLo
 function speakDetail(textValue){if(!('speechSynthesis' in window)){alert('Trình duyệt chưa hỗ trợ đọc nội dung.');return;}window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(String(textValue||''));u.lang='vi-VN';u.rate=.92;window.speechSynthesis.speak(u);}
 function stopDetailSpeech(){if('speechSynthesis' in window)window.speechSynthesis.cancel();}
 function initFilters(){fillSelect('cat',DATA.places.map(x=>x.category));fillSelect('pcat',DATA.products.map(x=>x.category));fillSelect('placeFilter',DATA.places.map(x=>x.place),'');fillSelect('pplace',DATA.products.map(x=>x.place),'')}
-function placeCard(p){return `<article class="card"><div class="card-photo"><img loading="lazy" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"></div><div class="card-body"><span class="tag">${esc(p.category)}</span><h3>${esc(p.name)}</h3><div class="meta">${esc(p.place)} · ${esc(p.area)}</div><p>${esc(p.summary)}</p><div class="actions"><button class="btn" onclick="openPlace('${p.id}')">Đọc bài viết</button><a class="btn soft" href="${p.map}" target="_blank" rel="noopener">Bản đồ</a></div></div></article>`}
+function placeCard(p){return `<article class="card"><div class="card-photo"><img loading="lazy" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://loremflickr.com/900/650/vietnam,travel?lock=81'"></div><div class="card-body"><span class="tag">${esc(p.category)}</span><h3>${esc(p.name)}</h3><div class="meta">${esc(p.place)} · ${esc(p.area)}</div><p>${esc(p.summary)}</p><div class="actions"><button class="btn" onclick="openPlace('${p.id}')">Đọc bài viết</button><a class="btn soft" href="${p.map}" target="_blank" rel="noopener">Bản đồ</a></div></div></article>`}
 function renderPlaces(){let q=$('q').value.toLowerCase(),c=$('cat').value,a=$('area').value,d=$('placeFilter').value;let list=DATA.places.filter(p=>(!q||(p.name+p.summary+p.story+p.place).toLowerCase().includes(q))&&(!c||p.category===c)&&(!a||p.area===a)&&(!d||p.place===d));$('placeGrid').innerHTML=list.map(placeCard).join('');$('empty').style.display=list.length?'none':'block'}
-function productCard(p){return `<article class="card"><div class="card-photo"><img loading="lazy" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"></div><div class="card-body"><span class="tag">${esc(p.category)}</span><h3>${esc(p.name)}</h3><div class="meta">${esc(p.place)}</div><p>${esc(p.description)}</p><div class="actions"><button class="btn" onclick="openProduct('${p.id}')">Xem hồ sơ chi tiết</button><a class="btn soft" href="${p.map}" target="_blank" rel="noopener">Bản đồ vùng</a></div></div></article>`}
+function productCard(p){return `<article class="card"><div class="card-photo"><img loading="lazy" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://loremflickr.com/900/650/vietnam,travel?lock=81'"></div><div class="card-body"><span class="tag">${esc(p.category)}</span><h3>${esc(p.name)}</h3><div class="meta">${esc(p.place)}</div><p>${esc(p.description)}</p><div class="actions"><button class="btn" onclick="openProduct('${p.id}')">Xem hồ sơ chi tiết</button><a class="btn soft" href="${p.map}" target="_blank" rel="noopener">Bản đồ vùng</a></div></div></article>`}
 function renderProducts(){let q=$('pq').value.toLowerCase(),c=$('pcat').value,a=$('parea').value,d=$('pplace').value;let list=DATA.products.filter(p=>(!q||(p.name+p.description+p.place).toLowerCase().includes(q))&&(!c||p.category===c)&&(!a||p.area===a)&&(!d||p.place===d));$('productGrid').innerHTML=list.map(productCard).join('')}
 let digitalMap=null,mainMarker=null,nearMarkers=[];let selectedCoords=null,selectedMapItem=null;
 function initDigitalMap(){if(window.L){digitalMap=L.map('interactiveMap').setView([10.45,105.65],8);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(digitalMap);setTimeout(()=>digitalMap.invalidateSize(),250);} $('findNearby').addEventListener('click',findNearbyServices);$('useMyLocation').addEventListener('click',useCurrentLocation);$('mapLocation').addEventListener('keydown',e=>{if(e.key==='Enter')findNearbyServices()});$('mapWhat').addEventListener('keydown',e=>{if(e.key==='Enter')findNearbyServices()});}
@@ -1283,8 +1284,8 @@ function initPlanner(){const sel=$('planPlace');DATA.places.forEach(p=>sel.add(n
 async function buildLocalPlan(){const chosen=DATA.places.find(p=>p.id===$('planPlace').value);if(!plannerOrigin&&!chosen){$('planStatus').textContent='Hãy chọn một điểm tham quan hoặc bấm dùng GPS.';return;}const btn=$('buildPlan');btn.disabled=true;btn.textContent='Đang xây dựng…';$('planStatus').textContent='Đang xác định tọa độ và tìm dịch vụ lân cận…';try{let origin=plannerOrigin;if(!origin){const g=await geocodeFreeText(chosen.name+' '+chosen.place);origin={lat:g.lat,lon:g.lon};plannerOriginLabel=chosen.name+' – '+chosen.place;}const radius=+$('planRadius').value,interest=$('planInterest').value,duration=$('planDuration').value;const clauses=[];const tags=[['amenity','restaurant'],['amenity','cafe'],['amenity','fast_food'],['shop','food'],['shop','bakery'],['shop','confectionery'],['craft','*'],['tourism','attraction'],['tourism','museum']];for(const [k,v] of tags){const f=v==='*'?`[${k}]`:`[${k}="${v}"]`;clauses.push(`node(around:${radius},${origin.lat},${origin.lon})${f};way(around:${radius},${origin.lat},${origin.lon})${f};`)}const query=`[out:json][timeout:25];(${clauses.join('')});out center tags;`;let services=[];try{const r=await fetch('https://overpass-api.de/api/interpreter',{method:'POST',body:query,headers:{'Content-Type':'text/plain;charset=UTF-8'}});if(r.ok){const d=await r.json();services=(d.elements||[]).map(e=>{const lat=e.lat??e.center?.lat,lon=e.lon??e.center?.lon;if(!Number.isFinite(lat)||!Number.isFinite(lon))return null;const t=e.tags||{},name=t.name||t['name:vi']||t.brand;if(!name)return null;const kind=t.amenity||t.shop||t.craft||t.tourism||'Cơ sở địa phương';return {name,kind,lat,lon,dist:haversine(origin.lat,origin.lon,lat,lon)}}).filter(Boolean).sort((a,b)=>a.dist-b.dist)} }catch(e){}const seen=new Set();services=services.filter(x=>{const k=x.name+'|'+x.lat.toFixed(4)+'|'+x.lon.toFixed(4);if(seen.has(k))return false;seen.add(k);return true}).slice(0,12);let products=DATA.products.filter(p=>chosen&&((p.place||'').toLowerCase().includes((chosen.place||'').toLowerCase())||(chosen.place||'').toLowerCase().includes((p.place||'').toLowerCase())));if(interest==='gift')products=products.slice(0,8);else if(interest==='food')products=products.filter(p=>/ẩm thực|thực phẩm|bánh|mắm|trái cây|đồ uống|đặc sản/i.test(p.category+' '+p.name)).slice(0,8);else products=products.slice(0,6);const mapsUrl=services.length?`https://www.google.com/maps/dir/?api=1&origin=${origin.lat},${origin.lon}&destination=${services[0].lat},${services[0].lon}&waypoints=${services.slice(1,4).map(x=>x.lat+','+x.lon).join('|')}&travelmode=driving`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(plannerOriginLabel||'Đồng Tháp')}`;const durationLabel=duration==='half'?'Nửa ngày':'Một ngày';let steps=[];if(chosen)steps.push({title:'Tham quan '+chosen.name,desc:'Điểm mở đầu · '+chosen.place+' · '+chosen.category});if(interest==='eco'||interest==='all')steps.push({title:'Trải nghiệm thiên nhiên và văn hóa địa phương',desc:'Ưu tiên điểm sinh thái, di tích hoặc làng nghề trong vùng; kiểm tra lịch hoạt động trước khi đến.'});if(services.length){steps.push({title:'Trạm dừng ăn uống / dịch vụ gần nhất',desc:services.slice(0,3).map(x=>x.name+' ('+(x.dist/1000).toFixed(1)+' km đường chim bay)').join(' · ')});}if(products.length){steps.push({title:'Khám phá đặc sản gắn với địa bàn',desc:products.slice(0,3).map(x=>x.name).join(' · ')+' — đây là gợi ý theo vùng, chưa xác nhận cửa hàng cụ thể.'});}steps.push({title:'Kết thúc hành trình và lưu hộ chiếu số',desc:'Mở hồ sơ sản phẩm để tạo/tải QR; chỉ sử dụng QR khi website đã được triển khai trên URL chính thức.'});$('planSummary').innerHTML=`<div class="eyebrow">Lịch trình tham khảo · ${durationLabel}</div><h3 style="color:var(--blue);margin:4px 0">${esc(plannerOriginLabel||chosen?.name||'Điểm xuất phát')}</h3><p class="meta">${services.length} cơ sở có dữ liệu bản đồ trong bán kính ${(radius/1000).toFixed(0)} km · Không phải thời gian di chuyển đã xác nhận.</p>${steps.map((x,i)=>`<div class="plan-step"><div class="plan-number">${i+1}</div><div><h4>${esc(x.title)}</h4><p>${esc(x.desc)}</p></div></div>`).join('')}<div class="detail-actions"><a class="btn blue" href="${mapsUrl}" target="_blank" rel="noopener">Mở cung đường trên Google Maps ↗</a></div>`;let svcHtml=services.length?`<h3 style="color:var(--blue)">Trạm dừng tìm thấy trên bản đồ</h3><div class="plan-cards">${services.slice(0,8).map(x=>`<div class="plan-card"><b>${esc(x.name)}</b><small>${esc(x.kind)} · ${(x.dist/1000).toFixed(2)} km đường chim bay</small><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${x.lat},${x.lon}">Xem vị trí ↗</a></div>`).join('')}</div>`:'<div class="notice">Chưa có cơ sở phù hợp trong dữ liệu OpenStreetMap ở bán kính đã chọn. Bạn có thể tăng bán kính hoặc dùng mục Bản đồ số để tìm từ khóa.</div>';let prodHtml=products.length?`<h3 style="color:var(--blue);margin-top:18px">Đặc sản gợi ý theo khu vực</h3><div class="plan-cards">${products.map(x=>`<div class="plan-card"><b>${esc(x.name)}</b><small>${esc(x.place)} · ${esc(x.category)}</small><a href="#products" onclick="setTimeout(()=>openProduct('${x.id}'),200);return false">Mở hộ chiếu số ↗</a></div>`).join('')}</div>`:'<p class="plan-footnote">Chưa có đặc sản gắn địa bàn rõ trong dữ liệu hiện tại; nhóm cần bổ sung cơ sở và tọa độ đã xác minh.</p>';$('planResults').innerHTML=svcHtml+prodHtml;$('planStatus').textContent='Đã tạo lịch trình gợi ý. Khoảng cách dịch vụ là đường chim bay; tuyến đường và thời gian thực tế cần xem trên Google Maps.';}catch(e){$('planStatus').textContent='Chưa thể tạo lịch trình: '+e.message+'. Hãy thử lại hoặc chọn điểm khác.';}finally{btn.disabled=false;btn.textContent='Tạo lịch trình gợi ý';}}
 
 function renderStatistics(){const places=DATA.places,products=DATA.products;const areas=[...new Set(places.map(x=>x.area).filter(Boolean))];$('statPlaces').textContent=places.length;$('statProducts').textContent=products.length;$('statAreas').textContent=areas.length;$('statCategories').textContent=new Set([...places.map(x=>x.category),...products.map(x=>x.category)]).size;function bars(data,target){const counts={};data.forEach(x=>{const k=x.area||x.place||'Chưa phân vùng';counts[k]=(counts[k]||0)+1});const max=Math.max(1,...Object.values(counts));$(target).innerHTML=Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="bar-row"><div class="bar-label"><span>${esc(k)}</span><b>${v}</b></div><div class="bar-track"><div class="bar-fill" style="width:${v/max*100}%"></div></div></div>`).join('');}bars(places,'placeStats');bars(products,'productStats');}
-function openPlace(id){active=DATA.places.find(p=>p.id===id);if(!active)return;let p=active;let query=encodeURIComponent(p.videoQuery);let imgs=Array.isArray(p.gallery)&&p.gallery.length?p.gallery:[p.photo];$('detail').innerHTML=`<div class="detail-kicker">${esc(p.category)} · Hồ sơ ${esc(p.id)}</div><h2>${esc(p.name)}</h2><div class="detail-meta">${esc(p.place)} · Địa bàn ${esc(p.area)}</div><img class="detail-hero" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"><div class="notice">${esc(p.photoStatus||'Ảnh cần xác minh.')}</div><div class="detail-audio"><button class="btn soft" onclick="speakDetail(document.getElementById('detail').innerText)">🔊 Nghe nội dung (giọng đọc tự động)</button><button class="btn soft" onclick="stopDetailSpeech()">Dừng đọc</button>${p.audioUrl?`<audio controls preload="none" src="${esc(p.audioUrl)}"></audio>`:''}${p.vr360Url?`<a class="btn soft" href="${esc(p.vr360Url)}" target="_blank" rel="noopener">Mở trải nghiệm 360°</a>`:''}</div><div class="detail-layout"><div><h3>Giới thiệu tổng quan</h3><p>${esc(p.summary)}</p><h3>Câu chuyện và giá trị địa phương</h3><p>${esc(p.story)}</p><h3>Trải nghiệm gợi ý</h3><p>${esc(p.activities)}</p><h3>Thời điểm và lưu ý tham quan</h3><p>${esc(p.best)}</p><h3>Ẩm thực và đặc sản gợi ý</h3><p>${esc(p.food)}</p><h3>Thư viện hình ảnh</h3><div class="gallery">${imgs.map((u,i)=>`<img loading="lazy" src="${u}" alt="Ảnh minh họa ${i+1} ${esc(p.name)}">`).join('')}</div><div class="notice">Chỉ hiển thị ảnh đại diện đã gắn với hồ sơ; không dùng ảnh chung của địa danh khác.</div><h3>Video minh họa</h3><div class="video-box"><b>Video về ${esc(p.name)}</b><p>Mở danh sách video trên YouTube để chọn phóng sự, video giới thiệu hoặc trải nghiệm phù hợp. Nhóm có thể thay liên kết này bằng video tự quay hoặc video chính thức đã xin phép.</p>${p.videoUrl?`<a class="btn" href="${esc(p.videoUrl)}" target="_blank" rel="noopener">▶ Xem video đã chọn</a>`:`<a class="btn" href="https://www.youtube.com/results?search_query=${query}" target="_blank" rel="noopener">▶ Xem video trên YouTube</a>`}</div></div><aside><div class="sidebox"><h3>Thông tin tham quan</h3><p><b>Khu vực:</b> ${esc(p.place)}</p><p><b>Phạm vi:</b> ${esc(p.area)}</p><p><b>Thời điểm:</b> ${esc(p.best)}</p><p><b>Tình trạng:</b> ${esc(p.status)}</p><div class="detail-actions"><a class="btn blue" href="${p.map}" target="_blank" rel="noopener">Mở Google Maps</a><button class="btn soft" onclick="makeQR('${p.id}')">Tạo QR trang này</button></div><div id="qr-${p.id}" class="qr-area"></div></div><div class="sidebox"><h3>Nguồn tham khảo</h3><p>Ưu tiên đối chiếu với cổng thông tin tỉnh, đơn vị quản lý điểm đến và cơ quan văn hóa – du lịch.</p><a class="btn soft" href="https://dongthap.gov.vn/" target="_blank" rel="noopener">Cổng thông tin Đồng Tháp</a><p class="meta">Nguồn ảnh: ${p.photoSource?`<a href="${p.photoSource}" target="_blank" rel="noopener">${esc(p.photoCredit||'Nguồn tham khảo')}</a>`:'Ảnh tạm – đang chờ tư liệu thực tế.'}</p></div></aside></div>`;$('modal').classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>renderQR(p.id),100)}
-function openProduct(id){active=DATA.products.find(p=>p.id===id);if(!active)return;let p=active;let query=encodeURIComponent(p.videoQuery);let imgs=Array.isArray(p.gallery)&&p.gallery.length?p.gallery:[p.photo];$('detail').innerHTML=`<div class="detail-kicker">${esc(p.category)} · Hồ sơ sản phẩm ${esc(p.id)}</div><h2>${esc(p.name)}</h2><div class="detail-meta">Vùng gắn với sản phẩm: ${esc(p.place)} · Tỉnh Đồng Tháp mới</div><img class="detail-hero" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}"><div class="notice">${esc(p.photoStatus||'Ảnh cần xác minh.')}</div><div class="detail-audio"><button class="btn soft" onclick="speakDetail(document.getElementById('detail').innerText)">🔊 Nghe nội dung (giọng đọc tự động)</button><button class="btn soft" onclick="stopDetailSpeech()">Dừng đọc</button>${p.audioUrl?`<audio controls preload="none" src="${esc(p.audioUrl)}"></audio>`:''}${p.vr360Url?`<a class="btn soft" href="${esc(p.vr360Url)}" target="_blank" rel="noopener">Mở trải nghiệm 360°</a>`:''}</div><div class="detail-layout"><div><h3>Giới thiệu sản phẩm</h3><p>${esc(p.summary)}</p><h3>Nguồn gốc và câu chuyện địa phương</h3><p>${esc(p.story)}</p><h3>Nguyên liệu và quy trình chế biến / sản xuất</h3><p>${esc(p.production)}</p><h3>Trải nghiệm, thưởng thức và lựa chọn sản phẩm</h3><p>${esc(p.experience)}</p><h3>Sản phẩm liên quan</h3><p>${esc(p.relatedProducts)}</p><h3>Thư viện hình ảnh</h3><div class="gallery">${imgs.map((u,i)=>`<img loading="lazy" src="${u}" alt="Ảnh minh họa ${i+1} ${esc(p.name)}">`).join('')}</div><div class="notice">Không dùng ảnh của sản phẩm khác để thay thế; bổ sung ảnh thật khi đã có tư liệu phù hợp.</div><h3>Video minh họa</h3><div class="video-box"><b>Video về ${esc(p.name)}</b><p>Liên kết tìm kiếm để nhóm chọn video đúng sản phẩm, đúng vùng và có quyền sử dụng. Ưu tiên video tự quay hoặc từ đơn vị chính thức.</p>${p.videoUrl?`<a class="btn" href="${esc(p.videoUrl)}" target="_blank" rel="noopener">▶ Xem video đã chọn</a>`:`<a class="btn" href="https://www.youtube.com/results?search_query=${query}" target="_blank" rel="noopener">▶ Tìm video trên YouTube</a>`}</div></div><aside><div class="sidebox"><h3>Địa điểm và vùng sản phẩm</h3><p><b>Địa bàn tham chiếu:</b> ${esc(p.place)}</p><p>${esc(p.locationDetail)}</p><p><b>Mùa vụ / thời điểm:</b> ${esc(p.season)}</p><p><b>Tình trạng dữ liệu:</b> ${esc(p.status)}</p><div class="detail-actions"><a class="btn blue" href="${p.map}" target="_blank" rel="noopener">Mở bản đồ vùng</a><button class="btn soft" onclick="makeProductQR('${p.id}')">Tạo QR hồ sơ</button></div><div id="qr-${p.id}" class="qr-area"></div></div><div class="sidebox"><h3>Nguồn tham khảo và xác minh</h3><p>${esc(p.sourceNote)}</p><p>Đối chiếu danh mục sản phẩm địa phương và tư liệu xúc tiến thương mại; nguồn này không thay thế hồ sơ xác nhận của từng cơ sở.</p><a class="btn soft" href="${p.sourceLinks[0]}" target="_blank" rel="noopener">Tạp chí Công Thương</a> <a class="btn soft" href="${p.sourceLinks[1]}" target="_blank" rel="noopener">Thông tin OCOP</a><p class="meta">Chưa tự điền tên cơ sở, số điện thoại, giá bán, chứng nhận OCOP hoặc địa chỉ cửa hàng khi chưa có bằng chứng xác thực.</p></div></aside></div>`;$('modal').classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>renderQR(p.id),100)}
+function openPlace(id){active=DATA.places.find(p=>p.id===id);if(!active)return;let p=active;let query=encodeURIComponent(p.videoQuery);let imgs=Array.isArray(p.gallery)&&p.gallery.length?p.gallery:[p.photo];$('detail').innerHTML=`<div class="detail-kicker">${esc(p.category)} · Hồ sơ ${esc(p.id)}</div><h2>${esc(p.name)}</h2><div class="detail-meta">${esc(p.place)} · Địa bàn ${esc(p.area)}</div><img class="detail-hero" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://loremflickr.com/900/650/vietnam,travel?lock=81'"><div class="notice">${esc(p.photoStatus||'Ảnh cần xác minh.')}</div><div class="detail-audio"><button class="btn soft" onclick="speakDetail(document.getElementById('detail').innerText)">🔊 Nghe nội dung (giọng đọc tự động)</button><button class="btn soft" onclick="stopDetailSpeech()">Dừng đọc</button>${p.audioUrl?`<audio controls preload="none" src="${esc(p.audioUrl)}"></audio>`:''}${p.vr360Url?`<a class="btn soft" href="${esc(p.vr360Url)}" target="_blank" rel="noopener">Mở trải nghiệm 360°</a>`:''}</div><div class="detail-layout"><div><h3>Giới thiệu tổng quan</h3><p>${esc(p.summary)}</p><h3>Câu chuyện và giá trị địa phương</h3><p>${esc(p.story)}</p><h3>Trải nghiệm gợi ý</h3><p>${esc(p.activities)}</p><h3>Thời điểm và lưu ý tham quan</h3><p>${esc(p.best)}</p><h3>Ẩm thực và đặc sản gợi ý</h3><p>${esc(p.food)}</p><h3>Thư viện hình ảnh</h3><div class="gallery">${imgs.map((u,i)=>`<img loading="lazy" src="${u}" alt="Ảnh minh họa ${i+1} ${esc(p.name)}" referrerpolicy="no-referrer" onerror="this.style.display='none'">`).join('')}</div><div class="notice">Ảnh hiển thị có thể là ảnh minh họa từ máy chủ bên ngoài; vui lòng xem trạng thái và nguồn ảnh trong hồ sơ trước khi trích dẫn báo cáo.</div><h3>Video minh họa</h3><div class="video-box"><b>Video về ${esc(p.name)}</b><p>Mở danh sách video trên YouTube để chọn phóng sự, video giới thiệu hoặc trải nghiệm phù hợp. Nhóm có thể thay liên kết này bằng video tự quay hoặc video chính thức đã xin phép.</p>${p.videoUrl?`<a class="btn" href="${esc(p.videoUrl)}" target="_blank" rel="noopener">▶ Xem video đã chọn</a>`:`<a class="btn" href="https://www.youtube.com/results?search_query=${query}" target="_blank" rel="noopener">▶ Xem video trên YouTube</a>`}</div></div><aside><div class="sidebox"><h3>Thông tin tham quan</h3><p><b>Khu vực:</b> ${esc(p.place)}</p><p><b>Phạm vi:</b> ${esc(p.area)}</p><p><b>Thời điểm:</b> ${esc(p.best)}</p><p><b>Tình trạng:</b> ${esc(p.status)}</p><div class="detail-actions"><a class="btn blue" href="${p.map}" target="_blank" rel="noopener">Mở Google Maps</a><button class="btn soft" onclick="makeQR('${p.id}')">Tạo QR trang này</button></div><div id="qr-${p.id}" class="qr-area"></div></div><div class="sidebox"><h3>Nguồn tham khảo</h3><p>Ưu tiên đối chiếu với cổng thông tin tỉnh, đơn vị quản lý điểm đến và cơ quan văn hóa – du lịch.</p><a class="btn soft" href="https://dongthap.gov.vn/" target="_blank" rel="noopener">Cổng thông tin Đồng Tháp</a><p class="meta">Nguồn ảnh: ${p.photoSource?`<a href="${p.photoSource}" target="_blank" rel="noopener">${esc(p.photoCredit||'Nguồn tham khảo')}</a>`:'Ảnh tạm – đang chờ tư liệu thực tế.'}</p></div></aside></div>`;$('modal').classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>renderQR(p.id),100)}
+function openProduct(id){active=DATA.products.find(p=>p.id===id);if(!active)return;let p=active;let query=encodeURIComponent(p.videoQuery);let imgs=Array.isArray(p.gallery)&&p.gallery.length?p.gallery:[p.photo];$('detail').innerHTML=`<div class="detail-kicker">${esc(p.category)} · Hồ sơ sản phẩm ${esc(p.id)}</div><h2>${esc(p.name)}</h2><div class="detail-meta">Vùng gắn với sản phẩm: ${esc(p.place)} · Tỉnh Đồng Tháp mới</div><img class="detail-hero" src="${p.photo}" alt="Ảnh minh họa ${esc(p.name)}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://loremflickr.com/900/650/vietnam,travel?lock=81'"><div class="notice">${esc(p.photoStatus||'Ảnh cần xác minh.')}</div><div class="detail-audio"><button class="btn soft" onclick="speakDetail(document.getElementById('detail').innerText)">🔊 Nghe nội dung (giọng đọc tự động)</button><button class="btn soft" onclick="stopDetailSpeech()">Dừng đọc</button>${p.audioUrl?`<audio controls preload="none" src="${esc(p.audioUrl)}"></audio>`:''}${p.vr360Url?`<a class="btn soft" href="${esc(p.vr360Url)}" target="_blank" rel="noopener">Mở trải nghiệm 360°</a>`:''}</div><div class="detail-layout"><div><h3>Giới thiệu sản phẩm</h3><p>${esc(p.summary)}</p><h3>Nguồn gốc và câu chuyện địa phương</h3><p>${esc(p.story)}</p><h3>Nguyên liệu và quy trình chế biến / sản xuất</h3><p>${esc(p.production)}</p><h3>Trải nghiệm, thưởng thức và lựa chọn sản phẩm</h3><p>${esc(p.experience)}</p><h3>Sản phẩm liên quan</h3><p>${esc(p.relatedProducts)}</p><h3>Thư viện hình ảnh</h3><div class="gallery">${imgs.map((u,i)=>`<img loading="lazy" src="${u}" alt="Ảnh minh họa ${i+1} ${esc(p.name)}" referrerpolicy="no-referrer" onerror="this.style.display='none'">`).join('')}</div><div class="notice">Ảnh minh họa từ máy chủ bên ngoài; cần thay bằng ảnh do cơ sở sản xuất/chủ thể cung cấp trước khi công bố chính thức.</div><h3>Video minh họa</h3><div class="video-box"><b>Video về ${esc(p.name)}</b><p>Liên kết tìm kiếm để nhóm chọn video đúng sản phẩm, đúng vùng và có quyền sử dụng. Ưu tiên video tự quay hoặc từ đơn vị chính thức.</p>${p.videoUrl?`<a class="btn" href="${esc(p.videoUrl)}" target="_blank" rel="noopener">▶ Xem video đã chọn</a>`:`<a class="btn" href="https://www.youtube.com/results?search_query=${query}" target="_blank" rel="noopener">▶ Tìm video trên YouTube</a>`}</div></div><aside><div class="sidebox"><h3>Địa điểm và vùng sản phẩm</h3><p><b>Địa bàn tham chiếu:</b> ${esc(p.place)}</p><p>${esc(p.locationDetail)}</p><p><b>Mùa vụ / thời điểm:</b> ${esc(p.season)}</p><p><b>Tình trạng dữ liệu:</b> ${esc(p.status)}</p><div class="detail-actions"><a class="btn blue" href="${p.map}" target="_blank" rel="noopener">Mở bản đồ vùng</a><button class="btn soft" onclick="makeProductQR('${p.id}')">Tạo QR hồ sơ</button></div><div id="qr-${p.id}" class="qr-area"></div></div><div class="sidebox"><h3>Nguồn tham khảo và xác minh</h3><p>${esc(p.sourceNote)}</p><p>Đối chiếu danh mục sản phẩm địa phương và tư liệu xúc tiến thương mại; nguồn này không thay thế hồ sơ xác nhận của từng cơ sở.</p><a class="btn soft" href="${p.sourceLinks[0]}" target="_blank" rel="noopener">Tạp chí Công Thương</a> <a class="btn soft" href="${p.sourceLinks[1]}" target="_blank" rel="noopener">Thông tin OCOP</a><p class="meta">Chưa tự điền tên cơ sở, số điện thoại, giá bán, chứng nhận OCOP hoặc địa chỉ cửa hàng khi chưa có bằng chứng xác thực.</p></div></aside></div>`;$('modal').classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>renderQR(p.id),100)}
 function renderQR(id){const box=$('qr-'+id);if(!box)return;box.innerHTML='';const url=location.href.split('#')[0]+'#'+id;if(window.QRCode){new QRCode(box,{text:url,width:150,height:150,correctLevel:QRCode.CorrectLevel.M});setTimeout(()=>{const canvas=box.querySelector('canvas'),img=box.querySelector('img');const data=canvas?canvas.toDataURL('image/png'):(img?img.src:'');if(data)box.insertAdjacentHTML('beforeend',`<div class="qr-tools"><a class="btn soft" download="QR-${id}.png" href="${data}">Tải mã QR PNG</a><a class="btn soft" target="_blank" rel="noopener" href="${url}">Mở hồ sơ</a></div>`);},150);}else box.textContent='Không tải được thư viện QR.';}
 function makeProductQR(id){renderQR(id)}function makeQR(id){renderQR(id)}
 function closeModal(){$('modal').classList.remove('open');document.body.style.overflow=''}
