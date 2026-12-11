@@ -93,3 +93,17 @@ function setupEventsSheet() {
   sheet.autoResizeColumns(1, HEADERS.length);
   return 'Đã sẵn sàng tab Events';
 }
+// Hàm trả dữ liệu JSONP cho website Đồng Tháp Số
+function jsonp_(callback, data) {
+  const json = JSON.stringify(data);
+
+  if (callback && /^[a-zA-Z_$][0-9a-zA-Z_$\.]*$/.test(callback)) {
+    return ContentService
+      .createTextOutput(callback + '(' + json + ');')
+      .setMimeType(ContentService.MimeType.JAVASCRIPT);
+  }
+
+  return ContentService
+    .createTextOutput(json)
+    .setMimeType(ContentService.MimeType.JSON);
+}
