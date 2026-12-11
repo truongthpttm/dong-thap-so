@@ -99,7 +99,10 @@
       "photoSource": "https://loremflickr.com/",
       "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
       "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức.",
-      "videoUrl": "https://youtu.be/9IXUG-cTKbQ"
+      "videoUrl": "https://youtu.be/9IXUG-cTKbQ",
+      "vr360Url": "https://smarttravel-vr.mobifone.vn/vr-tour/khu-di-tich-go-thap",
+      "vr360Title": "Trải nghiệm VR360 Khu di tích Gò Tháp",
+      "vr360Source": "Smart Travel MobiFone KV9"
     },
     {
       "id": "DT006",
@@ -119,7 +122,10 @@
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+di+tích+Nguyễn+Sinh+Sắc",
       "photoSource": "https://loremflickr.com/",
       "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
-      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức.",
+      "vr360Url": "https://360vr.com.vn/projects/kdt-nguyen-sinh-sac/",
+      "vr360Title": "Trải nghiệm VR360 Khu di tích Nguyễn Sinh Sắc",
+      "vr360Source": "360VR"
     },
     {
       "id": "DT007",
@@ -159,7 +165,10 @@
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+du+lịch+Văn+hóa+Phương+Nam",
       "photoSource": "https://loremflickr.com/",
       "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
-      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức.",
+      "vr360Url": "https://vr3d.com.vn/public/phuongnam/",
+      "vr360Title": "Trải nghiệm VR360 Khu du lịch Văn hóa Phương Nam",
+      "vr360Source": "VR3D"
     },
     {
       "id": "DT009",
