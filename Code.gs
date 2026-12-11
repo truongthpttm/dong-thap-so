@@ -15,15 +15,59 @@ function getEventsSheet_() {
   return sheet;
 }
 
+
 function doGet(e) {
-  try {
-    const sheet = getEventsSheet_();
-    const count = Math.max(0, sheet.getLastRow() - 1);
-    return json_({ ok: true, message: 'Dong Thap So analytics ready', events: count });
-  } catch (err) {
-    return json_({ ok: false, error: String(err) });
+  e = e || { parameter: {} };
+  const p = e.parameter || {};
+
+  // API bộ đếm lượt truy cập
+  if (p.counter === '1') {
+    try {
+      const lock = LockService.getScriptLock();
+      lock.waitLock(10000);
+
+      const props = PropertiesService.getScriptProperties();
+      let total = Number(props.getProperty('DTS_TOTAL_VISITS') || 0);
+      total++;
+      props.setProperty('DTS_TOTAL_VISITS', String(total));
+
+      lock.releaseLock();
+
+      return jsonp_(p.callback, {
+        ok: true,
+        totalVisits: total
+      });
+    } catch (err) {
+      return jsonp_(p.callback, {
+        ok: false,
+        error: String(err)
+      });
+    }
   }
+
+  // API dữ liệu địa điểm và đặc sản
+  if (p.public === '1') {
+    try {
+      return jsonp_(p.callback, {
+        ok: true,
+        updatedAt: new Date().toISOString(),
+        places: readCatalog_('place', true),
+        products: readCatalog_('product', true)
+      });
+    } catch (err) {
+      return jsonp_(p.callback, {
+        ok: false,
+        error: String(err)
+      });
+    }
+  }
+
+  return HtmlService.createTemplateFromFile('Admin')
+    .evaluate()
+    .setTitle('Quản trị Đồng Tháp Số')
+    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.DEFAULT);
 }
+
 
 function doPost(e) {
   try {
