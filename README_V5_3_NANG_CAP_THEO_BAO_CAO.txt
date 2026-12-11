@@ -42,3 +42,9 @@ Luu y: URL phai truy cap cong khai. Chi su dung anh/video/audio duoc nhom tu qua
 - Giai nen ZIP, tai len noi dung ben trong thu muc dong-thap-so-v5_2 vao thu muc goc repository (index.html, assets/, data/, apps-script/, cac README).
 - Giu lai cac file khac cua repository neu khong co trong goi nay; khong xoa cau hinh GitHub Pages.
 - Commit changes, cho GitHub Pages cap nhat, sau do mo trang va Ctrl+F5.
+
+
+CAP NHAT BANNER (V5.3 - 11/12/2026)
+- Banner trang chu da duoc thay bang anh toan canh thanh pho moi, chi giu logo Dong Thap So o goc phai.
+- Da bo lop chu chen len tren anh banner; tieu de va mo ta duoc dua xuong ben duoi banner.
+- Anh banner nam tai assets/banner-trang-chu.png va assets/banner-dong-thap-so.png.
