@@ -31,14 +31,14 @@
       "activities": "Tham quan khu di tích; đi xuồng ba lá; nghe thuyết minh; tìm hiểu lịch sử địa phương và chụp ảnh rừng tràm.",
       "best": "Nên đi buổi sáng hoặc chiều mát; xác nhận giờ mở cửa và dịch vụ trước khi đến.",
       "food": "Ẩm thực đồng quê, cá lóc nướng và các món ăn địa phương.",
-      "photo": "assets/anh-ho-so/DT002-khu-di-tich-xeo-quit.svg",
+      "photo": "https://loremflickr.com/900/650/xeo-quit,melaleuca-forest,boat,vietnam?lock=822",
       "videoQuery": "Khu di tích Xẻo Quít Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+di+tích+Xẻo+Quít",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT003",
@@ -51,14 +51,14 @@
       "activities": "Tham quan vườn hoa; chụp ảnh; tìm hiểu nghề trồng hoa; mua cây giống và sản phẩm hoa kiểng tại cơ sở phù hợp.",
       "best": "Mùa cận Tết thường sôi động; nên hỏi chủ vườn về thời điểm hoa nở và quy định tham quan.",
       "food": "Các món ăn Sa Đéc, hủ tiếu và sản phẩm chế biến từ sen.",
-      "photo": "assets/anh-ho-so/DT003-lang-hoa-sa-ec.svg",
+      "photo": "https://loremflickr.com/900/650/flower-village,flowers,garden,vietnam?lock=827",
       "videoQuery": "Làng hoa Sa Đéc Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Làng+hoa+Sa+Đéc",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT004",
@@ -91,14 +91,14 @@
       "activities": "Tham quan các điểm di tích; tìm hiểu tư liệu khảo cổ và lịch sử; tìm hiểu lễ hội truyền thống; chụp ảnh cảnh quan.",
       "best": "Nếu muốn tham dự lễ hội, cần kiểm tra lịch tổ chức chính thức từng năm.",
       "food": "Đặc sản Tháp Mười và món ăn đồng quê.",
-      "photo": "assets/anh-ho-so/DT005-khu-di-tich-go-thap.svg",
+      "photo": "https://loremflickr.com/900/650/archaeological-site,temple,vietnam?lock=837",
       "videoQuery": "Khu di tích Gò Tháp Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+di+tích+Gò+Tháp",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT006",
@@ -111,14 +111,14 @@
       "activities": "Tham quan khu mộ; xem trưng bày; nghe thuyết minh; tìm hiểu di sản lịch sử và văn hóa.",
       "best": "Có thể tham quan quanh năm; nên xác nhận giờ phục vụ và quy định tại khu di tích.",
       "food": "Ẩm thực Cao Lãnh và các sản phẩm đặc trưng Đồng Tháp.",
-      "photo": "assets/anh-ho-so/DT006-khu-di-tich-nguyen-sinh-sac.svg",
+      "photo": "https://loremflickr.com/900/650/traditional-vietnamese-memorial,temple,garden?lock=842",
       "videoQuery": "Khu di tích Nguyễn Sinh Sắc Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+di+tích+Nguyễn+Sinh+Sắc",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT007",
@@ -131,14 +131,14 @@
       "activities": "Đi xuồng; quan sát chim; lên đài quan sát; thưởng thức món ăn đồng quê; chụp ảnh thiên nhiên.",
       "best": "Nên chọn thời tiết thuận lợi và liên hệ trước để cập nhật hoạt động, dịch vụ.",
       "food": "Cá đồng, rau đồng và món ăn dân dã.",
-      "photo": "assets/anh-ho-so/DT007-khu-du-lich-sinh-thai-gao-giong.svg",
+      "photo": "https://loremflickr.com/900/650/wetland,melaleuca-forest,birds,boat,vietnam?lock=847",
       "videoQuery": "Khu du lịch sinh thái Gáo Giồng Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+du+lịch+sinh+thái+Gáo+Giồng",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT008",
@@ -151,14 +151,14 @@
       "activities": "Tham quan kiến trúc; tìm hiểu không gian trưng bày; chụp ảnh; tham gia hoạt động văn hóa khi có tổ chức.",
       "best": "Kiểm tra lịch hoạt động và các khu vực mở cửa trước khi đi.",
       "food": "Ẩm thực và đặc sản địa phương khu vực Lấp Vò – Cao Lãnh.",
-      "photo": "assets/anh-ho-so/DT008-khu-du-lich-van-hoa-phuong-nam.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-cultural-park,traditional-house?lock=852",
       "videoQuery": "Khu du lịch Văn hóa Phương Nam Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+du+lịch+Văn+hóa+Phương+Nam",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT009",
@@ -171,14 +171,14 @@
       "activities": "Tham quan kiến trúc; tìm hiểu câu chuyện ngôi nhà; chụp ảnh chi tiết nội thất và mặt tiền theo quy định.",
       "best": "Nên kiểm tra giờ đón khách và quy định chụp ảnh trước chuyến đi.",
       "food": "Hủ tiếu Sa Đéc và các món ăn đặc trưng địa phương.",
-      "photo": "assets/anh-ho-so/DT009-nha-co-huynh-thuy-le.svg",
+      "photo": "https://loremflickr.com/900/650/french-colonial-house,vietnam,architecture?lock=857",
       "videoQuery": "Nhà cổ Huỳnh Thủy Lê Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Nhà+cổ+Huỳnh+Thủy+Lê",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "DT010",
@@ -251,14 +251,14 @@
       "activities": "Tham quan khu trưng bày; tìm hiểu kiến thức động vật; nghe hướng dẫn; tuân thủ tuyệt đối quy định an toàn.",
       "best": "Kiểm tra tình trạng mở cửa, khu vực tham quan và quy định hiện hành trước khi đến.",
       "food": "Đặc sản và ẩm thực khu vực Mỹ Tho – Châu Thành.",
-      "photo": "assets/anh-ho-so/TG003-trai-ran-ong-tam.svg",
+      "photo": "https://loremflickr.com/900/650/snake-farm,vietnam?lock=817",
       "videoQuery": "Trại rắn Đồng Tâm Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Trại+rắn+Đồng+Tâm",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG004",
@@ -291,14 +291,14 @@
       "activities": "Tham quan khu tưởng niệm; xem tư liệu; tìm hiểu chiến thắng và nhân vật lịch sử; hoạt động học tập trải nghiệm.",
       "best": "Kiểm tra thời gian phục vụ và các khu vực trưng bày trước khi đến.",
       "food": "Đặc sản và ẩm thực vùng Châu Thành – Mỹ Tho.",
-      "photo": "assets/anh-ho-so/TG005-di-tich-rach-gam-xoai-mut.svg",
+      "photo": "https://loremflickr.com/900/650/mekong-river,river-landscape,vietnam?lock=827",
       "videoQuery": "Di tích Rạch Gầm – Xoài Mút Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Di+tích+Rạch+Gầm+–+Xoài+Mút",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG006",
@@ -311,14 +311,14 @@
       "activities": "Tham quan khu tưởng niệm; tìm hiểu tư liệu; tổ chức hoạt động học tập lịch sử và giáo dục truyền thống.",
       "best": "Nên liên hệ đơn vị quản lý để biết tình trạng mở cửa và hoạt động thuyết minh.",
       "food": "Ẩm thực và sản vật địa phương khu vực Cai Lậy.",
-      "photo": "assets/anh-ho-so/TG006-di-tich-chien-thang-ap-bac.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-historical-memorial?lock=832",
       "videoQuery": "Di tích Chiến thắng Ấp Bắc Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Di+tích+Chiến+thắng+Ấp+Bắc",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG007",
@@ -331,14 +331,14 @@
       "activities": "Tham quan nhà cổ theo lịch hẹn; tìm hiểu kiến trúc; trải nghiệm vườn cây và văn hóa cộng đồng.",
       "best": "Nên liên hệ trước với điểm đón khách hoặc đơn vị lữ hành.",
       "food": "Trái cây Cái Bè, bánh dân gian và đặc sản địa phương.",
-      "photo": "assets/anh-ho-so/TG007-lang-co-ong-hoa-hiep.svg",
+      "photo": "https://loremflickr.com/900/650/ancient-village,traditional-house,vietnam?lock=837",
       "videoQuery": "Làng cổ Đông Hòa Hiệp Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Làng+cổ+Đông+Hòa+Hiệp",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG008",
@@ -351,14 +351,14 @@
       "activities": "Tìm hiểu văn hóa thương hồ; quan sát cảnh quan sông; trải nghiệm thuyền nếu có dịch vụ hoạt động và bảo đảm an toàn.",
       "best": "Cần xác minh tình trạng hoạt động hiện nay; không mặc định chợ còn họp nhộn nhịp như tư liệu cũ.",
       "food": "Trái cây, bánh dân gian và đặc sản Cái Bè.",
-      "photo": "assets/anh-ho-so/TG008-khu-vuc-cho-noi-cai-be.svg",
+      "photo": "https://loremflickr.com/900/650/mekong-floating-market,boats,vietnam?lock=842",
       "videoQuery": "Khu vực chợ nổi Cái Bè Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Khu+vực+chợ+nổi+Cái+Bè",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG009",
@@ -371,14 +371,14 @@
       "activities": "Tham quan đền; tìm hiểu thân thế và sự nghiệp; tham gia hoạt động tưởng niệm khi được tổ chức.",
       "best": "Kiểm tra lịch lễ hội và quy định tham quan tại địa phương.",
       "food": "Đặc sản Gò Công và các món ăn vùng ven biển.",
-      "photo": "assets/anh-ho-so/TG009-en-tho-truong-inh.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-historical-temple?lock=847",
       "videoQuery": "Đền thờ Trương Định Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Đền+thờ+Trương+Định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "TG010",
@@ -391,14 +391,14 @@
       "activities": "Tham quan khuôn viên; tìm hiểu kiến trúc; tìm hiểu sinh hoạt Phật giáo; giữ gìn sự trang nghiêm.",
       "best": "Kiểm tra lịch đón khách và khu vực được phép tham quan.",
       "food": "Ẩm thực chay và sản vật địa phương khu vực Tân Phước.",
-      "photo": "assets/anh-ho-so/TG010-thien-vien-truc-lam-chanh-giac.svg",
+      "photo": "https://loremflickr.com/900/650/buddhist-temple,vietnam,garden?lock=806",
       "videoQuery": "Thiền viện Trúc Lâm Chánh Giác Đồng Tháp du lịch giới thiệu",
       "source": "https://dongthap.gov.vn/",
       "status": "Nội dung biên tập tham khảo – cần xác minh trước khi công bố",
       "map": "https://www.google.com/maps/search/?api=1&query=Thiền+viện+Trúc+Lâm+Chánh+Giác",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     }
   ],
   "products": [
@@ -462,7 +462,7 @@
       "category": "Nông sản",
       "place": "Cao Lãnh",
       "description": "Xoài Cao Lãnh là tên gọi gắn với vùng trồng xoài nổi tiếng của Đồng Tháp, trong đó có các giống như xoài Cát Chu và những dòng xoài thương phẩm khác.",
-      "photo": "assets/anh-ho-so/SP003-xoai-cao-lanh.svg",
+      "photo": "https://loremflickr.com/900/650/mango,fruit,orchard,vietnam?lock=834",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Xoài Cao Lãnh là tên gọi gắn với vùng trồng xoài nổi tiếng của Đồng Tháp, trong đó có các giống như xoài Cát Chu và những dòng xoài thương phẩm khác.",
       "story": "Vùng Cao Lãnh phát triển nghề trồng xoài, liên kết nhà vườn, hợp tác xã và hoạt động quảng bá nông sản. Cần ghi rõ giống xoài khi giới thiệu từng lô hàng.",
@@ -479,9 +479,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP004",
@@ -489,7 +489,7 @@
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Trà sen là nhóm thức uống được chế biến từ các bộ phận của cây sen như lá, hoa hoặc tim sen. Tên gọi “trà sen” cần đi kèm thành phần cụ thể để người dùng biết chính xác sản phẩm.",
-      "photo": "assets/anh-ho-so/SP004-tra-sen.svg",
+      "photo": "https://loremflickr.com/900/650/lotus-tea,tea-cup,lotus?lock=839",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Trà sen là nhóm thức uống được chế biến từ các bộ phận của cây sen như lá, hoa hoặc tim sen. Tên gọi “trà sen” cần đi kèm thành phần cụ thể để người dùng biết chính xác sản phẩm.",
       "story": "Sen là ngành hàng đặc trưng của Đồng Tháp, đặc biệt tại vùng Tháp Mười. Các sản phẩm trà sen được phát triển theo hướng quà tặng và chế biến nông sản.",
@@ -506,9 +506,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP005",
@@ -516,7 +516,7 @@
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Tâm sen là phần mầm xanh nằm bên trong hạt sen, được dùng làm nguyên liệu pha trà trong một số sản phẩm truyền thống. Vị trà thường có nét đắng đặc trưng.",
-      "photo": "assets/anh-ho-so/SP005-tam-sen.svg",
+      "photo": "https://loremflickr.com/900/650/lotus-seeds,food?lock=844",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Tâm sen là phần mầm xanh nằm bên trong hạt sen, được dùng làm nguyên liệu pha trà trong một số sản phẩm truyền thống. Vị trà thường có nét đắng đặc trưng.",
       "story": "Sản phẩm gắn với vùng trồng sen và hoạt động sơ chế hạt sen tại Đồng Tháp. Cần phân biệt tâm sen nguyên liệu với trà tim sen đã chế biến, đóng gói.",
@@ -533,9 +533,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP006",
@@ -543,7 +543,7 @@
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Hạt sen sấy là sản phẩm chế biến từ hạt sen đã sơ chế, sấy khô hoặc sấy giòn để dùng như món ăn nhẹ hay quà biếu.",
-      "photo": "assets/anh-ho-so/SP006-hat-sen-say.svg",
+      "photo": "https://loremflickr.com/900/650/dried-lotus-seeds,snack?lock=849",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Hạt sen sấy là sản phẩm chế biến từ hạt sen đã sơ chế, sấy khô hoặc sấy giòn để dùng như món ăn nhẹ hay quà biếu.",
       "story": "Đồng Tháp có vùng nguyên liệu sen và các cơ sở chế biến sản phẩm sen. Một số tư liệu OCOP và xúc tiến thương mại đã nêu sản phẩm hạt sen sấy của doanh nghiệp địa phương.",
@@ -560,9 +560,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP007",
@@ -570,7 +570,7 @@
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Sữa sen là thức uống chế biến từ hạt sen hoặc nguyên liệu sen kết hợp nước và các thành phần khác. Công thức có thể khác nhau giữa sản phẩm đóng chai và đồ uống pha tại chỗ.",
-      "photo": "assets/anh-ho-so/SP007-sua-sen.svg",
+      "photo": "https://loremflickr.com/900/650/lotus-milk,drink?lock=854",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Sữa sen là thức uống chế biến từ hạt sen hoặc nguyên liệu sen kết hợp nước và các thành phần khác. Công thức có thể khác nhau giữa sản phẩm đóng chai và đồ uống pha tại chỗ.",
       "story": "Sản phẩm khai thác giá trị cây sen – ngành hàng đặc trưng của Đồng Tháp. Cần xác định rõ đây là sản phẩm thương mại của cơ sở nào hay món uống phục vụ tại điểm du lịch.",
@@ -587,9 +587,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP008",
@@ -597,7 +597,7 @@
       "category": "Sản phẩm từ sen",
       "place": "Đồng Tháp",
       "description": "Mứt sen là món chế biến từ hạt sen, thường được nấu với đường để tạo vị ngọt và độ bùi. Đây là một dạng sản phẩm quà tặng có thể phát triển từ vùng nguyên liệu sen.",
-      "photo": "assets/anh-ho-so/SP008-mut-sen.svg",
+      "photo": "https://loremflickr.com/900/650/lotus-seed-dessert,sweet?lock=859",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mứt sen là món chế biến từ hạt sen, thường được nấu với đường để tạo vị ngọt và độ bùi. Đây là một dạng sản phẩm quà tặng có thể phát triển từ vùng nguyên liệu sen.",
       "story": "Mứt sen khai thác nguyên liệu sen của Đồng Tháp; công thức có thể là mứt hạt sen nguyên vị hoặc phối hợp nguyên liệu khác.",
@@ -614,9 +614,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP009",
@@ -651,7 +651,7 @@
       "category": "Nông sản chế biến",
       "place": "Sa Đéc",
       "description": "Bột gạo Sa Đéc là nguyên liệu chế biến truyền thống gắn với làng nghề làm bột tại Sa Đéc. Bột được dùng làm hủ tiếu, bánh và nhiều món ăn miền Tây.",
-      "photo": "assets/anh-ho-so/SP010-bot-gao-sa-ec.svg",
+      "photo": "https://loremflickr.com/900/650/rice-flour,rice-noodles,vietnam?lock=823",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bột gạo Sa Đéc là nguyên liệu chế biến truyền thống gắn với làng nghề làm bột tại Sa Đéc. Bột được dùng làm hủ tiếu, bánh và nhiều món ăn miền Tây.",
       "story": "Nghề làm bột là một phần dấu ấn thủ công – ẩm thực của Sa Đéc. Sự kết nối giữa vùng nguyên liệu gạo, cơ sở xay bột và các sản phẩm hủ tiếu tạo nên giá trị làng nghề.",
@@ -668,9 +668,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP011",
@@ -678,7 +678,7 @@
       "category": "Đặc sản",
       "place": "Sa Đéc",
       "description": "Bánh tráng Sa Đéc là sản phẩm chế biến từ bột gạo, thuộc nhóm bánh truyền thống có thể dùng cuốn hoặc chế biến món ăn. Cần xác định rõ loại bánh tráng và cơ sở làm bánh.",
-      "photo": "assets/anh-ho-so/SP011-banh-trang-sa-ec.svg",
+      "photo": "https://loremflickr.com/900/650/rice-paper,vietnamese-food?lock=828",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh tráng Sa Đéc là sản phẩm chế biến từ bột gạo, thuộc nhóm bánh truyền thống có thể dùng cuốn hoặc chế biến món ăn. Cần xác định rõ loại bánh tráng và cơ sở làm bánh.",
       "story": "Sản phẩm được xếp vào nhóm đặc sản gắn với nghề chế biến gạo tại Sa Đéc trong danh mục khởi tạo; mức độ phổ biến và chủ thể sản xuất cần khảo sát thêm.",
@@ -695,9 +695,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP012",
@@ -759,7 +759,7 @@
       "category": "Thực phẩm chế biến",
       "place": "Đồng Tháp",
       "description": "Khô cá tra là cá tra được sơ chế, tẩm ướp rồi phơi hoặc sấy thành sản phẩm khô. Đây là hướng chế biến giá trị gia tăng từ ngành cá tra của Đồng Tháp.",
-      "photo": "assets/anh-ho-so/SP014-kho-ca-tra.svg",
+      "photo": "https://loremflickr.com/900/650/dried-fish,vietnamese-food?lock=843",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Khô cá tra là cá tra được sơ chế, tẩm ướp rồi phơi hoặc sấy thành sản phẩm khô. Đây là hướng chế biến giá trị gia tăng từ ngành cá tra của Đồng Tháp.",
       "story": "Đồng Tháp là địa bàn có ngành nuôi và chế biến cá tra phát triển. Tuy nhiên, từng sản phẩm khô cá tra cần xác định rõ cơ sở sản xuất và nguồn nguyên liệu.",
@@ -776,9 +776,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP015",
@@ -786,7 +786,7 @@
       "category": "Đặc sản",
       "place": "Đồng Tháp Mười",
       "description": "Mắm cá linh là loại mắm làm từ cá linh lên men với muối, thường được dùng làm gia vị hoặc nguyên liệu cho các món lẩu, kho và chưng.",
-      "photo": "assets/anh-ho-so/SP015-mam-ca-linh.svg",
+      "photo": "https://loremflickr.com/900/650/fermented-fish,vietnamese-food?lock=848",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mắm cá linh là loại mắm làm từ cá linh lên men với muối, thường được dùng làm gia vị hoặc nguyên liệu cho các món lẩu, kho và chưng.",
       "story": "Cá linh gắn với hệ sinh thái sông nước và mùa nước nổi vùng Đồng Tháp Mười. Nghề làm mắm là cách bảo quản, chế biến thủy sản truyền thống của cư dân miền Tây.",
@@ -803,9 +803,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP016",
@@ -813,7 +813,7 @@
       "category": "Đặc sản",
       "place": "Đồng Tháp",
       "description": "Mắm cá lóc là sản phẩm cá lóc được ướp muối và lên men, dùng làm nguyên liệu chế biến các món ăn đậm vị miền Tây.",
-      "photo": "assets/anh-ho-so/SP016-mam-ca-loc.svg",
+      "photo": "https://loremflickr.com/900/650/fermented-fish,vietnamese-food?lock=853",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mắm cá lóc là sản phẩm cá lóc được ướp muối và lên men, dùng làm nguyên liệu chế biến các món ăn đậm vị miền Tây.",
       "story": "Mắm cá lóc thuộc nhóm thực phẩm truyền thống ở vùng sông nước. Cần xác định vùng sản xuất và công thức riêng của từng cơ sở trước khi gắn với một địa danh cụ thể.",
@@ -830,9 +830,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP017",
@@ -840,7 +840,7 @@
       "category": "Ẩm thực",
       "place": "Toàn tỉnh",
       "description": "Bánh xèo miền Tây là món bánh làm từ bột gạo pha loãng, đổ trên chảo nóng, thêm nhân tôm, thịt hoặc giá, ăn kèm rau và nước chấm.",
-      "photo": "assets/anh-ho-so/SP017-banh-xeo-mien-tay.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-sizzling-pancake,banh-xeo?lock=858",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh xèo miền Tây là món bánh làm từ bột gạo pha loãng, đổ trên chảo nóng, thêm nhân tôm, thịt hoặc giá, ăn kèm rau và nước chấm.",
       "story": "Bánh xèo phổ biến ở nhiều tỉnh Nam Bộ, không phải sản phẩm độc quyền của Đồng Tháp. Hồ sơ này giới thiệu như món ẩm thực trải nghiệm tại địa phương.",
@@ -857,9 +857,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Chưa xác định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP018",
@@ -867,7 +867,7 @@
       "category": "Ẩm thực",
       "place": "Đồng Tháp Mười",
       "description": "Cá lóc nướng trui là món ăn dân dã miền Tây, cá được nướng nguyên con theo cách truyền thống, thường ăn kèm rau, bánh tráng và nước chấm.",
-      "photo": "assets/anh-ho-so/SP018-ca-loc-nuong-trui.svg",
+      "photo": "https://loremflickr.com/900/650/grilled-snakehead-fish,vietnamese-food?lock=863",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Cá lóc nướng trui là món ăn dân dã miền Tây, cá được nướng nguyên con theo cách truyền thống, thường ăn kèm rau, bánh tráng và nước chấm.",
       "story": "Món ăn gắn với văn hóa ẩm thực đồng quê vùng Đồng Tháp Mười, nơi có hệ sinh thái sông, kênh và đồng ruộng.",
@@ -884,9 +884,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP019",
@@ -894,7 +894,7 @@
       "category": "Ẩm thực",
       "place": "Toàn tỉnh",
       "description": "Lẩu mắm là món lẩu đậm đà sử dụng mắm cá làm nền nước dùng, kết hợp cá, tôm, thịt và nhiều loại rau đồng.",
-      "photo": "assets/anh-ho-so/SP019-lau-mam.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-fermented-fish-hotpot?lock=868",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Lẩu mắm là món lẩu đậm đà sử dụng mắm cá làm nền nước dùng, kết hợp cá, tôm, thịt và nhiều loại rau đồng.",
       "story": "Lẩu mắm phổ biến ở miền Tây Nam Bộ, trong đó nguyên liệu mắm cá linh/cá sặc và rau theo mùa gắn với văn hóa sông nước Đồng Tháp.",
@@ -911,9 +911,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Chưa xác định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP020",
@@ -921,7 +921,7 @@
       "category": "Bánh dân gian",
       "place": "Gò Công",
       "description": "Bánh giá Gò Công là món bánh chiên truyền thống của vùng Gò Công, thường có lớp bột giòn, nhân tôm và giá, dùng nóng với rau và nước chấm.",
-      "photo": "assets/anh-ho-so/SP020-banh-gia-go-cong.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-shrimp-cake,food?lock=827",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh giá Gò Công là món bánh chiên truyền thống của vùng Gò Công, thường có lớp bột giòn, nhân tôm và giá, dùng nóng với rau và nước chấm.",
       "story": "Bánh giá là món ăn gắn với ẩm thực Gò Công, Tiền Giang cũ, nay thuộc tỉnh Đồng Tháp mới. Món bánh thường được nhắc đến như một dấu ấn ẩm thực địa phương.",
@@ -938,9 +938,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP021",
@@ -948,7 +948,7 @@
       "category": "Đặc sản",
       "place": "Gò Công",
       "description": "Mắm tôm chà Gò Công là loại mắm làm từ tôm, có cách chế biến và hương vị riêng của vùng Gò Công. Sản phẩm thường dùng làm nước chấm hoặc ăn kèm thịt luộc, rau.",
-      "photo": "assets/anh-ho-so/SP021-mam-tom-cha-go-cong.svg",
+      "photo": "https://loremflickr.com/900/650/fermented-shrimp-paste,vietnamese-food?lock=832",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mắm tôm chà Gò Công là loại mắm làm từ tôm, có cách chế biến và hương vị riêng của vùng Gò Công. Sản phẩm thường dùng làm nước chấm hoặc ăn kèm thịt luộc, rau.",
       "story": "Mắm tôm chà có lịch sử lâu đời tại Gò Công và từng được giới thiệu trong tư liệu xúc tiến thương mại địa phương. Mỗi cơ sở có bí quyết riêng.",
@@ -965,9 +965,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP022",
@@ -975,7 +975,7 @@
       "category": "Trái cây",
       "place": "Gò Công",
       "description": "Sơ ri Gò Công là loại trái cây có vị chua ngọt, thường được ăn tươi hoặc chế biến thành nước giải khát, mứt và sản phẩm khác.",
-      "photo": "assets/anh-ho-so/SP022-so-ri-go-cong.svg",
+      "photo": "https://loremflickr.com/900/650/rose-apple,fruit?lock=837",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Sơ ri Gò Công là loại trái cây có vị chua ngọt, thường được ăn tươi hoặc chế biến thành nước giải khát, mứt và sản phẩm khác.",
       "story": "Gò Công có vùng trồng sơ ri gắn với điều kiện thổ nhưỡng và sinh kế nhà vườn. Cần xác định giống, vùng trồng và chủ thể cung ứng khi giới thiệu từng sản phẩm.",
@@ -992,9 +992,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP023",
@@ -1002,7 +1002,7 @@
       "category": "Ẩm thực",
       "place": "Mỹ Tho",
       "description": "Bánh bèo chợ Hàng Bông Mỹ Tho là món ăn đường phố được gắn với khu vực chợ Hàng Bông, thành phố Mỹ Tho. Cần phân biệt món bánh bèo địa phương với những biến thể ở nơi khác.",
-      "photo": "assets/anh-ho-so/SP023-banh-beo-cho-hang-bong-my-tho.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-steamed-rice-cake?lock=842",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh bèo chợ Hàng Bông Mỹ Tho là món ăn đường phố được gắn với khu vực chợ Hàng Bông, thành phố Mỹ Tho. Cần phân biệt món bánh bèo địa phương với những biến thể ở nơi khác.",
       "story": "Món ăn phản ánh sinh hoạt ẩm thực đô thị Mỹ Tho. Hồ sơ này giới thiệu theo địa danh chợ; chưa xác nhận một quầy hàng cụ thể còn hoạt động.",
@@ -1019,9 +1019,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP024",
@@ -1029,7 +1029,7 @@
       "category": "Đặc sản",
       "place": "Khu vực sông Tiền",
       "description": "Kẹo dừa là sản phẩm bánh kẹo truyền thống từ nước cốt dừa, đường và các nguyên liệu phối hợp. Khu vực sông Tiền có hoạt động sản xuất và giao thương sản phẩm dừa, nhưng cần xác định đúng địa bàn/cơ sở của sản phẩm được giới thiệu.",
-      "photo": "assets/anh-ho-so/SP024-keo-dua.svg",
+      "photo": "https://loremflickr.com/900/650/coconut-candy,vietnam?lock=847",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Kẹo dừa là sản phẩm bánh kẹo truyền thống từ nước cốt dừa, đường và các nguyên liệu phối hợp. Khu vực sông Tiền có hoạt động sản xuất và giao thương sản phẩm dừa, nhưng cần xác định đúng địa bàn/cơ sở của sản phẩm được giới thiệu.",
       "story": "Kẹo dừa thường gắn với các vùng trồng dừa ở Đồng bằng sông Cửu Long, đặc biệt nổi tiếng ở Bến Tre. Vì vậy không nên mặc định đây là đặc sản riêng của Đồng Tháp; hồ sơ này cần rà soát lại phạm vi địa lý.",
@@ -1046,9 +1046,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Chưa xác định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP025",
@@ -1056,7 +1056,7 @@
       "category": "Nông sản chế biến",
       "place": "Đồng Tháp",
       "description": "Mật ong hoa nhãn là mật ong thu được khi ong khai thác mật từ hoa nhãn. Hương vị, màu sắc và chất lượng phụ thuộc mùa hoa, vùng nuôi ong và phương pháp thu hoạch.",
-      "photo": "assets/anh-ho-so/SP025-mat-ong-hoa-nhan.svg",
+      "photo": "https://loremflickr.com/900/650/honey,beehive,flowers?lock=852",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mật ong hoa nhãn là mật ong thu được khi ong khai thác mật từ hoa nhãn. Hương vị, màu sắc và chất lượng phụ thuộc mùa hoa, vùng nuôi ong và phương pháp thu hoạch.",
       "story": "Đồng Tháp có các vùng cây ăn trái, trong đó có nhãn; sản phẩm mật ong cần gắn với vườn nhãn và người nuôi ong có thông tin xác thực.",
@@ -1073,9 +1073,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP026",
@@ -1083,7 +1083,7 @@
       "category": "Đặc sản",
       "place": "Toàn tỉnh",
       "description": "Rượu trái cây địa phương là tên nhóm sản phẩm, không phải một nhãn hàng hay đặc sản đã được xác nhận. Có thể gồm rượu ngâm hoặc lên men từ trái cây, nhưng nguyên liệu và quy trình rất khác nhau.",
-      "photo": "assets/anh-ho-so/SP026-ruou-trai-cay-ia-phuong.svg",
+      "photo": "https://loremflickr.com/900/650/tropical-fruit-drink,vietnam?lock=857",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Rượu trái cây địa phương là tên nhóm sản phẩm, không phải một nhãn hàng hay đặc sản đã được xác nhận. Có thể gồm rượu ngâm hoặc lên men từ trái cây, nhưng nguyên liệu và quy trình rất khác nhau.",
       "story": "Đồng Tháp có nhiều loại trái cây đặc sản; tuy nhiên việc chế biến thành rượu phải gắn với cơ sở đủ điều kiện và sản phẩm có nhãn hợp pháp.",
@@ -1100,9 +1100,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Chưa xác định",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP027",
@@ -1110,7 +1110,7 @@
       "category": "Bánh dân gian",
       "place": "Đồng Tháp",
       "description": "Bánh in là loại bánh truyền thống làm từ bột và đường, thường được ép khuôn thành hình hoa văn. Công thức, nhân và tên gọi có thể khác nhau theo vùng.",
-      "photo": "assets/anh-ho-so/SP027-banh-in.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-rice-cake,sweet?lock=862",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh in là loại bánh truyền thống làm từ bột và đường, thường được ép khuôn thành hình hoa văn. Công thức, nhân và tên gọi có thể khác nhau theo vùng.",
       "story": "Bánh in xuất hiện trong văn hóa bánh dân gian miền Trung và Nam Bộ; cần xác minh biến thể cụ thể nào gắn với Đồng Tháp và cơ sở làm bánh tại địa phương.",
@@ -1127,9 +1127,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Đồng Tháp cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP028",
@@ -1137,7 +1137,7 @@
       "category": "Bánh dân gian",
       "place": "Tiền Giang cũ",
       "description": "Bánh ít lá gai là bánh truyền thống có lớp vỏ từ bột nếp trộn lá gai, thường có nhân đậu xanh hoặc dừa tùy vùng. Đây là món bánh phổ biến ở nhiều địa phương miền Trung và Nam Bộ.",
-      "photo": "assets/anh-ho-so/SP028-banh-it-la-gai.svg",
+      "photo": "https://loremflickr.com/900/650/vietnamese-leaf-cake,food?lock=867",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Bánh ít lá gai là bánh truyền thống có lớp vỏ từ bột nếp trộn lá gai, thường có nhân đậu xanh hoặc dừa tùy vùng. Đây là món bánh phổ biến ở nhiều địa phương miền Trung và Nam Bộ.",
       "story": "Danh mục ban đầu gắn sản phẩm với Tiền Giang cũ nhưng cần xác minh rõ làng nghề/cơ sở cụ thể; không nên khẳng định đây là đặc sản riêng của toàn tỉnh.",
@@ -1154,9 +1154,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP029",
@@ -1164,7 +1164,7 @@
       "category": "Trái cây",
       "place": "Tân Phước",
       "description": "Mãng cầu Tân Phước là tên sản phẩm trái cây được đưa vào danh mục khảo sát tại khu vực Tân Phước. Cần xác minh chính xác giống mãng cầu, vùng trồng và tên thương mại trước khi giới thiệu rộng rãi.",
-      "photo": "assets/anh-ho-so/SP029-mang-cau-tan-phuoc.svg",
+      "photo": "https://loremflickr.com/900/650/soursop,fruit?lock=872",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Mãng cầu Tân Phước là tên sản phẩm trái cây được đưa vào danh mục khảo sát tại khu vực Tân Phước. Cần xác minh chính xác giống mãng cầu, vùng trồng và tên thương mại trước khi giới thiệu rộng rãi.",
       "story": "Tân Phước thuộc vùng Tiền Giang cũ, nay trong tỉnh Đồng Tháp mới. Tư liệu sản phẩm địa phương có nhắc đến các sản phẩm chế biến từ mãng cầu xiêm ở Đồng Tháp, nhưng không mặc nhiên chứng minh xuất xứ Tân Phước.",
@@ -1181,9 +1181,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     },
     {
       "id": "SP030",
@@ -1191,7 +1191,7 @@
       "category": "Trái cây",
       "place": "Chợ Gạo",
       "description": "Thanh long Chợ Gạo là sản phẩm trái cây gắn với vùng trồng thanh long Chợ Gạo, Tiền Giang cũ. Vùng này phát triển thanh long ruột trắng và ruột đỏ, phục vụ thị trường trong nước và xuất khẩu.",
-      "photo": "assets/anh-ho-so/SP030-thanh-long-cho-gao.svg",
+      "photo": "https://loremflickr.com/900/650/dragon-fruit,fruit?lock=831",
       "status": "Hồ sơ biên tập bước đầu; địa chỉ cơ sở, chủ thể, chứng nhận và ảnh thật cần xác minh.",
       "summary": "Thanh long Chợ Gạo là sản phẩm trái cây gắn với vùng trồng thanh long Chợ Gạo, Tiền Giang cũ. Vùng này phát triển thanh long ruột trắng và ruột đỏ, phục vụ thị trường trong nước và xuất khẩu.",
       "story": "Chợ Gạo là vùng chuyên canh thanh long có tiếng của Tiền Giang cũ, nay thuộc tỉnh Đồng Tháp mới. Sản phẩm cần gắn với vùng trồng, hợp tác xã hoặc cơ sở đóng gói có thể truy xuất.",
@@ -1208,9 +1208,9 @@
         "https://thuongmaibiengioimiennui.gov.vn/chuong-trinh-ocop/tin-tuc-ocop/2023/10/dong-thap-day-manh-ket-noi-xuc-tien-thuong-mai-san-pham-ocop-qua-nen-tang-so"
       ],
       "area": "Tiền Giang cũ",
-      "photoSource": "",
-      "photoCredit": "",
-      "photoStatus": "Ảnh tạm có tên hồ sơ; chưa phải ảnh thực tế. Cần bổ sung ảnh đúng địa danh/sản phẩm."
+      "photoSource": "https://loremflickr.com/",
+      "photoCredit": "LoremFlickr – ảnh tham khảo tự động theo từ khóa hồ sơ; không phải tư liệu ảnh xác thực của địa điểm/cơ sở.",
+      "photoStatus": "ẢNH MINH HỌA từ máy chủ bên ngoài theo từ khóa. Chưa xác minh ảnh chụp đúng địa danh/sản phẩm; cần thay bằng ảnh do đơn vị quản lý hoặc cơ sở cung cấp trước khi công bố chính thức."
     }
   ]
 }
